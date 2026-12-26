@@ -1,0 +1,87 @@
+{
+  "id": "demo_zheng_he",
+  "title": "Zheng He Voyages (Demo)",
+  "projection": {
+    "type": "Equirectangular Indian Ocean",
+    "central_meridian": 85.0,
+    "lon_min": 35.0,
+    "lon_max": 130.0,
+    "lat_max": 38.0,
+    "lat_min": -15.0,
+    "canvas_width": 1920,
+    "canvas_height": 1080
+  },
+  "camera": {
+    "pan_start_sec": 0,
+    "pan_end_sec": 0,
+    "pan_target_x": 0,
+    "zoom_out_start_sec": 0,
+    "zoom_out_end_sec": 0,
+    "zoom_out_scale": 1.0,
+    "duration_sec": 5.0
+  },
+  "landmasses": [
+      {
+        "id": "asia_indian_ocean",
+        "name": "Asia",
+        "size": "large",
+        "coords": [
+          [35.0, 38.0], [130.0, 38.0], [122.0, 31.0], [114.0, 22.2], [106.0, 19.5],
+          [103.8, 1.4], [98.5, 8.0], [92.0, 21.5], [80.2, 13.0], [77.5, 8.2],
+          [70.0, 22.5], [58.0, 23.5], [44.0, 12.8], [39.5, 21.5], [35.0, 30.0]
+        ]
+      },
+      {
+        "id": "east_africa",
+        "name": "East Africa",
+        "size": "large",
+        "coords": [[35.0, 12.0], [51.2, 11.8], [40.5, -4.0], [39.0, -15.0], [35.0, -15.0]]
+      }
+    ],
+    "milestones": [
+    {
+      "id": "zh_nanjing",
+      "label": "Nanjing",
+      "lon": 118.8,
+      "lat": 32.0,
+      "trigger_sec": 0.4,
+      "label_box": { "x": 1460, "y": 140, "w": 180, "h": 48 }
+    },
+    {
+      "id": "zh_malacca",
+      "label": "Malacca",
+      "lon": 102.2,
+      "lat": 2.2,
+      "trigger_sec": 1.6,
+      "label_box": { "x": 1295, "y": 745, "w": 185, "h": 48 },
+      "leader_to": [1270, 709]
+    },
+    {
+      "id": "zh_calicut",
+      "label": "Calicut",
+      "lon": 75.8,
+      "lat": 11.2,
+      "trigger_sec": 2.8,
+      "label_box": { "x": 550, "y": 525, "w": 175, "h": 48 },
+      "leader_to": [794, 551]
+    },
+    {
+      "id": "zh_hormuz",
+      "label": "Hormuz",
+      "lon": 56.4,
+      "lat": 27.1,
+      "trigger_sec": 3.8,
+      "label_box": { "x": 380, "y": 145, "w": 180, "h": 48 },
+      "leader_to": [445, 257]
+    }
+  ],
+  "routes": [
+    {
+      "id": "route_zheng_he",
+      "is_dashed": false,
+      "start_sec": 0.4,
+      "end_sec": 3.8,
+      "waypoints": [[118.8, 32.0], [120.5, 23.0], [109.0, 12.0], [102.2, 2.2], [80.0, 6.0], [75.8, 11.2], [56.4, 27.1]]
+    }
+  ]
+}

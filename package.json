@@ -1,0 +1,17 @@
+{
+  "name": "visual-style-stress-test",
+  "version": "0.1.1",
+  "private": true,
+  "scripts": {
+    "start": "remotion studio remotion/index.ts",
+    "render:still": "remotion still remotion/index.ts Frame1 out/frame1_map.png --frame=150",
+    "render:video": "remotion render remotion/index.ts Frame1WithTransition out/frame1_map.mp4",
+    "lint:svg": "python validator/validate_svg.py frames/frame1_map.svg"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "remotion": "^4.0.0"
+  }
+}
