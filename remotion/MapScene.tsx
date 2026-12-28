@@ -22,6 +22,8 @@ export interface ProjectionConfig {
 export interface CameraConfig {
   pan_start_sec?: number;
   pan_end_sec?: number;
+  /** Where the pan begins. Canvas pixels; 0 is the left edge, negative is further right. */
+  pan_from_x?: number;
   pan_target_x?: number;
   zoom_out_start_sec?: number;
   zoom_out_end_sec?: number;
@@ -208,6 +210,7 @@ export const MapScene: React.FC<MapSceneProps> = ({ mapData, tokens }) => {
   const panStartFrame = (cam.pan_start_sec ?? 3.4) * fps;
   const panEndFrame = (cam.pan_end_sec ?? 5.2) * fps;
   const panTargetX = cam.pan_target_x ?? 0;
+  const panFromX = cam.pan_from_x ?? 0;
 
   const zoomStartFrame = (cam.zoom_out_start_sec ?? 0) * fps;
   const zoomEndFrame = (cam.zoom_out_end_sec ?? 0) * fps;
@@ -232,7 +235,7 @@ export const MapScene: React.FC<MapSceneProps> = ({ mapData, tokens }) => {
 
   const panX =
     panEndFrame > panStartFrame
-      ? interpolate(frame, [panStartFrame, panEndFrame], [0, panTargetX], {
+      ? interpolate(frame, [panStartFrame, panEndFrame], [panFromX, panTargetX], {
           extrapolateLeft: "clamp",
           extrapolateRight: "clamp",
           easing: easingFn,
@@ -303,7 +306,7 @@ export const MapScene: React.FC<MapSceneProps> = ({ mapData, tokens }) => {
   });
 
   // The title leaves before the camera moves and returns in the empty strip above the overview.
-  const moves = panEndFrame > panStartFrame && panTargetX !== 0;
+  const moves = panEndFrame > panStartFrame && panTargetX !== panFromX;
   const titleOut = moves
     ? interpolate(frame, [panStartFrame - 8, panStartFrame], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" })
     : 1;

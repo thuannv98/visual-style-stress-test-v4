@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+<style>path{vector-effect:non-scaling-stroke}</style>
 <g id="line" fill="none" stroke-linecap="round" stroke-linejoin="round">
 <g id="peg_0_line"><path d="M751.3 608.8L763.2 633.0L782.7 674.4L792.7 694.0M800.4 679.4L775.5 628.0L765.6 608.3M813.4 705.5L807.6 693.7" stroke="#231F20" stroke-width="3"/></g>
 <g id="peg_1_line"><path d="M833.8 608.1L827.0 622.3L815.7 648.6L809.3 662.4L792.6 694.2L787.0 705.6M802.1 704.4L821.6 667.0L839.3 627.3L848.9 608.1" stroke="#231F20" stroke-width="3"/></g>

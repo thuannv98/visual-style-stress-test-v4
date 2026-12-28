@@ -59,13 +59,22 @@ def navigator_drawn(shirt, shorts=SHELL):
             Part("arm", arm), Part("arm_sleeve", sleeve((18, -134), (36, -104)), fill=shirt), Part("hair", hair, fill=INK, stroke=DETAIL)]
 
 
+def silhouette(parts, pid):
+    """One solid shape from a drawn figure. Everyone on a boat gets the same treatment."""
+    return Part(pid, unary_union([p.shape.buffer(0) for p in parts]).buffer(5).buffer(-3), fill=INK, stroke=0)
+
+
 def navigator(pid="navigator"):
     """Seated silhouette, facing forward, one hand resting on the rail. Origin: the seat."""
-    g = [ellipse(6, -212, 40, 46), blob([(-34, 0), (-44, -70), (-36, -140), (0, -166), (30, -140), (34, -60), (30, 0)]),
-         limb([(-4, -20), (74, -22)], 48, 40), limb([(74, -22), (78, 78)], 38, 28), limb([(72, 84), (108, 86)], 24, 20),
-         limb([(0, -142), (-34, -90), (-74, -72)], 30, 22), limb([(8, -140), (40, -90), (74, -52)], 30, 22), rect(-10, -176, 28, 30)]
-    return Part(pid, unary_union([x.buffer(0) for x in g]), fill=INK, stroke=0)
+    return silhouette(navigator_drawn(SHELL), pid)
+
+
+def standing_silhouette(pid="person"):
+    """Standing at rest, side view. Origin at the feet, 400 high."""
+    keep = [p for p in steering(SHELL) if not p.id.startswith("arm")]
+    arm = limb([(-6, -262), (-14, -206), (6, -156)], 34, 24)
+    return silhouette(keep + [Part("arm", arm)], pid)
 
 
 def steering_silhouette(pid="helm"):
-    return Part(pid, unary_union([p.shape.buffer(0) for p in steering(SHELL)]).buffer(5).buffer(-3), fill=INK, stroke=0)
+    return silhouette(steering(SHELL), pid)

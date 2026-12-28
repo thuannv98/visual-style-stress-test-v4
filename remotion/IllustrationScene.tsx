@@ -28,9 +28,13 @@ export interface SceneLayer {
   /** Pixels drawn beyond the frame on every side, so a moving layer has no bare edge. */
   pad?: number;
   /** Slow rise and fall with the swell. */
-  bob?: { dy: number; rot?: number; period: number; phase?: number; origin?: [number, number] };
+  bob?: { dy: number; rot?: number; period: number; phase?: number; rotPhase?: number; origin?: [number, number] };
   /** Constant drift, repeating every `every` pixels. */
   drift?: { perSec: number; every: number };
+  /** Travel in a straight line between two offsets, starting and ending at these seconds. */
+  slide?: { from: [number, number]; to: [number, number]; start: number; end: number; ease?: boolean };
+  /** Show only this part of the frame: x, y, width, height. */
+  clip?: [number, number, number, number];
 }
 
 export interface SceneData {
@@ -42,6 +46,8 @@ export interface SceneData {
   duration_sec?: number;
   /** A map shown for part of the scene, under the scene's own labels. `data` is filled in by Root from data/<file>.json. */
   map?: { file: string; in: number; out: number; data?: MapData };
+  /** Slow push toward a point that stays where it is. Line widths do not grow. */
+  camera?: { in: number; out: number; scale: number; focus: [number, number] };
   labels: SceneLabel[];
 }
 
@@ -62,32 +68,54 @@ export const IllustrationScene: React.FC<SceneProps> = ({ scene, tokens }) => {
   // appears like a stamp over 4 frames; leaves the same way
   const shown = (l: { in?: number; out?: number }) =>
     Math.min(l.in === undefined ? 1 : clamp((sec - l.in) * 7.5), l.out === undefined ? 1 : clamp((l.out - sec) * 7.5));
+  const { width: W, height: H } = useVideoConfig();
+  const cam = scene.camera;
+  const ease = (p: number) => (p < 0.5 ? 4 * p ** 3 : 1 - (2 - 2 * p) ** 3 / 2);
+  const zoom = cam ? 1 + (cam.scale - 1) * ease(clamp((sec - cam.in) / (cam.out - cam.in))) : 1;
+  const [fx, fy] = cam?.focus ?? [0, 0];
+  const view = ([x, y]: [number, number]): [number, number] => [fx + (x - fx) * zoom, fy + (y - fy) * zoom];
+  // Zoom by drawing the image larger, not by a transform: the browser then keeps every line at its own width.
+  const place = (pad = 0): React.CSSProperties => {
+    const [left, top] = view([-pad, -pad]);
+    return { position: "absolute", left, top, width: (W + 2 * pad) * zoom, height: (H + 2 * pad) * zoom, maxWidth: "none" };
+  };
   const move = (l: SceneLayer): string | undefined => {
-    const t = Math.floor(sec * 10) / 10; // drawn in steps, 10 a second, like the figures
-    if (l.bob) {
-      const a = Math.sin((2 * Math.PI * t) / l.bob.period + (l.bob.phase ?? 0));
-      const [ox, oy] = l.bob.origin ?? [960, 800];
-      const turn = l.bob.rot ? `translate(${ox}px, ${oy}px) rotate(${(a * l.bob.rot).toFixed(3)}deg) translate(${-ox}px, ${-oy}px)` : "";
-      return `translateY(${(a * l.bob.dy).toFixed(1)}px) ${turn}`;
+    const t = Math.floor(sec * 10 + 1e-6) / 10; // drawn in steps, 10 a second, like the figures
+    if (l.slide) {
+      const { from, to, start, end } = l.slide;
+      const k = clamp((t - start) / (end - start));
+      const p = l.slide.ease ? ease(k) : k;
+      return `translate(${((from[0] + (to[0] - from[0]) * p) * zoom).toFixed(1)}px, ${((from[1] + (to[1] - from[1]) * p) * zoom).toFixed(1)}px)`;
     }
-    return l.drift ? `translateX(${((t * l.drift.perSec) % l.drift.every).toFixed(1)}px)` : undefined;
+    if (l.bob) {
+      const at = (phase: number) => Math.sin((2 * Math.PI * t) / l.bob!.period + phase);
+      const phase = l.bob.phase ?? 0;
+      const [ox, oy] = view(l.bob.origin ?? [960, 800]);
+      const deg = at(l.bob.rotPhase ?? phase) * (l.bob.rot ?? 0);
+      const turn = l.bob.rot ? `translate(${ox}px, ${oy}px) rotate(${deg.toFixed(3)}deg) translate(${-ox}px, ${-oy}px)` : "";
+      return `translateY(${(at(phase) * l.bob.dy * zoom).toFixed(1)}px) ${turn}`;
+    }
+    return l.drift ? `translateX(${(((t * l.drift.perSec) % l.drift.every) * zoom).toFixed(1)}px)` : undefined;
   };
   return (
     <AbsoluteFill style={{ backgroundColor: pal.paper }}>
       {(scene.layers ?? [{ svg: scene.svg! }]).map((l) => {
         const opacity = shown(l);
         // the edge strips below would travel with a moving layer, so only still layers get them
-        const still = !l.bob && !l.drift;
-        const art: React.CSSProperties = l.pad ? { position: "absolute", left: -l.pad, top: -l.pad, maxWidth: "none" } : layer;
+        const still = !l.bob && !l.drift && !l.slide;
+        const art = place(l.pad);
+        const [cx, cy, cw, ch] = l.clip ?? [0, 0, W, H];
         return (
-          <div key={l.svg + (l.in ?? "")} style={{ ...layer, opacity, transform: move(l) }}>
+          <div key={l.svg + (l.in ?? "")} style={{ ...layer, opacity, clipPath: l.clip && `inset(${cy}px ${W - cx - cw}px ${H - cy - ch}px ${cx}px)` }}>
+          <div style={{ ...layer, transform: move(l) }}>
             {/* The shifted colour block would leave a bare 4 px strip at the left and top edges. */}
             {still &&
               ["inset(0 calc(100% - 8px) 0 0)", "inset(0 0 calc(100% - 8px) 0)"].map((clipPath) => (
-                <Img key={clipPath} src={staticFile(`${l.svg}_fill.svg`)} style={{ ...layer, clipPath }} />
+                <Img key={clipPath} src={staticFile(`${l.svg}_fill.svg`)} style={{ ...art, clipPath }} />
               ))}
             <Img src={staticFile(`${l.svg}_fill.svg`)} style={{ ...art, transform: `translate(${wb.offset_x}px, ${wb.offset_y}px)` }} />
             <Img src={staticFile(`${l.svg}_line.svg`)} style={art} />
+          </div>
           </div>
         );
       })}
@@ -105,7 +133,7 @@ export const IllustrationScene: React.FC<SceneProps> = ({ scene, tokens }) => {
         <rect width="100%" height="100%" fill="url(#grain)" />
         {scene.labels.map((l) => {
           if (!l.to) return null;
-          const [tx, ty] = l.to;
+          const [tx, ty] = view(l.to);
           const above = ty > l.y + l.h;
           const below = ty < l.y;
           const x1 = above || below ? Math.min(Math.max(tx, l.x + 20), l.x + l.w - 20) : tx < l.x ? l.x : l.x + l.w;

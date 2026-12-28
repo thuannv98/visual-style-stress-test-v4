@@ -21,7 +21,7 @@ Set `BROWSER=/path/to/chrome` to use an installed Chrome instead of the one Remo
 | `config/style-tokens.json` | Colours, line widths, type, motion. Nothing specific to one map |
 | `data/map_*.json` | One file per map: area, coastline, stops, routes, labels, camera |
 | `data/scenes.json` | Labels for Frames 2 to 4 and the character sheet |
-| `data/beats.json` | Animated scenes: which layers appear, move or leave, and when |
+| `data/beats.json` | Animated scenes: which layers appear, move or leave, and when. Map scenes have their own `beat*.json` |
 | `illustration/` | Drawing code. `svgkit.py` is the kit, `characters.py` the people |
 | `frames/` | Built SVG: `_fill`, `_line` and combined, plus `rig/` for animation. Sources in `NOTES.md` |
 | `REPORT.md` | Full checker output, including the run on v10 |

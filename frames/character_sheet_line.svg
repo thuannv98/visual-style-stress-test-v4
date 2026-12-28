@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+<style>path{vector-effect:non-scaling-stroke}</style>
 <g id="line" fill="none" stroke-linecap="round" stroke-linejoin="round">
 <g id="s_leg_l_line"><path d="M221.9 780.5L223.6 841.5M260.5 841.7L261.1 805.9L262.2 782.8" stroke="#231F20" stroke-width="8"/></g>
 <g id="s_leg_r_line"><path d="M277.9 782.9L277.4 820.3L278.1 841.1M315.9 839.8L317.5 805.8L317.7 780.4" stroke="#231F20" stroke-width="8"/></g>

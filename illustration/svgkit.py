@@ -247,7 +247,7 @@ def write(name, parts, amp=1.3, folder="frames", pad=0):
     os.makedirs(os.path.dirname(path), exist_ok=True)
     files = {
         "_fill": f'{HEAD}\n<g id="fill">\n{fill}</g>\n</svg>\n',
-        "_line": f'{HEAD}\n{LINE_G}\n{lin}</g>\n</svg>\n',
+        "_line": f'{HEAD}\n<style>path{{vector-effect:non-scaling-stroke}}</style>\n{LINE_G}\n{lin}</g>\n</svg>\n',
         "": f'{HEAD}\n<rect id="paper" width="{W}" height="{H}" fill="{PAPER}"/>\n'
             f'<g id="fill" transform="translate({wb["offset_x"]} {wb["offset_y"]})">\n{fill}</g>\n{LINE_G}\n{lin}</g>\n</svg>\n',
     }

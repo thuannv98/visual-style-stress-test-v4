@@ -90,7 +90,7 @@ def sea(front=False):
 def beat16():
     # everyone on board is a silhouette, so nobody is set apart by colour
     helm = place([crew.steering_silhouette()], *P(3.86, .94)[:2], K)
-    nav = place([crew.navigator()], *P(2.62, 1.28)[:2], K * 1.06)
+    nav = place([crew.navigator()], *P(2.62, 1.28)[:2], K)
     return {"sea_back": sea(), "canoe": rig() + sweep() + helm + deck() + seat() + nav + hull() + [canvas(4.8, 11, "canvas")] + beam_ends(), "sea_front": sea(True)}
 
 
@@ -121,7 +121,7 @@ def beat17():
     sun = [Part("sun", ellipse(400, 210, 72, 72), fill=OCHRE)]
     canoe = hull() + [canvas(4.8, 11, "canvas")] + beam_ends()
     nav = place(crew.navigator_drawn(INK_L), *P(2.62, 1.28)[:2], K, prefix="navigator_")
-    return {"sun": sun, "night": night, "sea_back": sea(), "rig": rig() + sweep(), "helm_a": helm(INDIGO), "helm_b": helm(OCHRE), "deck": deck() + seat(False), "deck_navigator": deck() + seat(False) + nav, "canoe": canoe, "sea_front": sea(True), "cut": cut_open(),
+    return {"sun": sun, "night": night, "sea_back": sea(), "sea_night": [Part("sea_night", rect(-20, WATER - 8, W + 40, H), fill=INDIGO, stroke=0)], "rig": rig() + sweep(), "helm_a": helm(INDIGO), "helm_b": helm(OCHRE), "deck": deck() + seat(False), "deck_navigator": deck() + seat(False) + nav, "canoe": canoe, "sea_front": sea(True), "cut": cut_open(),
             "bed_a": bed(OCHRE), "bed_b": bed(INDIGO)}
 
 

@@ -7,6 +7,7 @@ import tokens from "../config/style-tokens.json";
 import austronesiaMap from "../data/map_austronesia.json";
 import zhengHeMap from "../data/map_zheng_he.json";
 import beat02 from "../data/beat02.json";
+import beat05 from "../data/beat05.json";
 import beat16Route from "../data/beat16_route.json";
 import beats from "../data/beats.json";
 import scenes from "../data/scenes.json";
@@ -51,6 +52,15 @@ export const Root = () => {
         width={tokens.canvas.viewportWidth}
         height={tokens.canvas.viewportHeight}
         defaultProps={{ mapData: beat02 as unknown as MapData, tokens: tokens as unknown as StyleTokens, probe: false }}
+      />
+      <Composition
+        id="Beat05"
+        component={ProbedScene}
+        durationInFrames={beat05.camera.duration_sec * fps}
+        fps={fps}
+        width={tokens.canvas.viewportWidth}
+        height={tokens.canvas.viewportHeight}
+        defaultProps={{ mapData: beat05 as unknown as MapData, tokens: tokens as unknown as StyleTokens, probe: false }}
       />
       {([...scenes, ...beats] as unknown as SceneData[]).map(withMap).map((scene) => (
         <Composition

@@ -14,15 +14,16 @@
 3. **Phông Georgia không có trên mọi máy**, nên cùng một code cho ra hình khác nhau. Đã đổi sang Gelasio (OFL, cùng độ rộng chữ với Georgia), cài qua npm. Phông chính thức của kênh vẫn chưa chốt.
 4. **Mẫu nét đứt đổi từ 16,12 sang 14,18**, vì đầu nét tròn 8 px gần như lấp kín khoảng hở.
 
-## Các cảnh 2, 11, 16, 17: chưa đạt
+## Các cảnh video: chưa đạt hoặc cần biết
 
-Cảnh 16 và 17 có hai bản để so: bản đầu (`Beat16`, `Beat17`) và bản sửa (`Beat16b`, `Beat17b`). Mục 3 và 5 chỉ đúng với bản đầu.
+Đang dùng `Beat16b` và `Beat17b`. Bản đầu (`Beat16`, `Beat17`) chỉ giữ để so.
 
-1. **Chưa xem được ảnh chụp Hōkūleʻa.** Thuyền dựng từ bản vẽ có kích thước và mô tả bằng chữ, không phải từ ảnh. Cần đối chiếu với 1 hoặc 2 ảnh trước khi chốt.
-2. **Trang phục thủy thủ (cảnh 17) chưa có nguồn.** Áo thun, quần ngắn là tạm.
-3. **Cảnh 16 ít chuyển động:** 19 giây chỉ có thuyền nhấp nhô, sóng trôi và hai nhãn hiện ra.
-4. **Cảnh 11 để trống phần trên** trong 8 giây đầu, và người đo tỷ lệ là khối đặc, trông thô cạnh các hình khác.
-5. **Cảnh 17:** chữ đọc rằng hoa tiêu thức khoảng 20 giờ một ngày, nhưng hình để trống ghế hoa tiêu.
-6. Cảnh 16: mọi người đều là bóng đen, để không ai bị tách ra bằng màu da. Điểm đỏ là ghế, không phải người.
-7. **Tuyến ở cảnh 16b là phác họa.** Nguồn chỉ cho điểm đi, điểm đến, việc lấy thêm độ đông và nơi thấy đất liền. Độ cong chính xác là ước lượng, nên vẽ nét đứt.
-8. Cảnh 16b: từ giây 10 đến 19 vẫn chỉ có thuyền nhấp nhô và một nhãn hiện ra.
+1. **Chưa xem được ảnh chụp Hōkūleʻa** (cảnh 16, 17). Thuyền dựng từ bản vẽ và mô tả bằng chữ. Phải đối chiếu ảnh, kể cả màu buồm, trước khi đăng.
+2. **Trang phục thủy thủ cảnh 17 chưa có nguồn.**
+3. **Tuyến ở cảnh 16b là phác họa.** Điểm đi, việc lấy thêm độ đông, nơi thấy đất liền và điểm đến có nguồn. Độ cong là ước lượng, nên vẽ nét đứt.
+4. **Cảnh 16b** đẩy máy chậm 13% trong 8,8 giây (giới hạn 8% mỗi 5 giây). Trung bình đúng luật; đoạn giữa nhanh hơn trung bình vì chuyển động mềm đầu và cuối.
+5. **Cảnh 3 không vẽ đủ 500 đảo.** Dữ liệu bờ biển chỉ có một phần, và đảo quá sát nhau gộp thành một chấm. Con số nằm ở nhãn. Đảo nhỏ ngoài Đông Polynesia bị bỏ để mỗi chấm đều thuộc vùng đang nói.
+6. **Cảnh 14 cong hơn Trái Đất thật rất nhiều**, để thấy vì sao đảo còn khuất. Đây là sơ đồ, không theo tỷ lệ.
+7. **Cảnh 15 không theo tỷ lệ:** cây và vật nuôi phóng to để đọc được. Dáng thuyền, chòi và cách xếp hàng là tự dựng.
+8. **Cảnh 12:** bốn ngôi sao và quỹ đạo chỉ là ví dụ, không phải sao có tên. Đảo không nhất thiết nhìn thấy được từ thuyền; bóng đảo cho biết đích.
+9. Cảnh 11 dùng hai cỡ hình, nối bằng cắt thẳng ở giây 7,4.

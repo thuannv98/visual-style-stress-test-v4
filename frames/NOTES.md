@@ -57,7 +57,8 @@ Hoa văn con dấu và các dòng chữ là họa tiết trừu tượng, không
 |---|---|---|
 | Thân chữ V bo tròn, đòn ngang buộc vào mạn, sàn ván nhẹ | [Ghi chú thiết kế của Herb Kāne](https://archive.hokulea.com/designing.html), nói về Hōkūleʻa | PAGE |
 | Phao, chốt nối phao, tỷ lệ giữa hai thuyền | Hình khái quát, không theo một chiếc thuyền cụ thể | RECALL |
-| Giỏ củ, lợn, cây con bọc rễ | Minh họa cho lời đọc; hình dáng giỏ và bọc rễ là tự dựng | RECALL |
+| Cây con là chồi khoai môn: cuống dài, lá hình tim rủ xuống | [Canoe Plants: kalo](https://canoeplants.com/kalo.html). Bản đầu trông như quả dứa, cây gốc châu Mỹ, nên đã vẽ lại | PAGE |
+| Giỏ, lợn, hình dáng gói rêu | Tự dựng | RECALL |
 
 ## Cảnh 16 và 17: Hōkūleʻa
 
@@ -86,3 +87,30 @@ Chỉ đọc được bản vẽ và chữ. **Chưa xem được ảnh chụp n�
 | Áo và tóc của hoa tiêu | Tự dựng. Quay lưng, không thấy mặt | RECALL |
 
 Nhãn thêm so với kịch bản: "Hawaii" và "Tahiti" ở cảnh 16b.
+
+## Cảnh 1: bàn tay
+
+- Bàn tay chung, để màu giấy. Ngón đang đếm màu đỏ, ngón đã đếm màu vàng.
+
+## Cảnh 3: Đông Polynesia và Bắc Mỹ
+
+- Bờ biển và đảo: Natural Earth 1:10m và 1:50m, phép chiếu bảo toàn diện tích (Lambert), cùng số km trên mỗi điểm ảnh cho cả hai hình. Vì vậy so sánh diện tích là thật.
+- Đường viền Bắc Mỹ gồm Trung Mỹ tới biên giới Panama và Colombia cùng các đảo lớn phía bắc; Diện tích trên màn hình khoảng 21,3 triệu km² (chưa tính Greenland và các đảo nhỏ).
+- "Hơn 500 đảo, vùng rộng cỡ Bắc Mỹ": S17 trong kịch bản (PAGE).
+
+## Cảnh 5: Đài Loan
+
+- Natural Earth 1:50m. Chỉ Đài Loan được tô đỏ.
+
+## Cảnh 12 đến 14: sao, sóng, chim, mây
+
+- Cơ sở: S7 trong kịch bản (Feinberg 2025, PAGE): đường sao là chuỗi sao mọc cùng một điểm; người lái cảm được sóng trong đêm; chim làm tổ trên đất bay ra buổi sáng, về buổi chiều; mây tụ trên đảo cao.
+- Thuyền ở ba cảnh này là hình chung, không phải Hōkūleʻa. Chim dáng nhạn biển, không chỉ một loài (RECALL).
+
+## Cảnh 15: hàng trên thuyền
+
+| Chi tiết | Cơ sở | Mức |
+|---|---|---|
+| Khoai môn, khoai mỡ, chuối, lợn, chó, gà | S5 và S8 trong kịch bản | PAGE |
+| Cây con bọc rêu ẩm, treo trong chòi, tránh hơi muối | S8 (Holmes 1981), một nguồn | PAGE |
+| Dáng chòi, thân thuyền, giống vật nuôi, buồng chuối chín | Tự dựng. Chuối để trồng được chở dạng chồi, ở đây vẽ quả cho dễ nhận | RECALL |

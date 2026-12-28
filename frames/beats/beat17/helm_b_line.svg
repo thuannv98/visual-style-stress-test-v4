@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+<style>path{vector-effect:non-scaling-stroke}</style>
 <g id="line" fill="none" stroke-linecap="round" stroke-linejoin="round">
 <g id="helm_arm_far_line"><path d="M950.2 461.9L934.7 465.2L929.8 465.7L925.8 465.7L922.9 465.1L920.2 463.9L916.3 461.2L912.2 457.7" stroke="#231F20" stroke-width="8"/></g>
 <g id="helm_arm_far_hand_line"><path d="M977.1 478.7L981.0 476.2L982.4 474.2L983.2 471.7L983.5 469.1L983.2 466.5L982.4 464.3L979.8 461.2L975.6 458.6L970.7 457.1L963.3 456.6L957.7 457.1L953.1 458.5L951.5 459.6L950.4 461.3L949.3 466.1L949.4 472.9" stroke="#231F20" stroke-width="8"/></g>
