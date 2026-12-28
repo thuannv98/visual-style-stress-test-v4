@@ -63,6 +63,13 @@ def main(path):
     items = []
     for g in getattr(land, "geoms", [land]):
         g = Polygon(g.exterior)
+        # Fill inlets and drop spits narrower than the outline, or the line clots into black.
+        close, open_ = opt.get("close_px", 0), opt.get("open_px", 0)
+        if close and g.area > 4000:
+            g = g.buffer(close, join_style=2).buffer(-close, join_style=2).buffer(-open_).buffer(open_)
+            g = max(getattr(g, "geoms", [g]), key=lambda q: q.area)
+            g = Polygon(g.exterior).intersection(to_px(view))
+            g = max(getattr(g, "geoms", [g]), key=lambda q: q.area)
         if g.area < min_area:
             continue
         s = g.simplify(tol)

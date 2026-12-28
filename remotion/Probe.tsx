@@ -43,7 +43,7 @@ export const Probe: React.FC<(MapSceneProps | SceneProps) & { probe?: boolean }>
           return { id: p.id, stroke: parseFloat(getComputedStyle(p).strokeWidth) * m.a, pts };
         });
       const border = Array.from(root.querySelectorAll("rect")).find((r) => r.getAttribute("stroke"));
-      const hatch = root.querySelector('pattern[id^="sea_hatch"]');
+      const hatch = root.querySelector("[data-hatch]");
       const scale = border ? border.getScreenCTM()!.a : 1;
       // eslint-disable-next-line no-console
       console.log(
@@ -55,7 +55,7 @@ export const Probe: React.FC<(MapSceneProps | SceneProps) & { probe?: boolean }>
             routes: sample('path[id^="route_"]', 8),
             land: sample('path[id^="land_"]', 10),
             border: border ? box(border) : [0, 0, 1920, 1080],
-            hatch: hatch ? Number(hatch.getAttribute("width")) * scale : null,
+            hatch: hatch ? Number(hatch.getAttribute("data-hatch")) : null,
             scale,
           })
       );

@@ -18,7 +18,8 @@ const GAP = tokens.layout.label_min_gap ?? 12;
 const EDGE = tokens.layout.label_safe_padding ?? 24;
 const HOLD = 1.5;
 
-const serveUrl = await bundle({ entryPoint: path.resolve("remotion/index.ts"), publicDir: path.resolve("frames") });
+// BUNDLE: an existing `remotion bundle` folder, so parallel runs do not fight over the webpack cache
+const serveUrl = process.env.BUNDLE ?? (await bundle({ entryPoint: path.resolve("remotion/index.ts"), publicDir: path.resolve("frames") }));
 const inputProps = { probe: true };
 const base = await selectComposition({ serveUrl, id, inputProps, browserExecutable });
 const composition = { ...base, props: { ...base.props, probe: true } };
@@ -50,6 +51,7 @@ const fail = (k, frame, v) => {
 
 const frames = [...seen.values()].sort((a, b) => a.frame - b.frame);
 for (const f of frames) {
+  for (const l of f.labels) l.text = l.text.replace(/\n/g, " ");
   const visible = f.labels.filter((l) => l.opacity > 0.05);
   const title = f.title && f.title.opacity > 0.05 ? f.title : null;
   const on = visible.filter((l) => l.box[2] > 0 && l.box[0] < W && l.box[3] > 0 && l.box[1] < H);

@@ -236,13 +236,15 @@ HEAD = f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W
 LINE_G = '<g id="line" fill="none" stroke-linecap="round" stroke-linejoin="round">'
 
 
-def write(name, parts, amp=1.3, folder="frames"):
+def write(name, parts, amp=1.3, folder="frames", pad=0):
+    """pad: extra pixels drawn round the frame, for artwork that moves."""
     layers, geo = compile_scene(parts, amp)
     fill = "".join(f'<g id="{i}_fill">{f}</g>\n' for i, f, _ in layers if f)
     lin = "".join(f'<g id="{i}_line">{s}</g>\n' for i, _, s in layers if s)
     wb = TOKENS["woodblock"]
     os.makedirs(os.path.join(ROOT, folder), exist_ok=True)
     path = os.path.join(ROOT, folder, name)
+    os.makedirs(os.path.dirname(path), exist_ok=True)
     files = {
         "_fill": f'{HEAD}\n<g id="fill">\n{fill}</g>\n</svg>\n',
         "_line": f'{HEAD}\n{LINE_G}\n{lin}</g>\n</svg>\n',
@@ -250,6 +252,22 @@ def write(name, parts, amp=1.3, folder="frames"):
             f'<g id="fill" transform="translate({wb["offset_x"]} {wb["offset_y"]})">\n{fill}</g>\n{LINE_G}\n{lin}</g>\n</svg>\n',
     }
     for suffix, text in files.items():
+        if pad:
+            text = text.replace(f'viewBox="0 0 {W} {H}"', f'viewBox="{-pad} {-pad} {W + 2 * pad} {H + 2 * pad}"')
+            text = text.replace(f'width="{W}" height="{H}">', f'width="{W + 2 * pad}" height="{H + 2 * pad}">', 1)
         with open(path + suffix + ".svg", "w", encoding="utf-8") as f:
             f.write(text)
     return geo
+
+
+def write_layers(folder, layers, amp=1.0, pad=None):
+    """Separate artwork for things that move or appear on their own.
+
+    Each layer is planar inside itself. Bare paper areas (skin) are filled with paper so a
+    layer hides what is behind it.
+    """
+    for name, parts in layers.items():
+        for p in parts:
+            if not p.fill and p.stroke and p.shape.area > 0:
+                p.fill = PAPER
+        write(f"{folder}/{name}", parts, amp, pad=(pad or {}).get(name, 0))

@@ -6,6 +6,8 @@ import { Probe } from "./Probe";
 import tokens from "../config/style-tokens.json";
 import austronesiaMap from "../data/map_austronesia.json";
 import zhengHeMap from "../data/map_zheng_he.json";
+import beat02 from "../data/beat02.json";
+import beats from "../data/beats.json";
 import scenes from "../data/scenes.json";
 
 // Remotion types composition props as Record<string, unknown>.
@@ -36,12 +38,21 @@ export const Root = () => {
         height={tokens.canvas.viewportHeight}
         defaultProps={{ mapData: zhengHeMap as unknown as MapData, tokens: tokens as unknown as StyleTokens, probe: false }}
       />
-      {(scenes as SceneData[]).map((scene) => (
+      <Composition
+        id="Beat02"
+        component={ProbedScene}
+        durationInFrames={beat02.camera.duration_sec * fps}
+        fps={fps}
+        width={tokens.canvas.viewportWidth}
+        height={tokens.canvas.viewportHeight}
+        defaultProps={{ mapData: beat02 as unknown as MapData, tokens: tokens as unknown as StyleTokens, probe: false }}
+      />
+      {([...scenes, ...beats] as unknown as SceneData[]).map((scene) => (
         <Composition
           key={scene.id}
           id={scene.id}
           component={ProbedScene}
-          durationInFrames={5 * fps}
+          durationInFrames={(scene.duration_sec ?? 5) * fps}
           fps={fps}
           width={tokens.canvas.viewportWidth}
           height={tokens.canvas.viewportHeight}

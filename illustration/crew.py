@@ -1,0 +1,55 @@
+"""People at sea on Hokule'a in 1976: no likeness of any real person.
+
+The navigator is a solid silhouette. The two crew are plain figures in shorts and a T-shirt;
+no source for their clothing has been found yet, so it is a placeholder.
+Units as in characters.py: a standing figure is 400 high, origin at the feet, facing right.
+"""
+from shapely import affinity
+from shapely.ops import unary_union
+
+from characters import hand
+from svgkit import DETAIL, INK, OUTLINE, SHELL, Part, blob, ellipse, limb, line, rect
+
+
+def head(look_down=False, asleep=False):
+    face = blob([(-36, -372), (-38, -340), (-24, -312), (6, -302), (28, -310), (33, -328), (44, -337), (35, -350), (34, -374), (0, -396)])
+    hair = blob([(-20, -322), (-44, -334), (-50, -372), (-30, -404), (8, -410), (40, -392), (40, -372), (10, -378), (-8, -362), (-12, -336)])
+    eye = line((14, -345), (21, -341), (28, -345), smooth=True) if asleep else line((21, -352), (21, -341))
+    return [Part("head_face", face, details=[(eye, DETAIL, INK)]), Part("head_hair", hair, fill=INK, stroke=DETAIL),
+            Part("head_ear", ellipse(-8, -340, 8, 12), stroke=DETAIL)]
+
+
+def steering(shirt, shorts=SHELL):
+    """Standing, both hands on the sweep handle in front of the chest."""
+    far = limb([(4, -262), (44, -226), (92, -232)], 26, 22)
+    near_sleeve = limb([(-8, -262), (22, -222)], 40, 40)
+    near = limb([(10, -238), (36, -206), (84, -214)], 26, 22)
+    legs = [Part("leg_back", limb([(-14, -130), (-24, -70), (-34, -12)], 34, 26)), Part("leg_front", limb([(12, -130), (22, -70), (20, -12)], 34, 26))]
+    feet = [Part(f"foot_{i}", blob([(x - 14, 0), (x - 12, -16), (x + 10, -16), (x + 32, -4), (x + 32, 0)]), stroke=OUTLINE) for i, x in enumerate((-36, 18))]
+    body = blob([(-14, -304, 1), (-42, -284), (-42, -200), (-40, -140, 1), (36, -140, 1), (36, -210), (32, -284), (14, -304, 1)])
+    pants = blob([(-42, -160, 1), (38, -160, 1), (46, -84, 1), (0, -88), (-4, -96), (-10, -88), (-50, -84, 1)])
+    return ([Part("arm_far", far), Part("arm_far_hand", hand(98, -232, -90, True, .9))] + legs[:1] + feet[:1] + legs[1:] + feet[1:]
+            + [Part("shorts", pants, fill=shorts), Part("shirt", body, fill=shirt)] + head()
+            + [Part("arm_near", near), Part("arm_near_sleeve", near_sleeve, fill=shirt), Part("arm_near_hand", hand(92, -212, -90, True, .95))])
+
+
+def sleeping(shirt):
+    """On the back under a cover, head to the left. Origin: middle of the bunk, at the pad."""
+    h = [p.moved(lambda g: affinity.translate(affinity.rotate(affinity.translate(g, 0, 345), -90, origin=(0, 0)), -150, -48)) for p in head(asleep=True)]
+    body = blob([(-112, -4, 1), (-112, -56), (-70, -74), (0, -66), (80, -58), (168, -66), (186, -40), (188, -4, 1)])
+    arm = limb([(-84, -56), (-40, -34), (4, -50)], 28, 22)
+    cover = blob([(-24, -2, 1), (-28, -40), (-16, -74), (60, -64), (150, -62), (184, -76), (200, -44), (200, -2, 1)])
+    folds = [(line((20, -62), (36, -6)), DETAIL, INK), (line((96, -58), (110, -6)), DETAIL, INK)]
+    return h + [Part("shirt", body, fill=shirt), Part("arm", arm), Part("cover", cover, fill=SHELL, details=folds)]
+
+
+def navigator(pid="navigator"):
+    """Seated silhouette, facing forward, one hand resting on the rail. Origin: the seat."""
+    g = [ellipse(6, -212, 40, 46), blob([(-34, 0), (-44, -70), (-36, -140), (0, -166), (30, -140), (34, -60), (30, 0)]),
+         limb([(-4, -20), (74, -22)], 48, 40), limb([(74, -22), (78, 78)], 38, 28), limb([(72, 84), (108, 86)], 24, 20),
+         limb([(0, -142), (-34, -90), (-74, -72)], 30, 22), limb([(8, -140), (40, -90), (74, -52)], 30, 22), rect(-10, -176, 28, 30)]
+    return Part(pid, unary_union([x.buffer(0) for x in g]), fill=INK, stroke=0)
+
+
+def steering_silhouette(pid="helm"):
+    return Part(pid, unary_union([p.shape.buffer(0) for p in steering(SHELL)]).buffer(5).buffer(-3), fill=INK, stroke=0)

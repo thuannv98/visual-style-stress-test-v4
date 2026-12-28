@@ -1,6 +1,6 @@
-# NOTES: Khung 1 đến 4 và bảng nhân vật
+# NOTES: Khung 1 đến 4, bảng nhân vật và các cảnh 2, 11, 16, 17
 
-Nội dung các khung là giả định để thử phong cách, chưa phải hình cho video. Mọi hình tạo bằng code, không dùng mô hình tạo ảnh.
+Nội dung Khung 1 đến 4 là giả định để thử phong cách, chưa phải hình cho video. Mọi hình tạo bằng code, không dùng mô hình tạo ảnh.
 Mức xác thực: `PAGE` đã mở trang, `RECALL` từ trí nhớ và **chưa kiểm chứng**.
 
 Thời gian làm: khoảng 20 phút máy cho cả bộ, không đo riêng từng khung.
@@ -46,3 +46,31 @@ Hoa văn con dấu và các dòng chữ là họa tiết trừu tượng, không
 - `character_sheet.svg` để xem, `rig/candidate_*.svg` để dựng chuyển động: 3 tư thế, đi có 2 nhịp, mỗi phần là một nhóm có `data-pivot`.
 - Mặt: hai nét thẳng khi nhìn trước, hai cung nhẹ khi nhìn xuống. Không vẽ nét xếch.
 - Mỗi hình đều có `_fill` và `_line` riêng. Tệp gộp đã dịch lớp màu 4 px; tệp `_fill` thì chưa dịch.
+
+## Cảnh 2: Madagascar và Rapa Nui
+
+- Bờ biển như Khung 1. Dải vàng chỉ khoảng cách theo chiều đông, không phải đường đi. Rapa Nui vẽ thành chấm, không đúng kích thước.
+
+## Cảnh 11: thuyền có phao và thuyền hai thân
+
+| Chi tiết | Cơ sở | Mức |
+|---|---|---|
+| Thân chữ V bo tròn, đòn ngang buộc vào mạn, sàn ván nhẹ | [Ghi chú thiết kế của Herb Kāne](https://archive.hokulea.com/designing.html), nói về Hōkūleʻa | PAGE |
+| Phao, chốt nối phao, tỷ lệ giữa hai thuyền | Hình khái quát, không theo một chiếc thuyền cụ thể | RECALL |
+| Giỏ củ, lợn, cây con bọc rễ | Minh họa cho lời đọc; hình dáng giỏ và bọc rễ là tự dựng | RECALL |
+
+## Cảnh 16 và 17: Hōkūleʻa
+
+Chỉ đọc được bản vẽ và chữ. **Chưa xem được ảnh chụp nào.**
+
+| Chi tiết | Cơ sở | Mức |
+|---|---|---|
+| Dài 64 ft 9 in, mớn nước 2 ft 6 in, mái chèo lái ở đuôi, bạt phủ chỗ ngủ, ghế hoa tiêu, lan can | [Bản vẽ](https://hokulea.com/wp-content/uploads/hokulea-diagram.pdf) | PAGE |
+| Chỗ ngủ dọc hai bên sàn, dưới bạt, khoảng 6 × 3 ft, hai người dùng chung; bệ hoa tiêu ở phía sau | [Đời sống trên thuyền](https://archive.hokulea.com/ike/canoe_living/daily_life.html) | PAGE |
+| Mái chèo lái dài khoảng 18 ft trên trục, luôn có người giữ; đồ dự trữ trong thân; buồm càng cua | [Smithsonian](https://www.smithsonianmag.com/smithsonian-institution/nine-days-sailor-scholars-life-aboard-canoe-circumnavigating-globe-180959369/) | PAGE |
+| Màu buồm: [Soundings 2016](https://soundingsonline.com/boats/hokulea-is-more-than-just-an-ocean-voyaging-canoe/) tả buồm đỏ. Ở đây vẽ màu vàng nhạt, vì đỏ chỉ dành cho điểm nhìn. Chưa rõ màu buồm năm 1976 | Quy ước | PAGE |
+| Dáng đuôi, vị trí cột buồm, đường khâu buồm, hình bệ hoa tiêu, đồ trong khoang, trang phục | Tái dựng | RECALL |
+
+- Chỉ vẽ nửa đuôi của một thân; cột buồm thứ hai nằm ngoài khung.
+- Hoa tiêu là bóng người, không có nét mặt, không phải chân dung Mau Piailug.
+- Lịch 4 giờ làm, 8 giờ nghỉ là nếp thường ngày trên Hōkūleʻa, không phải lịch riêng của chuyến 1976.

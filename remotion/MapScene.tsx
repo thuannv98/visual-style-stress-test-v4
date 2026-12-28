@@ -49,6 +49,18 @@ export interface MilestoneItem {
   label_box?: LabelBox;
   /** Draw a line from the label to the milestone. */
   leader?: boolean;
+  /** Turn the island clay red: the focal point. */
+  lit?: boolean;
+}
+
+/** A bar that measures the longitude between two places. */
+export interface SpanConfig {
+  from_lon: number;
+  to_lon: number;
+  lat: number;
+  start_sec: number;
+  end_sec: number;
+  out_sec?: number;
 }
 
 export interface LabelBox {
@@ -82,6 +94,7 @@ export interface MapData {
   milestones: MilestoneItem[];
   routes: RouteItem[];
   overview?: OverviewConfig;
+  span?: SpanConfig;
 }
 
 export interface StyleTokens {
@@ -150,6 +163,13 @@ function buildPolylinePath(waypoints: [number, number][], proj: ProjectionConfig
   return `M ${pts.map(([x, y]) => `${x},${y}`).join(" L ")}`;
 }
 
+function nearestLand(lands: LandmassItem[], lon: number, lat: number): LandmassItem {
+  const wrap = (v: number) => (v < 0 ? v + 360 : v);
+  const far = (lm: LandmassItem) =>
+    lm.coords.reduce((s, [x, y]) => s + Math.hypot(wrap(x) - wrap(lon), y - lat), 0) / lm.coords.length;
+  return lands.reduce((a, b) => (far(b) < far(a) ? b : a));
+}
+
 export const MapScene: React.FC<MapSceneProps> = ({ mapData, tokens }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
@@ -213,7 +233,15 @@ export const MapScene: React.FC<MapSceneProps> = ({ mapData, tokens }) => {
   const compDetailStroke = Number((detailStroke / zoomScale).toFixed(2));
   const compHatchStroke = Number((tokens.sea_pattern.stroke_width / zoomScale).toFixed(2));
   // Hatch, grain and dashes keep their screen size, like the strokes, so nothing gets denser on pull-back.
+  // Drawn as whole lines: a repeating tile left a small break in every line.
   const hatchTile = tokens.sea_pattern.tile_size / zoomScale;
+  const [hx1, hy1, hx2, hy2] = [margin, margin, canvasW - margin, canvasH - margin];
+  let hatchPath = "";
+  for (let c = Math.ceil((hx1 + hy1) / hatchTile) * hatchTile; c < hx2 + hy2; c += hatchTile) {
+    const xa = Math.max(hx1, c - hy2);
+    const xb = Math.min(hx2, c - hy1);
+    if (xb > xa) hatchPath += `M${xa.toFixed(1)} ${(c - xa).toFixed(1)}L${xb.toFixed(1)} ${(c - xb).toFixed(1)}`;
+  }
   const grainStep = tokens.woodblock.paper_grain_step / zoomScale;
   const dashPattern = tokens.motion.dash_pattern
     .split(",")
@@ -267,6 +295,15 @@ export const MapScene: React.FC<MapSceneProps> = ({ mapData, tokens }) => {
   const titleStyle: React.CSSProperties =
     state === "overview" ? inkStampStyle(overviewSec) : { ...inkStampStyle(0.1), ...(titleOut < 1 ? { opacity: titleOut } : {}) };
 
+  const span = mapData.span;
+  const spanBox = span && {
+    x1: projectCoord(span.from_lon, span.lat, proj, margin)[0],
+    x2: projectCoord(span.to_lon, span.lat, proj, margin)[0],
+    y: projectCoord(span.from_lon, span.lat, proj, margin)[1],
+    t: interpolate(frame, [span.start_sec * fps, span.end_sec * fps], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: easingFn }),
+    opacity: span.out_sec === undefined ? 1 : interpolate(frame, [span.out_sec * fps, span.out_sec * fps + 15], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }),
+  };
+
   return (
     <AbsoluteFill style={{ backgroundColor: pal.paper, overflow: "hidden" }}>
       <div
@@ -280,21 +317,6 @@ export const MapScene: React.FC<MapSceneProps> = ({ mapData, tokens }) => {
       >
         <svg xmlns="http://www.w3.org/2000/svg" viewBox={`0 0 ${canvasW} ${canvasH}`} width={canvasW} height={canvasH}>
           <defs>
-            <pattern
-              id={`sea_hatch_${mapData.id}`}
-              width={hatchTile}
-              height={hatchTile}
-              patternUnits="userSpaceOnUse"
-            >
-              <line
-                x1={0}
-                y1={hatchTile}
-                x2={hatchTile}
-                y2={0}
-                stroke={pal.indigo}
-                strokeWidth={compHatchStroke}
-              />
-            </pattern>
             <pattern
               id={`paper_grain_${mapData.id}`}
               width={grainStep}
@@ -340,15 +362,29 @@ export const MapScene: React.FC<MapSceneProps> = ({ mapData, tokens }) => {
             y={margin}
             width={canvasW - margin * 2}
             height={canvasH - margin * 2}
-            fill={`url(#sea_hatch_${mapData.id})`}
+            fill="none"
             stroke={pal.ink_black}
             strokeWidth={compPrimaryStroke}
           />
+          <path data-hatch={hatchTile * zoomScale} d={hatchPath} fill="none" stroke={pal[tokens.sea_pattern.color_key as "indigo"]} strokeWidth={compHatchStroke} />
 
           <g transform={`translate(${tokens.woodblock.offset_x / zoomScale}, ${tokens.woodblock.offset_y / zoomScale})`} fill={pal.shell_white}>
             {mapData.landmasses.map((lm) => (
               <path key={`fill_${lm.id}`} d={buildPolygonPath(lm.coords, proj, margin)} />
             ))}
+            {mapData.milestones
+              .filter((ms) => ms.lit)
+              .map((ms) => {
+                const lm = nearestLand(mapData.landmasses, ms.lon, ms.lat);
+                return (
+                  <path
+                    key={`lit_${ms.id}`}
+                    d={buildPolygonPath(lm.coords, proj, margin)}
+                    fill={pal.vermilion}
+                    style={{ opacity: inkStampStyle(ms.trigger_sec ?? 0).opacity }}
+                  />
+                );
+              })}
           </g>
 
           <g fill="none" stroke={pal.ink_black} strokeLinecap="round" strokeLinejoin="round">
@@ -373,11 +409,20 @@ export const MapScene: React.FC<MapSceneProps> = ({ mapData, tokens }) => {
             ))}
           </g>
 
+          {spanBox && spanBox.t > 0 && (
+            <g style={{ opacity: spanBox.opacity }} stroke={pal.ink_black} strokeWidth={detailStroke} strokeLinecap="round">
+              <rect x={spanBox.x1} y={spanBox.y - 16} width={(spanBox.x2 - spanBox.x1) * spanBox.t} height={32} fill={pal.ochre} />
+              <line x1={spanBox.x1} y1={spanBox.y - 40} x2={spanBox.x1} y2={spanBox.y + 28} strokeWidth={primaryStroke} />
+              {spanBox.t === 1 && <line x1={spanBox.x2} y1={spanBox.y - 40} x2={spanBox.x2} y2={spanBox.y + 28} strokeWidth={primaryStroke} />}
+            </g>
+          )}
+
           {mapData.milestones.map((ms) => {
             const [cx, cy] = projectCoord(ms.lon, ms.lat, proj, margin);
+            if (ms.lit && nearestLand(mapData.landmasses, ms.lon, ms.lat).size === "large") return null;
             return (
               <g key={`ms_${ms.id}`} style={{ opacity: inkStampStyle(ms.trigger_sec ?? 0).opacity }}>
-                <circle cx={cx} cy={cy} r={8 / zoomScale} fill={pal.paper} stroke={pal.ink_black} strokeWidth={compDetailStroke} />
+                <circle cx={cx} cy={cy} r={(ms.lit ? 13 : 8) / zoomScale} fill={ms.lit ? pal.vermilion : pal.paper} stroke={pal.ink_black} strokeWidth={compDetailStroke} />
               </g>
             );
           })}
@@ -432,7 +477,9 @@ export const MapScene: React.FC<MapSceneProps> = ({ mapData, tokens }) => {
             fontSize: l.ms.sub_label ? tokens.typography.sub_label_size : tokens.typography.label_size,
             fontWeight: "bold",
             color: pal.ink_black,
-            whiteSpace: "nowrap",
+            whiteSpace: "pre",
+            lineHeight: 1.1,
+            textAlign: "center",
             ...inkStampStyle(l.stampSec),
           }}
         >
@@ -440,7 +487,7 @@ export const MapScene: React.FC<MapSceneProps> = ({ mapData, tokens }) => {
         </div>
       ))}
 
-      {state !== "moving" && (
+      {mapData.title && state !== "moving" && (
       <div
         style={{
           position: "absolute",

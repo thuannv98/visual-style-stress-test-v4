@@ -1,5 +1,5 @@
 {
-  "version": "0.2.0-v11",
+  "version": "0.3.0-v12",
   "canvas": {
     "viewportWidth": 1920,
     "viewportHeight": 1080,
@@ -42,10 +42,10 @@
   "typography": {
     "heading_family": "Gelasio, Georgia, serif",
     "label_family": "Gelasio, Georgia, serif",
-    "title_size": 44,
-    "label_size": 38,
-    "sub_label_size": 36,
-    "min_font_size": 36
+    "title_size": 52,
+    "label_size": 48,
+    "sub_label_size": 48,
+    "min_font_size": 48
   },
   "motion": {
     "fps": 30,

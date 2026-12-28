@@ -1,28 +1,25 @@
 [
   {"id": "Frame2", "svg": "frame2_ship", "labels": [
-    {"id": "bulkhead", "text": "Watertight wall", "x": 1130, "y": 980, "w": 320, "h": 60, "to": [1106, 880], "focal": true},
-    {"id": "crew", "text": "Crew deck", "x": 1664, "y": 610, "w": 205, "h": 60, "to": [1500, 660]},
-    {"id": "cargo", "text": "Cargo", "x": 560, "y": 990, "w": 150, "h": 60, "to": [692, 832]},
-    {"id": "rudder", "text": "Rudder", "x": 40, "y": 590, "w": 165, "h": 60, "to": [232, 612]},
-    {"id": "guess", "text": "Dashed: reconstructed", "x": 1420, "y": 60, "w": 430, "h": 60}
+    {"id": "bulkhead", "text": "Watertight wall", "x": 1130, "y": 975, "w": 430, "h": 76, "to": [1106, 880], "focal": true},
+    {"id": "crew", "text": "Crew deck", "x": 1600, "y": 215, "w": 290, "h": 76, "to": [1500, 650]},
+    {"id": "guess", "text": "Dashed: a guess", "x": 1370, "y": 60, "w": 520, "h": 76}
   ]},
   {"id": "Frame3", "svg": "frame3_exam", "labels": [
-    {"id": "seal", "text": "Official seal", "x": 960, "y": 960, "w": 270, "h": 60, "to": [1216, 798], "focal": true},
-    {"id": "tent", "text": "His own tent", "x": 1590, "y": 160, "w": 270, "h": 60, "to": [1590, 392]},
-    {"id": "tower", "text": "Watchtower", "x": 330, "y": 190, "w": 250, "h": 60, "to": [310, 300]}
+    {"id": "seal", "text": "Official seal", "x": 890, "y": 966, "w": 350, "h": 76, "to": [1216, 798], "focal": true},
+    {"id": "tent", "text": "His own tent", "x": 1510, "y": 90, "w": 350, "h": 76, "to": [1590, 392]},
+    {"id": "tower", "text": "Watchtower", "x": 330, "y": 170, "w": 330, "h": 76, "to": [310, 300]}
   ]},
   {"id": "Frame4", "svg": "frame4_borobudur", "labels": [
-    {"id": "climb", "text": "The climb", "x": 1010, "y": 964, "w": 220, "h": 60, "to": [962, 950], "focal": true},
-    {"id": "round", "text": "3 round levels", "x": 1400, "y": 380, "w": 300, "h": 60, "to": [1290, 560]},
-    {"id": "square", "text": "6 square levels", "x": 180, "y": 470, "w": 310, "h": 60, "to": [420, 690]},
-    {"id": "person", "text": "A person", "x": 590, "y": 964, "w": 205, "h": 60, "to": [838, 926]}
+    {"id": "climb", "text": "The climb", "x": 1010, "y": 972, "w": 280, "h": 76, "to": [962, 950], "focal": true},
+    {"id": "round", "text": "3 round levels", "x": 1400, "y": 350, "w": 400, "h": 76, "to": [1290, 560]},
+    {"id": "square", "text": "6 square levels", "x": 120, "y": 440, "w": 410, "h": 76, "to": [420, 690]}
   ]},
   {"id": "CharacterSheet", "svg": "character_sheet", "labels": [
-    {"id": "a", "text": "Standing", "x": 170, "y": 920, "w": 200, "h": 60},
-    {"id": "b", "text": "Walking 1", "x": 555, "y": 920, "w": 210, "h": 60},
-    {"id": "c", "text": "Walking 2", "x": 945, "y": 920, "w": 210, "h": 60},
-    {"id": "d", "text": "Writing", "x": 1445, "y": 920, "w": 180, "h": 60},
-    {"id": "e", "text": "Front", "x": 590, "y": 330, "w": 140, "h": 60},
-    {"id": "f", "text": "Profile", "x": 960, "y": 330, "w": 170, "h": 60}
+    {"id": "a", "text": "Standing", "x": 145, "y": 920, "w": 250, "h": 76},
+    {"id": "b", "text": "Walking 1", "x": 520, "y": 920, "w": 275, "h": 76},
+    {"id": "c", "text": "Walking 2", "x": 910, "y": 920, "w": 280, "h": 76},
+    {"id": "d", "text": "Writing", "x": 1420, "y": 920, "w": 230, "h": 76},
+    {"id": "e", "text": "Front", "x": 570, "y": 325, "w": 180, "h": 76},
+    {"id": "f", "text": "Profile", "x": 940, "y": 325, "w": 220, "h": 76}
   ]}
 ]

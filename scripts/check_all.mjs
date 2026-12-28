@@ -1,12 +1,16 @@
 /** Runs check_motion.mjs on every composition, two at a time. BROWSER sets the Chrome to use. */
+import { bundle } from "@remotion/bundler";
 import { spawn } from "node:child_process";
+import path from "node:path";
 
-const jobs = [["Frame1", 5], ["ZhengHeDemo", 5], ["Frame2", 150], ["Frame3", 150], ["Frame4", 150], ["CharacterSheet", 150]];
+const jobs = [["Frame1", 5], ["ZhengHeDemo", 15], ["Beat02", 15], ["Beat11", 15], ["Beat16", 15], ["Beat17", 15], ["Frame2", 150], ["Frame3", 150], ["Frame4", 150], ["CharacterSheet", 150]];
+// One build for all runs: separate builds at the same time break each other's cache.
+const BUNDLE = process.env.BUNDLE ?? (await bundle({ entryPoint: path.resolve("remotion/index.ts"), publicDir: path.resolve("frames") }));
 let failed = 0;
 const run = async () => {
   for (let job; (job = jobs.shift()); ) {
     await new Promise((done) => {
-      const p = spawn("node", ["scripts/check_motion.mjs", ...job.map(String)]);
+      const p = spawn("node", ["scripts/check_motion.mjs", ...job.map(String)], { env: { ...process.env, BUNDLE } });
       let out = "";
       p.stdout.on("data", (d) => (out += d));
       p.stderr.on("data", (d) => (out += d));

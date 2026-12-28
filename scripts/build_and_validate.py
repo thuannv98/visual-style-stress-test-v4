@@ -70,7 +70,7 @@ if __name__ == "__main__":
         build_map(data, stem)
         print(f"=== DỮ LIỆU BẢN ĐỒ: {src} ===")
         good = route_on_land(data) and good
-    for script in sorted(glob.glob("illustration/frame*.py") + glob.glob("illustration/character_sheet.py")):
+    for script in sorted(glob.glob("illustration/frame*.py") + glob.glob("illustration/beat*.py") + ["illustration/hokulea.py"] + glob.glob("illustration/character_sheet.py")):
         subprocess.run([sys.executable, script], check=True)
     for svg in sorted(glob.glob("frames/**/*.svg", recursive=True)):
         good = check(os.path.abspath(svg)) and good
