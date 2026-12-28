@@ -93,6 +93,8 @@ export interface RouteItem {
   quiet?: boolean;
   /** The line fades back from this second. */
   dim_sec?: number;
+  /** The line fades away completely, ending at this second. */
+  out_sec?: number;
   waypoints: [number, number][];
 }
 
@@ -437,7 +439,7 @@ export const MapScene: React.FC<MapSceneProps> = ({ mapData, tokens }) => {
                 id={rt.id}
                 d={buildPolylinePath(rt.waypoints, proj, margin)}
                 stroke={rt.quiet ? pal.ink_black : undefined}
-                opacity={rt.dim_sec === undefined ? 1 : interpolate(frame, [rt.dim_sec * fps, rt.dim_sec * fps + 12], [1, 0.3], { extrapolateLeft: "clamp", extrapolateRight: "clamp" })}
+                opacity={rt.out_sec !== undefined ? interpolate(frame, [(rt.out_sec - 1.4) * fps, rt.out_sec * fps], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }) : rt.dim_sec === undefined ? 1 : interpolate(frame, [rt.dim_sec * fps, rt.dim_sec * fps + 12], [1, 0.3], { extrapolateLeft: "clamp", extrapolateRight: "clamp" })}
                 strokeDasharray={rt.is_dashed ?? mapData.isDashed ? dashPattern : undefined}
               />
             ))}

@@ -19,5 +19,6 @@ if __name__ == "__main__":
     layers["hand"] = [Part("hand_paper", HAND, fill=PAPER, stroke=0)]
     for i in range(5):
         layers[f"finger_{i}"] = filled(i, OCHRE)
-    layers["hand_lines"] = [Part("hand", HAND.buffer(-1), stroke=0, details=[(HAND.boundary, OUTLINE, INK, "free")] + creases() + [(WAKE, OUTLINE, RED, "free")])]
+    layers["hand_lines"] = [Part("hand", HAND.buffer(-1), stroke=0, details=[(HAND.boundary, OUTLINE, INK, "free")] + creases())]
+    layers["crease_red"] = [free("crease_red", (WAKE, OUTLINE, RED))]
     write_layers("beats/beat27", layers, pad={"canoe": 900})

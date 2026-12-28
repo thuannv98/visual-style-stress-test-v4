@@ -21,6 +21,8 @@ export interface SceneLabel {
   faint?: boolean;
   /** The single label that may be red. */
   focal?: boolean;
+  /** Seconds the fade takes at either end. Left out: a 4-frame stamp. */
+  fade?: number;
   /** Seconds. Left out: visible from the start, or until the end. */
   in?: number;
   out?: number;
@@ -31,12 +33,13 @@ export interface SceneLayer {
   svg: string;
   in?: number;
   out?: number;
+  fade?: number;
   /** Pixels drawn beyond the frame on every side, so a moving layer has no bare edge. */
   pad?: number;
   /** Slow rise and fall with the swell. */
   bob?: { dy: number; rot?: number; period: number; phase?: number; rotPhase?: number; origin?: [number, number] };
   /** Constant drift, repeating every `every` pixels. Sideways unless axis is y. */
-  drift?: { perSec: number; every: number; axis?: "y" };
+  drift?: { perSec: number; every: number; axis?: "y"; from?: number };
   /** Travel in a straight line between two offsets, starting and ending at these seconds. */
   slide?: { from: [number, number]; to: [number, number]; start: number; end: number; ease?: boolean };
   /** Uncover the layer from one x to another, as a line being drawn. */
@@ -55,7 +58,7 @@ export interface SceneData {
   /** A map shown for part of the scene, under the scene's own labels. `data` is filled in by Root from data/<file>.json. */
   map?: { file: string; in: number; out: number; behind?: boolean; data?: MapData };
   /** Slow push toward a point that stays where it is. Line widths do not grow. */
-  camera?: { in: number; out: number; scale: number; focus: [number, number] };
+  camera?: { in: number; out: number; from?: number; scale: number; focus: [number, number] };
   labels: SceneLabel[];
 }
 
@@ -74,12 +77,14 @@ export const IllustrationScene: React.FC<SceneProps> = ({ scene, tokens }) => {
   const { fps } = useVideoConfig();
   const sec = useCurrentFrame() / fps;
   // appears like a stamp over 4 frames; leaves the same way
-  const shown = (l: { in?: number; out?: number }) =>
-    Math.min(l.in === undefined ? 1 : clamp((sec - l.in) * 7.5), l.out === undefined ? 1 : clamp((l.out - sec) * 7.5));
+  const shown = (l: { in?: number; out?: number; fade?: number }) => {
+    const rate = l.fade ? 1 / l.fade : 7.5;
+    return Math.min(l.in === undefined ? 1 : clamp((sec - l.in) * rate), l.out === undefined ? 1 : clamp((l.out - sec) * rate));
+  };
   const { width: W, height: H } = useVideoConfig();
   const cam = scene.camera;
   const ease = (p: number) => (p < 0.5 ? 4 * p ** 3 : 1 - (2 - 2 * p) ** 3 / 2);
-  const zoom = cam ? 1 + (cam.scale - 1) * ease(clamp((sec - cam.in) / (cam.out - cam.in))) : 1;
+  const zoom = cam ? (cam.from ?? 1) + (cam.scale - (cam.from ?? 1)) * ease(clamp((sec - cam.in) / (cam.out - cam.in))) : 1;
   const [fx, fy] = cam?.focus ?? [0, 0];
   const view = ([x, y]: [number, number]): [number, number] => [fx + (x - fx) * zoom, fy + (y - fy) * zoom];
   // Zoom by drawing the image larger, not by a transform: the browser then keeps every line at its own width.
@@ -103,7 +108,7 @@ export const IllustrationScene: React.FC<SceneProps> = ({ scene, tokens }) => {
       const turn = l.bob.rot ? `translate(${ox}px, ${oy}px) rotate(${deg.toFixed(3)}deg) translate(${-ox}px, ${-oy}px)` : "";
       return `translateY(${(at(phase) * l.bob.dy * zoom).toFixed(1)}px) ${turn}`;
     }
-    return l.drift ? `translate${l.drift.axis === "y" ? "Y" : "X"}(${(((t * l.drift.perSec) % l.drift.every) * zoom).toFixed(1)}px)` : undefined;
+    return l.drift ? `translate${l.drift.axis === "y" ? "Y" : "X"}(${((((l.drift.from ?? 0) + t * l.drift.perSec) % l.drift.every) * zoom).toFixed(1)}px)` : undefined;
   };
   const map = scene.map?.data && (
     <Sequence from={Math.round(scene.map.in * fps)} durationInFrames={Math.round((scene.map.out - scene.map.in) * fps)} style={{ opacity: scene.map.behind ? 1 : shown(scene.map) }}>

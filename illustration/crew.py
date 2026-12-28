@@ -1,7 +1,7 @@
 """People at sea on Hokule'a in 1976: no likeness of any real person.
 
-The navigator is a solid silhouette. The two crew are plain figures in shorts and a T-shirt;
-no source for their clothing has been found yet, so it is a placeholder.
+Everyone is a silhouette. The two who swap places in beat 17 wear one plain coloured top each,
+which marks who is who and is not a record of what the crew wore.
 Units as in characters.py: a standing figure is 400 high, origin at the feet, facing right.
 """
 from shapely import affinity
@@ -67,6 +67,21 @@ def silhouette(parts, pid):
 def navigator(pid="navigator"):
     """Seated silhouette, facing forward, one hand resting on the rail. Origin: the seat."""
     return silhouette(navigator_drawn(SHELL), pid)
+
+
+def steering_top(shirt):
+    """At the sweep: a silhouette with one coloured top, so two people who swap can be told apart."""
+    parts = steering(shirt)
+    flat = lambda p, fill: Part(p.id, p.shape.buffer(0), fill=fill, stroke=0)
+    pick = {p.id: p for p in parts}
+    return [silhouette(parts, "figure"), flat(pick["shirt"], shirt), silhouette([pick["arm_near"], pick["arm_near_hand"]], "arm_near"), flat(pick["arm_near_sleeve"], shirt)]
+
+
+def sleeping_top(shirt):
+    """Asleep: the same treatment, under a cover."""
+    pick = {p.id: p for p in sleeping(shirt)}
+    return [silhouette([p for k, p in pick.items() if k.startswith("head")] + [pick["shirt"]], "figure"), Part("shirt", pick["shirt"].shape, fill=shirt, stroke=0),
+            Part("arm", pick["arm"].shape, fill=INK, stroke=0), pick["cover"]]
 
 
 def standing_silhouette(pid="person"):

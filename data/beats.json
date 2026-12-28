@@ -51,7 +51,7 @@
     {"id": "canoe", "text": "Hōkūleʻa, 1976", "x": 90, "y": 90, "w": 420, "h": 76, "in": 4.0},
     {"id": "mau", "text": "Mau Piailug", "x": 90, "y": 330, "w": 340, "h": 76, "in": 10.4, "focal": true, "to": [612, 505], "dot": false}
   ] },
-  { "id": "Beat17b", "duration_sec": 14, "layers": [
+  { "id": "Beat17b", "duration_sec": 14, "camera": {"in": 0, "out": 6.9, "from": 1.13, "scale": 1, "focus": [655, 560]}, "layers": [
     {"svg": "beats/beat17/sun", "out": 7.0},
     {"svg": "beats/beat17/night", "in": 7.0},
     {"svg": "beats/beat17/sea_back"},
@@ -61,12 +61,12 @@
     {"svg": "beats/beat17/helm_b", "in": 7.0},
     {"svg": "beats/beat17/deck_navigator"},
     {"svg": "beats/beat17/canoe"},
-    {"svg": "beats/beat17/sea_front", "pad": 240, "drift": {"perSec": 24, "every": 240}},
-    {"svg": "beats/beat17/cut"},
-    {"svg": "beats/beat17/bed_a", "out": 7.0},
+    {"svg": "beats/beat17/sea_front", "pad": 240, "drift": {"perSec": 24, "every": 240, "from": 216}},
+    {"svg": "beats/beat17/cut", "in": 0.9},
+    {"svg": "beats/beat17/bed_a", "out": 7.0, "in": 0.9},
     {"svg": "beats/beat17/bed_b", "in": 7.0}
   ], "labels": [
-    {"id": "on", "text": "4 hours on", "x": 720, "y": 226, "w": 310, "h": 76, "in": 1.2},
+    {"id": "on", "text": "4 hours on", "x": 690, "y": 186, "w": 310, "h": 76, "in": 1.2},
     {"id": "off", "text": "8 hours off", "x": 1530, "y": 576, "w": 320, "h": 76, "in": 2.6, "focal": true}
   ] },
   { "id": "Beat01", "duration_sec": 8, "layers": [
@@ -233,12 +233,13 @@
     {"svg": "beats/beat27/wake", "out": 3.5},
     {"svg": "beats/beat27/canoe", "out": 2.4, "pad": 900, "slide": {"from": [0, 0], "to": [260, 20], "start": 0, "end": 2.4}},
     {"svg": "beats/beat27/hand", "in": 3.2},
-    {"svg": "beats/beat27/finger_0", "in": 9.4},
-    {"svg": "beats/beat27/finger_1", "in": 9.85},
-    {"svg": "beats/beat27/finger_2", "in": 10.3},
-    {"svg": "beats/beat27/finger_3", "in": 10.75},
-    {"svg": "beats/beat27/finger_4", "in": 11.2},
-    {"svg": "beats/beat27/hand_lines", "in": 3.2}
+    {"svg": "beats/beat27/finger_0", "in": 9.0},
+    {"svg": "beats/beat27/finger_1", "in": 9.45},
+    {"svg": "beats/beat27/finger_2", "in": 9.9},
+    {"svg": "beats/beat27/finger_3", "in": 10.35},
+    {"svg": "beats/beat27/finger_4", "in": 10.8},
+    {"svg": "beats/beat27/hand_lines", "in": 3.2},
+    {"svg": "beats/beat27/crease_red", "in": 3.7, "wipe": {"from": 800, "to": 1145, "start": 3.7, "end": 8.9}}
   ], "labels": [
 
   ] },
@@ -264,16 +265,27 @@
     {"id": "n", "text": "Not exact find sites", "x": 1250, "y": 110, "w": 500, "h": 76, "in": 3.8}
   ] },
   { "id": "Beat08", "duration_sec": 16, "map": {"file": "beat08", "in": 0, "out": 16, "behind": true}, "layers": [
+    {"svg": "beats/beat07/icon_0", "out": 1.6, "fade": 1.4},
+    {"svg": "beats/beat07/icon_1", "out": 1.6, "fade": 1.4},
+    {"svg": "beats/beat07/icon_2", "out": 1.6, "fade": 1.4},
+    {"svg": "beats/beat07/icon_3", "out": 1.6, "fade": 1.4},
+    {"svg": "beats/beat07/icon_4", "out": 1.6, "fade": 1.4},
+    {"svg": "beats/beat07/icon_5", "out": 1.6, "fade": 1.4},
+    {"svg": "beats/beat07/icon_6", "out": 1.6, "fade": 1.4},
+    {"svg": "beats/beat07/icon_7_new", "out": 1.6, "fade": 1.4},
     {"svg": "beats/beat08/threads_taiwan", "in": 9.2, "wipe": {"from": 1700, "to": 440, "start": 9.2, "end": 11.2}},
     {"svg": "beats/beat08/end_taiwan", "in": 11.0},
     {"svg": "beats/beat08/threads_luzon", "in": 12.4, "wipe": {"from": 1700, "to": 440, "start": 12.4, "end": 14.0}},
     {"svg": "beats/beat08/end_luzon", "in": 13.9},
-    {"svg": "beats/beat08/glow", "in": 5.6},
-    {"svg": "beats/beat08/light_0", "in": 3.8},
-    {"svg": "beats/beat08/light_1", "in": 4.2},
-    {"svg": "beats/beat08/light_2", "in": 4.6},
-    {"svg": "beats/beat08/light_3", "in": 5.0}
+    {"svg": "beats/beat08/glow", "in": 5.0},
+    {"svg": "beats/beat08/light_0", "in": 1.3},
+    {"svg": "beats/beat08/light_1", "in": 2.3},
+    {"svg": "beats/beat08/light_2", "in": 3.3},
+    {"svg": "beats/beat08/light_3", "in": 4.3}
   ], "labels": [
+    {"id": "old_p", "text": "Pottery", "x": 670, "y": 112, "w": 240, "h": 76, "out": 1.6, "fade": 1.4},
+    {"id": "old_s", "text": "Stone tools", "x": 730, "y": 280, "w": 320, "h": 76, "out": 1.6, "fade": 1.4},
+    {"id": "old_n", "text": "Not exact find sites", "x": 1250, "y": 110, "w": 500, "h": 76, "out": 1.6, "fade": 1.4},
     {"id": "v", "text": "Vanuatu\nand Tonga", "x": 1520, "y": 560, "w": 270, "h": 130, "in": 5.4},
     {"id": "t", "text": "Taiwan", "x": 520, "y": 96, "w": 230, "h": 76, "in": 11.1},
     {"id": "p", "text": "Philippines", "x": 584, "y": 420, "w": 290, "h": 76, "in": 14.0}
@@ -309,19 +321,27 @@
     {"id": "r", "text": "Route unknown", "x": 560, "y": 820, "w": 390, "h": 76, "in": 13.0}
   ] },
   { "id": "Beat23", "duration_sec": 20, "layers": [
-    {"svg": "beats/beat23/comoros"},
-    {"svg": "beats/beat23/madagascar"},
-    {"svg": "beats/beat23/rice_old", "in": 6.0},
-    {"svg": "beats/beat23/mung_old", "in": 6.6},
-    {"svg": "beats/beat23/focus", "in": 7.2},
-    {"svg": "beats/beat23/rice_new", "in": 10.6}
+    {"svg": "beats/beat23/soil_3", "out": 16.1},
+    {"svg": "beats/beat23/soil_2", "in": 1.2, "out": 16.1},
+    {"svg": "beats/beat23/soil_1", "in": 2.4, "out": 16.1},
+    {"svg": "beats/beat23/soil_0", "in": 3.6, "out": 16.1},
+    {"svg": "beats/beat23/rice_old", "in": 6.0, "out": 16.1},
+    {"svg": "beats/beat23/mung_old", "in": 6.6, "out": 16.1},
+    {"svg": "beats/beat23/focus", "in": 7.2, "out": 16.1},
+    {"svg": "beats/beat23/rice_new", "in": 10.6, "out": 16.1},
+    {"svg": "beats/beat23/island", "in": 16.1},
+    {"svg": "beats/beat23/from_asia", "in": 16.5, "wipe": {"from": 1610, "to": 950, "start": 16.5, "end": 18.0}},
+    {"svg": "beats/beat23/from_africa", "in": 16.5, "wipe": {"from": 310, "to": 970, "start": 16.5, "end": 18.0}},
+    {"svg": "beats/beat23/meeting", "in": 18.0}
   ], "labels": [
     {"id": "c0", "text": "Comoros", "x": 385, "y": 194, "w": 240, "h": 76, "out": 5.65},
     {"id": "m0", "text": "Madagascar", "x": 1255, "y": 194, "w": 320, "h": 76, "out": 10.05},
-    {"id": "c", "text": "Comoros:\nrice, mung beans", "x": 285, "y": 140, "w": 440, "h": 130, "in": 5.7},
-    {"id": "m", "text": "Madagascar:\nrice, later", "x": 1240, "y": 140, "w": 350, "h": 130, "in": 10.1},
-    {"id": "q", "text": "?", "x": 1360, "y": 760, "w": 110, "h": 110, "in": 13.6, "size": 110, "faint": true},
-    {"id": "e", "text": "Earlier arrivals: debated", "x": 1105, "y": 940, "w": 620, "h": 76, "in": 14.2}
+    {"id": "c", "text": "Comoros:\nrice, mung beans", "x": 285, "y": 140, "w": 440, "h": 130, "in": 5.7, "out": 16.1},
+    {"id": "m", "text": "Madagascar:\nrice, later", "x": 1240, "y": 140, "w": 350, "h": 130, "in": 10.1, "out": 16.1},
+    {"id": "q", "text": "?", "x": 1360, "y": 760, "w": 110, "h": 110, "in": 13.6, "size": 110, "faint": true, "out": 16.1},
+    {"id": "e", "text": "Earlier arrivals: debated", "x": 1105, "y": 940, "w": 620, "h": 76, "in": 14.2, "out": 16.1},
+    {"id": "af", "text": "Africa", "x": 210, "y": 372, "w": 200, "h": 76, "in": 16.4},
+    {"id": "as", "text": "Asia", "x": 1510, "y": 372, "w": 200, "h": 76, "in": 16.4}
   ] },
   { "id": "Beat26", "duration_sec": 20, "map": {"file": "beat26", "in": 0, "out": 20, "behind": true}, "layers": [
     {"svg": "beats/beat26/place_taiwan", "in": 4.6},

@@ -19,7 +19,7 @@
 Đang dùng `Beat16b` và `Beat17b`. Bản đầu (`Beat16`, `Beat17`) chỉ giữ để so.
 
 1. **Chưa xem được ảnh chụp Hōkūleʻa** (cảnh 16, 17). Thuyền dựng từ bản vẽ và mô tả bằng chữ. Phải đối chiếu ảnh, kể cả màu buồm, trước khi đăng.
-2. **Trang phục thủy thủ cảnh 17 chưa có nguồn.**
+2. **Cảnh 17:** cả ba người là bóng đen. Hai người đổi ca mặc mỗi người một áo màu để phân biệt; màu và dáng áo chưa có nguồn. Máy lùi 13% trong 6,9 giây để khớp khung cuối cảnh 16, vượt nhẹ giới hạn 8% mỗi 5 giây.
 3. **Tuyến ở cảnh 16b là phác họa.** Điểm đi, việc lấy thêm độ đông, nơi thấy đất liền và điểm đến có nguồn. Độ cong là ước lượng, nên vẽ nét đứt.
 4. **Cảnh 16b** đẩy máy chậm 13% trong 8,8 giây (giới hạn 8% mỗi 5 giây). Trung bình đúng luật; đoạn giữa nhanh hơn trung bình vì chuyển động mềm đầu và cuối.
 5. **Cảnh 3 không vẽ đủ 500 đảo.** Dữ liệu bờ biển chỉ có một phần, và đảo quá sát nhau gộp thành một chấm. Con số nằm ở nhãn, kèm nhãn "Not every island shown". Đảo nhỏ ngoài Đông Polynesia bị bỏ để mỗi chấm đều thuộc vùng đang nói.
@@ -39,5 +39,6 @@
 19. **Cảnh 8:** hai chùm dây chung từ Vanuatu và Tonga. Dây không nói người nào gần với nhóm nào. Dây là mối liên hệ, không phải đường đi. Ba đèn ở Vanuatu tách ra để đếm được, không phải ba địa điểm.
 20. **Cảnh 21:** Madagascar và Borneo không cùng tỷ lệ. Điểm Ma'anyan đặt gần đúng theo trí nhớ. Điểm Banjar là Banjarmasin.
 21. **Cảnh 22:** buồm vuông nghiêng, cột hai chân, buồm mũi, phao, chòi và bánh lái bên theo mô tả tàu trên phù điêu Borobudur (nguồn thứ cấp). Đường nét thân tàu là tự dựng. Chưa đối chiếu ảnh phù điêu, và không có bằng chứng tàu trong lời kể trông như vậy. Đường gãy không phải tuyến thật; đoạn qua eo Sunda chỉ để không cắt ngang đất liền.
-22. **Cảnh 23:** độ sâu lớp đất là sơ đồ. Số hạt không phải số liệu. Chưa có người đối chiếu bảng số liệu cây trồng. Đậu xanh vẽ màu chàm vì bảng màu không có xanh lá. Hai cột có tên ngay từ khung đầu.
-23. **Cảnh 26:** có bốn nhãn từ (lima xuất hiện hai lần), vượt mức ba nhãn chính, vì lời kể nêu bốn nơi. Bàn tay che New Guinea và một phần Thái Bình Dương.
+22. **Cảnh 23:** độ sâu lớp đất là sơ đồ. Số hạt không phải số liệu. Chưa có người đối chiếu bảng số liệu cây trồng. Đậu xanh vẽ màu chàm vì bảng màu không có xanh lá. Hai cột có tên ngay từ khung đầu. Câu cuối dùng hai đường bằng nhau từ châu Phi và châu Á gặp ở Madagascar: đường nói về nguồn gốc, không phải tuyến đi hay tỷ lệ. Có thêm hai nhãn "Africa" và "Asia" ngoài danh sách của kịch bản.
+23. **Cảnh 8** mở bằng khung cuối cảnh 7, nên trong 1,6 giây đầu có nhãn và hình của cảnh 7 đang mờ đi.
+24. **Cảnh 26:** có bốn nhãn từ (lima xuất hiện hai lần), vượt mức ba nhãn chính, vì lời kể nêu bốn nơi. Bàn tay che New Guinea và một phần Thái Bình Dương.

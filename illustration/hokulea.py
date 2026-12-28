@@ -8,7 +8,7 @@ import math
 from shapely.geometry import box
 
 import crew
-from svgkit import (DETAIL, H, INDIGO, INDIGO_L, INK, INK_L, OCHRE, OCHRE_L, OUTLINE, PAPER, RED, SHELL, W,
+from svgkit import (DETAIL, H, INDIGO, INDIGO_L, INK, OCHRE, OCHRE_L, OUTLINE, PAPER, RED, SHELL, W,
                     Part, blob, curve, ellipse, hatch, limb, line, place, poly, rect, unary_union, write_layers)
 
 M, X0, WATER = 185, 170, 830
@@ -113,14 +113,14 @@ def cut_open():
 
 
 def beat17():
-    helm = lambda c: place(crew.steering(c), *P(3.86, .94)[:2], K, prefix="helm_")
-    bed = lambda c: place(crew.sleeping(c), *P(5.93, .52)[:2], K * .98, prefix="sleeper_")
+    helm = lambda c: place(crew.steering_top(c), *P(3.86, .94)[:2], K, prefix="helm_")
+    bed = lambda c: place(crew.sleeping_top(c), *P(5.93, .52)[:2], K * .98, prefix="sleeper_")
     moon = Part("moon", ellipse(420, 200, 74, 74).difference(ellipse(460, 180, 66, 66)), fill=SHELL, stroke=0)
     stars = [Part(f"star_{i}", ellipse(x, y, 6, 6), fill=SHELL, stroke=0) for i, (x, y) in enumerate(((150, 130), (270, 330), (600, 110), (820, 190), (90, 420), (1850, 90), (1820, 330)))]
     night = [Part("night_sky", rect(-20, -20, W + 40, WATER + 14), fill=INDIGO_L, stroke=0), moon] + stars
     sun = [Part("sun", ellipse(400, 210, 72, 72), fill=OCHRE)]
     canoe = hull() + [canvas(4.8, 11, "canvas")] + beam_ends()
-    nav = place(crew.navigator_drawn(INK_L), *P(2.62, 1.28)[:2], K, prefix="navigator_")
+    nav = place([crew.navigator()], *P(2.62, 1.28)[:2], K)
     return {"sun": sun, "night": night, "sea_back": sea(), "sea_night": [Part("sea_night", rect(-20, WATER - 8, W + 40, H), fill=INDIGO, stroke=0)], "rig": rig() + sweep(), "helm_a": helm(INDIGO), "helm_b": helm(OCHRE), "deck": deck() + seat(False), "deck_navigator": deck() + seat(False) + nav, "canoe": canoe, "sea_front": sea(True), "cut": cut_open(),
             "bed_a": bed(OCHRE), "bed_b": bed(INDIGO)}
 

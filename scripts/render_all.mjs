@@ -9,8 +9,8 @@ const serveUrl = process.env.BUNDLE ?? (await bundle({ entryPoint: path.resolve(
 const stills = [["Frame1", 95, "frame1_mid"], ["Frame1", 240, "frame1_end"], ["ZhengHeDemo", 149, "demo_zheng_he"],
   ["Frame2", 0, "frame2_ship"], ["Frame3", 0, "frame3_exam"], ["Frame4", 0, "frame4_borobudur"], ["CharacterSheet", 0, "character_sheet"],
   ["Beat02", 450, "beat02"], ["Beat11", 200, "beat11_float"], ["Beat11", 440, "beat11"], ["Beat16", 400, "beat16"], ["Beat17", 150, "beat17_day"], ["Beat17", 330, "beat17_night"],
-  ["Beat16b", 250, "beat16b_map"], ["Beat16b", 450, "beat16b"], ["Beat17b", 150, "beat17b_day"], ["Beat17b", 330, "beat17b_night"],
-  ["Beat07", 280, "beat07"], ["Beat08", 460, "beat08"], ["Beat20", 370, "beat20"], ["Beat21", 400, "beat21"], ["Beat22", 430, "beat22"], ["Beat23", 560, "beat23"], ["Beat26", 570, "beat26"],
+  ["Beat16b", 250, "beat16b_map"], ["Beat16b", 450, "beat16b"], ["Beat17b", 150, "beat17b_day"], ["Beat17b", 330, "beat17b_night"], ["Beat23", 585, "beat23_end"],
+  ["Beat07", 280, "beat07"], ["Beat08", 460, "beat08"], ["Beat20", 370, "beat20"], ["Beat21", 400, "beat21"], ["Beat22", 430, "beat22"], ["Beat23", 460, "beat23"], ["Beat26", 570, "beat26"],
   ["Beat04", 380, "beat04"], ["Beat06", 270, "beat06"], ["Beat09", 420, "beat09"], ["Beat10", 250, "beat10"], ["Beat18", 340, "beat18"], ["Beat19", 150, "beat19"], ["Beat24", 330, "beat24"], ["Beat25", 270, "beat25"], ["Beat27", 60, "beat27_wake"], ["Beat27", 420, "beat27_hand"],
   ["Beat01", 200, "beat01"], ["Beat03", 255, "beat03"], ["Beat05", 270, "beat05"], ["Beat12", 530, "beat12"], ["Beat13", 200, "beat13"], ["Beat14", 150, "beat14_birds"], ["Beat14", 400, "beat14_cloud"], ["Beat15", 310, "beat15"]];
 const videos = [["Frame1", "frame1_austronesia"], ["Beat02", "beat02"], ["Beat11", "beat11"], ["Beat16", "beat16"], ["Beat17", "beat17"], ["Beat16b", "beat16b"], ["Beat17b", "beat17b"],
