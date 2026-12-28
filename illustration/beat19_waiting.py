@@ -2,21 +2,21 @@
 from shapely import affinity
 
 import crew
-from svgkit import (DETAIL, H, INDIGO, INDIGO_L, INK, INK_L, OCHRE, OCHRE_L, OUTLINE, PAPER, RED, SHELL, W, Part, blob, curve, ellipse, hatch, limb, line, place, poly, rect, unary_union, write_layers)
+from svgkit import (DETAIL, H, INDIGO, INK, OCHRE, OCHRE_L, OUTLINE, PAPER, RED, SHELL, W, Part, blob, curve, ellipse, hatch, limb, line, place, poly, rect, unary_union, write_layers)
 
 DECK, SEA = 800, 640
 
 
-def seated(shirt, prop, hands, down=False):
-    """Seated on a box, side view, both hands busy. Origin: the seat."""
+def seated(prop, hands, down=False):
+    """A seated silhouette, side view, both hands busy. Only what they hold has colour. Origin: the seat."""
     head = [p.moved(lambda g: affinity.translate(affinity.rotate(g, 14 if down else 0, origin=(0, -310)), 0, 142)) for p in crew.head()]
     body = blob([(-14, -164, 1), (-42, -146), (-46, -70), (-36, 0, 1), (32, 0, 1), (38, -70), (34, -146), (16, -164, 1)])
     thigh = blob([(-34, -46, 1), (30, -48), (96, -42), (100, 2, 1), (-34, 2, 1)])
     legs = [Part("shin", limb([(80, -8), (82, 74)], 32, 26)), Part("foot", blob([(64, 92, 1), (68, 70), (92, 70), (118, 86), (118, 92, 1)]))]
     (ax, ay), (bx, by) = hands
     far = [Part("arm_far", limb([(12, -132), (bx * .6, (by - 132) / 2 + 18), (bx, by)], 26, 21))]
-    near = [Part("arm", limb([(-4, -128), (ax * .55, (ay - 128) / 2 + 24), (ax, ay)], 28, 22)), Part("sleeve", limb([(-6, -134), (ax * .3 + 4, -100)], 42, 38), fill=shirt)]
-    return legs + [Part("shirt", body, fill=shirt), Part("shorts", thigh, fill=SHELL)] + head + far + prop + near
+    near = [Part("arm", limb([(-4, -128), (ax * .55, (ay - 128) / 2 + 24), (ax, ay)], 28, 22))]
+    return [crew.silhouette(legs + [Part("body", body), Part("thigh", thigh)] + head + far, "figure")] + prop + [crew.silhouette(near, "arm_near")]
 
 
 def rope():
@@ -28,15 +28,16 @@ def rope():
 def small_guitar():
     body = unary_union([ellipse(34, -76, 36, 31), ellipse(74, -90, 27, 24)])
     neck = affinity.rotate(rect(90, -100, 104, 13), -16, origin=(90, -94))
-    return [Part("neck", neck, fill=INK_L, stroke=DETAIL), Part("guitar", body, fill=OCHRE, details=[(ellipse(52, -82, 9, 9).boundary, DETAIL, INK)])]
+    parts = [Part("neck", neck, fill=OCHRE_L, stroke=DETAIL), Part("guitar", body, fill=OCHRE, stroke=DETAIL, details=[(ellipse(72, -90, 9, 9).boundary, DETAIL, INK)])]
+    return [p.moved(lambda g: affinity.translate(affinity.scale(g, 1.2, 1.2, origin=(34, -76)), 30, -8)) for p in parts]
 
 
 def looking_back():
-    """Standing at the stern, one hand on the rail. The red scarf is the focal point."""
-    parts = [p for p in crew.steering(INDIGO_L) if not p.id.startswith("arm")]
+    """A silhouette at the stern, one hand on the rail. The red scarf is the focal point."""
+    parts = [p for p in crew.steering(SHELL) if not p.id.startswith("arm")]
     scarf = Part("scarf", blob([(-26, -310, 1), (20, -308, 1), (26, -286), (0, -276), (-22, -282), (-46, -262, 1), (-52, -284, 1), (-34, -296)]), fill=RED, stroke=DETAIL)
-    arm = [Part("arm", limb([(8, -258), (40, -216), (84, -196)], 28, 22)), Part("sleeve", limb([(2, -266), (28, -228)], 42, 38), fill=INDIGO_L)]
-    return parts + arm + [scarf]
+    arm = [Part("arm", limb([(8, -258), (52, -204), (92, -142)], 28, 22))]
+    return [crew.silhouette(parts + arm, "figure"), scarf]
 
 
 def deck():
@@ -80,8 +81,8 @@ if __name__ == "__main__":
     write_layers("beats/beat19", {
         "sea_back": sea_back(), "sun": [Part("sun", ellipse(300, 330, 66, 66), fill=OCHRE)], "deck": deck(),
         "looking": place(looking_back(), 668, DECK, 1.0, flip=True),
-        "mending": [box_seat(1130, "seat_1")] + place(seated(OCHRE, rope(), ((76, -74), (92, -88)), True), 1130, DECK - 92 * k, k, prefix="mend_"),
-        "singing": [box_seat(1560, "seat_2")] + place(seated(INDIGO, small_guitar(), ((44, -70), (150, -112))), 1560, DECK - 92 * k, k, prefix="sing_"),
+        "mending": [box_seat(1130, "seat_1")] + place(seated(rope(), ((76, -74), (92, -88)), True), 1130, DECK - 92 * k, k, prefix="mend_"),
+        "singing": [box_seat(1560, "seat_2")] + place(seated(small_guitar(), ((48, -66), (176, -118))), 1560, DECK - 92 * k, k, prefix="sing_"),
         "sea_front": sea_front()}, pad={"sun": 200})
     floor = rect(-20, GROUND - 6, W + 40, H)
     write_layers("beats/beat25", {

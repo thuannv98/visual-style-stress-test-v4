@@ -32,7 +32,7 @@
 12. **Cảnh 9:** mỗi bên có ba bóng người nhỏ và nhiều thuyền, vượt mức ba nhân vật chính. Nhà, thuyền là hình chung.
 13. **Cảnh 10 và 24:** mọi tuyến là phác họa, nét đứt. Cảnh 24 dùng nét đen cho tuyến phụ để tuyến đỏ duy nhất là tuyến tới Rapa Nui.
 14. **Cảnh 18:** gáo hứng nước màu đỏ là điểm nhìn, vì nước không thể vẽ đỏ. Đồ đựng thức ăn không có nguồn.
-15. **Cảnh 19:** trang phục và khăn đỏ là tự dựng, chưa có nguồn. Đàn nhỏ và việc buộc lại dây có trong S9.
+15. **Cảnh 19:** cả ba người là bóng đen. Khăn đỏ là tự dựng, chưa có nguồn, để làm điểm nhìn. Đàn nhỏ và việc buộc lại dây có trong S9.
 16. **Cảnh 25:** sáu bóng người không có trang phục để đọc, hai bên là hình phản chiếu của nhau. Hai nhóm cùng tiến lại gần bằng nhau, vì chưa biết ai đi tới đâu.
 17. **Cảnh 27:** ngón tay tô thẳng màu vàng đất, không qua màu đỏ như cảnh 1, để đường đỏ trên lòng bàn tay là điểm đỏ duy nhất.
 18. **Cảnh 7:** tám hình gốm và rìu đá rải đều để dễ đọc. Chúng không đánh dấu nơi khai quật; nhãn "Not exact find sites" nói rõ. Tuyến là phác họa.

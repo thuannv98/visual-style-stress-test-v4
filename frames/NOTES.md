@@ -130,7 +130,7 @@ Nhãn thêm so với kịch bản: "Hawaii" và "Tahiti" ở cảnh 16b.
 | Bát gỗ, cá khô xẻ, gói lá buộc dây | Tự dựng | RECALL |
 | Làm việc vặt, chơi nhạc, nhớ nhà | S9 trong kịch bản | PAGE |
 | Đàn nhỏ (uke), buộc lại các phần của thuyền | S9 trong kịch bản | PAGE |
-| Trang phục, tư thế | Tự dựng | RECALL |
+| Khăn đỏ, tư thế | Tự dựng | RECALL |
 
 ## Cảnh 24
 
