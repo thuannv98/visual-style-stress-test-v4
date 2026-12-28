@@ -13,6 +13,10 @@ export interface SceneLabel {
   h: number;
   /** Screen point the leader line ends at. */
   to?: [number, number];
+  /** Set false when the line ends on a silhouette or outline, where a dot would read as a hole. */
+  dot?: boolean;
+  /** Type size, for a sign that stands alone. Never below the minimum. */
+  size?: number;
   /** The single label that may be red. */
   focal?: boolean;
   /** Seconds. Left out: visible from the start, or until the end. */
@@ -29,8 +33,8 @@ export interface SceneLayer {
   pad?: number;
   /** Slow rise and fall with the swell. */
   bob?: { dy: number; rot?: number; period: number; phase?: number; rotPhase?: number; origin?: [number, number] };
-  /** Constant drift, repeating every `every` pixels. */
-  drift?: { perSec: number; every: number };
+  /** Constant drift, repeating every `every` pixels. Sideways unless axis is y. */
+  drift?: { perSec: number; every: number; axis?: "y" };
   /** Travel in a straight line between two offsets, starting and ending at these seconds. */
   slide?: { from: [number, number]; to: [number, number]; start: number; end: number; ease?: boolean };
   /** Show only this part of the frame: x, y, width, height. */
@@ -95,7 +99,7 @@ export const IllustrationScene: React.FC<SceneProps> = ({ scene, tokens }) => {
       const turn = l.bob.rot ? `translate(${ox}px, ${oy}px) rotate(${deg.toFixed(3)}deg) translate(${-ox}px, ${-oy}px)` : "";
       return `translateY(${(at(phase) * l.bob.dy * zoom).toFixed(1)}px) ${turn}`;
     }
-    return l.drift ? `translateX(${(((t * l.drift.perSec) % l.drift.every) * zoom).toFixed(1)}px)` : undefined;
+    return l.drift ? `translate${l.drift.axis === "y" ? "Y" : "X"}(${(((t * l.drift.perSec) % l.drift.every) * zoom).toFixed(1)}px)` : undefined;
   };
   return (
     <AbsoluteFill style={{ backgroundColor: pal.paper }}>
@@ -141,7 +145,7 @@ export const IllustrationScene: React.FC<SceneProps> = ({ scene, tokens }) => {
           return (
             <g key={l.id} opacity={shown(l)} stroke={pal.ink_black} strokeWidth={strokes.detail} strokeLinecap="round">
               <line x1={x1} y1={y1} x2={tx} y2={ty} />
-              <circle cx={tx} cy={ty} r={6} fill={pal.paper} />
+              {l.dot !== false && <circle cx={tx} cy={ty} r={6} fill={pal.paper} />}
             </g>
           );
         })}
@@ -165,7 +169,7 @@ export const IllustrationScene: React.FC<SceneProps> = ({ scene, tokens }) => {
             border: `${strokes.detail}px solid ${pal.ink_black}`,
             fontFamily: type.label_family,
             fontWeight: "bold",
-            fontSize: type.sub_label_size,
+            fontSize: Math.max(l.size ?? 0, type.sub_label_size),
             color: l.focal ? pal.vermilion : pal.ink_black,
             whiteSpace: "pre",
             lineHeight: 1.1,

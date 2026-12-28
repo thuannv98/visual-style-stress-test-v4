@@ -78,7 +78,7 @@ const spread = Math.max(...tiles) / Math.min(...tiles);
 if (tiles.length && spread > 1.05) fail(`GẠCH BIỂN: khoảng cách trên màn hình đổi ${spread.toFixed(2)} lần khi zoom`, 0);
 const last = frames.at(-1);
 const settled = frames.filter((f) => f.scale === last.scale);
-const zooms = frames[0].scale !== last.scale;
+const zooms = last.scale < frames[0].scale; // a pull-back must hold; a push-in may keep going
 const hold = (base.durationInFrames - settled[0].frame) / fps;
 if (zooms && hold < HOLD - 0.01) fail(`GIỮ TOÀN CẢNH: ${hold.toFixed(1)} giây, cần ít nhất ${HOLD}`, last.frame);
 

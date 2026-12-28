@@ -22,8 +22,16 @@
 2. **Trang phục thủy thủ cảnh 17 chưa có nguồn.**
 3. **Tuyến ở cảnh 16b là phác họa.** Điểm đi, việc lấy thêm độ đông, nơi thấy đất liền và điểm đến có nguồn. Độ cong là ước lượng, nên vẽ nét đứt.
 4. **Cảnh 16b** đẩy máy chậm 13% trong 8,8 giây (giới hạn 8% mỗi 5 giây). Trung bình đúng luật; đoạn giữa nhanh hơn trung bình vì chuyển động mềm đầu và cuối.
-5. **Cảnh 3 không vẽ đủ 500 đảo.** Dữ liệu bờ biển chỉ có một phần, và đảo quá sát nhau gộp thành một chấm. Con số nằm ở nhãn. Đảo nhỏ ngoài Đông Polynesia bị bỏ để mỗi chấm đều thuộc vùng đang nói.
+5. **Cảnh 3 không vẽ đủ 500 đảo.** Dữ liệu bờ biển chỉ có một phần, và đảo quá sát nhau gộp thành một chấm. Con số nằm ở nhãn, kèm nhãn "Not every island shown". Đảo nhỏ ngoài Đông Polynesia bị bỏ để mỗi chấm đều thuộc vùng đang nói.
 6. **Cảnh 14 cong hơn Trái Đất thật rất nhiều**, để thấy vì sao đảo còn khuất. Đây là sơ đồ, không theo tỷ lệ.
 7. **Cảnh 15 không theo tỷ lệ:** cây và vật nuôi phóng to để đọc được. Dáng thuyền, chòi và cách xếp hàng là tự dựng.
-8. **Cảnh 12:** bốn ngôi sao và quỹ đạo chỉ là ví dụ, không phải sao có tên. Đảo không nhất thiết nhìn thấy được từ thuyền; bóng đảo cho biết đích.
+8. **Cảnh 12:** bốn ngôi sao và quỹ đạo (nghiêng 15°) chỉ là ví dụ, không phải sao có tên. Đảo vẽ nét đứt vì còn khuất.
 9. Cảnh 11 dùng hai cỡ hình, nối bằng cắt thẳng ở giây 7,4.
+10. **Cảnh 5** phóng gấp 2 lần trong 1,3 giây. Đây là cú zoom nhấn có chủ đích, vượt giới hạn tốc độ máy.
+11. **Cảnh 6:** cây có 84 lá và hình dạng do máy sinh ngẫu nhiên. Không phải cây đã công bố, không đủ 400 ngôn ngữ.
+12. **Cảnh 9:** mỗi bên có ba bóng người nhỏ và nhiều thuyền, vượt mức ba nhân vật chính. Nhà, thuyền là hình chung.
+13. **Cảnh 10 và 24:** mọi tuyến là phác họa, nét đứt. Cảnh 24 dùng nét đen cho tuyến phụ để tuyến đỏ duy nhất là tuyến tới Rapa Nui.
+14. **Cảnh 18:** gáo hứng nước màu đỏ là điểm nhìn, vì nước không thể vẽ đỏ. Đồ đựng thức ăn không có nguồn.
+15. **Cảnh 19:** trang phục, khăn đỏ và đàn nhỏ là tự dựng, chưa có nguồn. Nguồn chỉ nói có làm việc vặt và chơi nhạc.
+16. **Cảnh 25:** sáu bóng người không có trang phục để đọc, hai bên là hình phản chiếu của nhau. Hai nhóm cùng tiến lại gần bằng nhau, vì chưa biết ai đi tới đâu.
+17. **Cảnh 27** kết bằng nắm tay, nên đường đỏ trên lòng bàn tay bị che ở những giây cuối.

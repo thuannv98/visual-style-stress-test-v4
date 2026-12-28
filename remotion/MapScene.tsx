@@ -53,6 +53,8 @@ export interface MilestoneItem {
   leader?: boolean;
   /** Turn the island clay red: the focal point. */
   lit?: boolean;
+  /** Set false for a label that marks no single place. */
+  ring?: boolean;
 }
 
 /** A bar that measures the longitude between two places. */
@@ -85,6 +87,12 @@ export interface RouteItem {
   end_sec?: number;
   /** A small canoe that travels at the head of the line. */
   marker?: "canoe";
+  /** The canoe is there from this second, waiting. Left out: from start_sec. */
+  marker_sec?: number;
+  /** Black instead of red, for lines that are not the focal point. */
+  quiet?: boolean;
+  /** The line fades back from this second. */
+  dim_sec?: number;
   waypoints: [number, number][];
 }
 
@@ -181,6 +189,11 @@ function pointAlong(pts: [number, number][], t: number): [number, number] {
   return pts[pts.length - 1];
 }
 
+function isDot(lm: LandmassItem): boolean {
+  const lats = lm.coords.map((c) => c[1]);
+  return Math.max(...lats) - Math.min(...lats) < 1.5;
+}
+
 function nearestLand(lands: LandmassItem[], lon: number, lat: number): LandmassItem {
   const wrap = (v: number) => (v < 0 ? v + 360 : v);
   const far = (lm: LandmassItem) =>
@@ -215,7 +228,7 @@ export const MapScene: React.FC<MapSceneProps> = ({ mapData, tokens }) => {
   const zoomStartFrame = (cam.zoom_out_start_sec ?? 0) * fps;
   const zoomEndFrame = (cam.zoom_out_end_sec ?? 0) * fps;
   const zoomTargetScale = cam.zoom_out_scale ?? 1.0;
-  const hasZoomOut = zoomEndFrame > zoomStartFrame && zoomTargetScale < 1.0;
+  const hasZoomOut = zoomEndFrame > zoomStartFrame && zoomTargetScale !== 1.0;
 
   const zoomScale = hasZoomOut
     ? interpolate(frame, [zoomStartFrame, zoomEndFrame], [1.0, zoomTargetScale], {
@@ -299,8 +312,8 @@ export const MapScene: React.FC<MapSceneProps> = ({ mapData, tokens }) => {
         h: box.h,
         px: translateX + cx * zoomScale,
         py: translateY + cy * zoomScale,
-        leader: ms.leader || state === "overview",
-        stampSec: state === "camera" ? ms.trigger_sec ?? 0 : overviewSec,
+        leader: ms.leader ?? (state === "overview" && ms.ring !== false),
+        stampSec: state === "camera" ? ms.trigger_sec ?? 0 : Math.max(overviewSec, zoomTargetScale > 1 ? ms.trigger_sec ?? 0 : 0),
       },
     ];
   });
@@ -423,6 +436,8 @@ export const MapScene: React.FC<MapSceneProps> = ({ mapData, tokens }) => {
                 key={rt.id}
                 id={rt.id}
                 d={buildPolylinePath(rt.waypoints, proj, margin)}
+                stroke={rt.quiet ? pal.ink_black : undefined}
+                opacity={rt.dim_sec === undefined ? 1 : interpolate(frame, [rt.dim_sec * fps, rt.dim_sec * fps + 12], [1, 0.3], { extrapolateLeft: "clamp", extrapolateRight: "clamp" })}
                 strokeDasharray={rt.is_dashed ?? mapData.isDashed ? dashPattern : undefined}
               />
             ))}
@@ -438,7 +453,8 @@ export const MapScene: React.FC<MapSceneProps> = ({ mapData, tokens }) => {
 
           {mapData.milestones.map((ms) => {
             const [cx, cy] = projectCoord(ms.lon, ms.lat, proj, margin);
-            if (ms.lit && nearestLand(mapData.landmasses, ms.lon, ms.lat).size === "large") return null;
+            // a lit island that is big enough to see needs no ring; on red it would read as a hole
+            if (ms.ring === false || (ms.lit && nearestLand(mapData.landmasses, ms.lon, ms.lat).coords.length > 8 && !isDot(nearestLand(mapData.landmasses, ms.lon, ms.lat)))) return null;
             return (
               <g key={`ms_${ms.id}`} style={{ opacity: inkStampStyle(ms.trigger_sec ?? 0).opacity }}>
                 <circle cx={cx} cy={cy} r={(ms.lit ? 13 : 8) / zoomScale} fill={ms.lit ? pal.vermilion : pal.paper} stroke={pal.ink_black} strokeWidth={compDetailStroke} />
@@ -453,7 +469,7 @@ export const MapScene: React.FC<MapSceneProps> = ({ mapData, tokens }) => {
               const t = interpolate(frame, [start * fps, (rt.end_sec ?? start + 1) * fps], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: easingFn });
               const [cx, cy] = pointAlong(rt.waypoints.map(([lon, lat]) => projectCoord(lon, lat, proj, margin)), t);
               return (
-                <g key={`marker_${rt.id}`} transform={`translate(${cx} ${cy}) scale(${1 / zoomScale})`} style={{ opacity: inkStampStyle(start).opacity }} stroke={pal.ink_black} strokeWidth={detailStroke} strokeLinejoin="round" strokeLinecap="round">
+                <g key={`marker_${rt.id}`} transform={`translate(${cx} ${cy}) scale(${1 / zoomScale})`} style={{ opacity: inkStampStyle(rt.marker_sec ?? start).opacity }} stroke={pal.ink_black} strokeWidth={detailStroke} strokeLinejoin="round" strokeLinecap="round">
                   <path d="M4 -8 L10 -82 Q-34 -62 -40 -92 Q-34 -34 4 -8 Z" fill={pal.ochre} />
                   <path d="M-46 -16 Q-30 -6 0 -6 Q30 -6 46 -16 Q34 12 0 12 Q-34 12 -46 -16 Z" fill={pal.shell_white} />
                 </g>

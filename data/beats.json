@@ -49,7 +49,7 @@
     {"svg": "beats/beat16/sea_front", "pad": 240, "drift": {"perSec": 24, "every": 240}}
   ], "labels": [
     {"id": "canoe", "text": "Hōkūleʻa, 1976", "x": 90, "y": 90, "w": 420, "h": 76, "in": 4.0},
-    {"id": "mau", "text": "Mau Piailug", "x": 90, "y": 330, "w": 340, "h": 76, "in": 10.4, "focal": true, "to": [650, 520]}
+    {"id": "mau", "text": "Mau Piailug", "x": 90, "y": 330, "w": 340, "h": 76, "in": 10.4, "focal": true, "to": [612, 505], "dot": false}
   ] },
   { "id": "Beat17b", "duration_sec": 14, "layers": [
     {"svg": "beats/beat17/sun", "out": 7.0},
@@ -88,30 +88,32 @@
   { "id": "Beat03", "duration_sec": 9, "layers": [
     {"svg": "beats/beat03/sea"},
     {"svg": "beats/beat03/islands", "in": 1.6},
-    {"svg": "beats/beat03/north_america", "in": 4.6, "pad": 300, "slide": {"from": [640, -300], "to": [30, 0], "start": 4.8, "end": 7.4, "ease": true}}
+    {"svg": "beats/beat03/north_america", "in": 4.6, "pad": 300, "slide": {"from": [640, -300], "to": [30, 0], "start": 4.8, "end": 7.4, "ease": true}, "clip": [60, 60, 1800, 960]}
   ], "labels": [
     {"id": "east", "text": "East Polynesia", "x": 765, "y": 810, "w": 390, "h": 76, "in": 2.0, "out": 4.7},
-    {"id": "n", "text": "More than\n500 islands", "x": 90, "y": 90, "w": 320, "h": 130, "in": 3.2}
+    {"id": "n", "text": "More than\n500 islands", "x": 90, "y": 90, "w": 320, "h": 130, "in": 3.2},
+    {"id": "note", "text": "Not every\nisland shown", "x": 90, "y": 236, "w": 320, "h": 130, "in": 3.8}
   ] },
   { "id": "Beat12", "duration_sec": 19, "layers": [
     {"svg": "beats/beat12/sky"},
     {"svg": "beats/beat12/track", "in": 16.6},
-    {"svg": "beats/beat12/star", "in": 8.75, "slide": {"from": [-12, 24], "to": [369.9, -653.6], "start": 4.6, "end": 20}},
-    {"svg": "beats/beat12/star_lit", "in": 4.6, "out": 8.9, "slide": {"from": [-12, 24], "to": [369.9, -653.6], "start": 4.6, "end": 20}},
-    {"svg": "beats/beat12/star", "in": 12.45, "slide": {"from": [-12, 24], "to": [278.2, -490.8], "start": 8.3, "end": 20}},
-    {"svg": "beats/beat12/star_lit", "in": 8.3, "out": 12.6, "slide": {"from": [-12, 24], "to": [278.2, -490.8], "start": 8.3, "end": 20}},
-    {"svg": "beats/beat12/star", "in": 15.649999999999999, "slide": {"from": [-12, 24], "to": [186.4, -328.0], "start": 12.0, "end": 20}},
-    {"svg": "beats/beat12/star_lit", "in": 12.0, "out": 15.799999999999999, "slide": {"from": [-12, 24], "to": [186.4, -328.0], "start": 12.0, "end": 20}},
-    {"svg": "beats/beat12/star_lit", "in": 15.2, "slide": {"from": [-12, 24], "to": [107.0, -187.2], "start": 15.2, "end": 20}},
+    {"svg": "beats/beat12/star", "in": 8.75, "slide": {"from": [-6, 24], "to": [175.6, -653.6], "start": 4.6, "end": 20}},
+    {"svg": "beats/beat12/star_lit", "in": 4.6, "out": 8.9, "slide": {"from": [-6, 24], "to": [175.6, -653.6], "start": 4.6, "end": 20}},
+    {"svg": "beats/beat12/star", "in": 12.45, "slide": {"from": [-6, 24], "to": [132.0, -490.8], "start": 8.3, "end": 20}},
+    {"svg": "beats/beat12/star_lit", "in": 8.3, "out": 12.6, "slide": {"from": [-6, 24], "to": [132.0, -490.8], "start": 8.3, "end": 20}},
+    {"svg": "beats/beat12/star", "in": 15.649999999999999, "slide": {"from": [-6, 24], "to": [88.3, -328.0], "start": 12.0, "end": 20}},
+    {"svg": "beats/beat12/star_lit", "in": 12.0, "out": 15.799999999999999, "slide": {"from": [-6, 24], "to": [88.3, -328.0], "start": 12.0, "end": 20}},
+    {"svg": "beats/beat12/star_lit", "in": 15.2, "slide": {"from": [-6, 24], "to": [50.6, -187.2], "start": 15.2, "end": 20}},
     {"svg": "beats/beat12/sea"},
     {"svg": "beats/beat12/canoe"},
     {"svg": "beats/beat12/water"}
   ], "labels": [
-    {"id": "path", "text": "Star path", "x": 1560, "y": 250, "w": 270, "h": 76, "in": 17.0, "focal": true}
+    {"id": "path", "text": "Star path", "x": 1250, "y": 250, "w": 270, "h": 76, "in": 17.0, "focal": true}
   ] },
   { "id": "Beat13", "duration_sec": 9, "layers": [
     {"svg": "beats/beat13/sky"},
-    {"svg": "beats/beat13/clouds"},
+    {"svg": "beats/beat13/clouds_left", "pad": 1100, "slide": {"from": [-1080, 0], "to": [0, 0], "start": 0.6, "end": 2.8, "ease": true}},
+    {"svg": "beats/beat13/clouds_right", "pad": 1100, "slide": {"from": [1080, 0], "to": [0, 0], "start": 0.6, "end": 2.8, "ease": true}},
     {"svg": "beats/beat13/canoe", "pad": 120, "bob": {"dy": 32, "rot": 6, "period": 6.4, "phase": -4.7124, "rotPhase": -6.2832, "origin": [960, 660]}},
     {"svg": "beats/beat13/sea", "pad": 960, "drift": {"perSec": 150, "every": 960}},
     {"svg": "beats/beat13/swell", "in": 3.0, "pad": 960, "drift": {"perSec": 150, "every": 960}, "clip": [640, 0, 640, 1080]}
@@ -145,5 +147,97 @@
   ], "labels": [
     {"id": "plants", "text": "Food plants", "x": 790, "y": 945, "w": 360, "h": 76, "in": 3.4},
     {"id": "animals", "text": "Animals", "x": 540, "y": 318, "w": 260, "h": 76, "in": 5.2}
+  ] },
+  { "id": "Beat04", "duration_sec": 14, "layers": [
+    {"svg": "beats/beat04/disc"},
+    {"svg": "beats/beat04/onward", "in": 11.0},
+    {"svg": "beats/beat04/course", "in": 5.4, "out": 11.1},
+    {"svg": "beats/beat04/stop", "in": 7.4, "out": 11.1},
+    {"svg": "beats/beat04/canoe", "in": 0.4, "pad": 60, "bob": {"dy": 5, "rot": 1.2, "period": 5, "origin": [960, 680]}},
+    {"svg": "beats/beat04/front"}
+  ], "labels": [
+    {"id": "none", "text": "No landmarks", "x": 770, "y": 120, "w": 380, "h": 76, "in": 2.6}
+  ] },
+  { "id": "Beat06", "duration_sec": 10, "layers": [
+    {"svg": "beats/beat06/leaves", "in": 0.8},
+    {"svg": "beats/beat06/band_1", "in": 3.3},
+    {"svg": "beats/beat06/band_2", "in": 3.8},
+    {"svg": "beats/beat06/band_3", "in": 4.3},
+    {"svg": "beats/beat06/band_4", "in": 4.8},
+    {"svg": "beats/beat06/band_5", "in": 5.3},
+    {"svg": "beats/beat06/band_6", "in": 5.8},
+    {"svg": "beats/beat06/root", "in": 6.2}
+  ], "labels": [
+    {"id": "n", "text": "400 languages", "x": 765, "y": 110, "w": 390, "h": 76, "in": 2.0},
+    {"id": "root", "text": "About 5,000 years ago", "x": 1060, "y": 870, "w": 560, "h": 76, "in": 7.0, "focal": true, "to": [996, 868], "dot": false}
+  ] },
+  { "id": "Beat09", "duration_sec": 18, "layers": [
+    {"svg": "beats/beat09/ground"},
+    {"svg": "beats/beat09/village_left", "in": 2.2},
+    {"svg": "beats/beat09/village_right", "in": 2.2},
+    {"svg": "beats/beat09/fleet_0", "in": 5.4},
+    {"svg": "beats/beat09/fleet_1", "in": 5.65},
+    {"svg": "beats/beat09/fleet_2", "in": 5.9},
+    {"svg": "beats/beat09/fleet_3", "in": 6.15},
+    {"svg": "beats/beat09/fleet_4", "in": 6.4},
+    {"svg": "beats/beat09/fleet_5", "in": 6.65},
+    {"svg": "beats/beat09/fleet_6", "in": 6.9},
+    {"svg": "beats/beat09/one", "in": 8.0},
+    {"svg": "beats/beat09/word_0", "in": 9.4},
+    {"svg": "beats/beat09/word_1", "in": 10.2},
+    {"svg": "beats/beat09/word_2", "in": 11.0},
+    {"svg": "beats/beat09/word_3", "in": 11.8}
+  ], "labels": [
+    {"id": "q", "text": "?", "x": 905, "y": 130, "w": 110, "h": 130, "in": 0.6, "focal": true, "size": 96},
+    {"id": "big", "text": "Large migration?", "x": 270, "y": 300, "w": 450, "h": 76, "in": 6.0},
+    {"id": "small", "text": "Small groups,\nshared language?", "x": 1170, "y": 274, "w": 460, "h": 130, "in": 8.6}
+  ] },
+  { "id": "Beat18", "duration_sec": 16, "layers": [
+    {"svg": "beats/beat18/rain", "in": 8.2, "out": 12.4, "pad": 240, "drift": {"perSec": 900, "every": 240, "axis": "y"}},
+    {"svg": "beats/beat18/sail"},
+    {"svg": "beats/beat18/boat"},
+    {"svg": "beats/beat18/sea"},
+    {"svg": "beats/beat18/runoff", "in": 8.8, "out": 12.6},
+    {"svg": "beats/beat18/gourd", "in": 8.0},
+    {"svg": "beats/beat18/fresh", "in": 1.2},
+    {"svg": "beats/beat18/dried", "in": 4.0},
+    {"svg": "beats/beat18/fermented", "in": 5.0},
+    {"svg": "beats/beat18/fishing", "in": 13.0}
+  ], "labels": [
+    {"id": "a", "text": "Fresh", "x": 980, "y": 480, "w": 190, "h": 76, "in": 1.6},
+    {"id": "b", "text": "Dried", "x": 1300, "y": 480, "w": 190, "h": 76, "in": 4.2},
+    {"id": "c", "text": "Fermented", "x": 1570, "y": 480, "w": 300, "h": 76, "in": 5.2}
+  ] },
+  { "id": "Beat19", "duration_sec": 11, "layers": [
+    {"svg": "beats/beat19/sea_back"},
+    {"svg": "beats/beat19/sun", "pad": 200, "slide": {"from": [-40, -150], "to": [20, 150], "start": 0, "end": 11}},
+    {"svg": "beats/beat19/deck"},
+    {"svg": "beats/beat19/mending"},
+    {"svg": "beats/beat19/singing"},
+    {"svg": "beats/beat19/looking"},
+    {"svg": "beats/beat19/sea_front"}
+  ], "labels": [
+    {"id": "w", "text": "The waiting", "x": 800, "y": 150, "w": 320, "h": 76, "in": 1.4}
+  ] },
+  { "id": "Beat25", "duration_sec": 11, "layers": [
+    {"svg": "beats/beat25/ground"},
+    {"svg": "beats/beat25/left", "pad": 300, "slide": {"from": [-90, 0], "to": [0, 0], "start": 4.6, "end": 6.6}},
+    {"svg": "beats/beat25/right", "pad": 300, "slide": {"from": [90, 0], "to": [0, 0], "start": 4.6, "end": 6.6}},
+    {"svg": "beats/beat25/space", "in": 6.8}
+  ], "labels": [
+    {"id": "c", "text": "Contact before\nEuropeans", "x": 760, "y": 170, "w": 400, "h": 130, "in": 7.4}
+  ] },
+  { "id": "Beat27", "duration_sec": 15, "layers": [
+    {"svg": "beats/beat27/sea", "out": 3.2},
+    {"svg": "beats/beat27/wake", "out": 3.5},
+    {"svg": "beats/beat27/canoe", "out": 2.4, "pad": 900, "slide": {"from": [0, 0], "to": [260, 20], "start": 0, "end": 2.4}},
+    {"svg": "beats/beat27/hand_0", "in": 3.2, "out": 9.2},
+    {"svg": "beats/beat27/hand_1", "in": 9.1, "out": 9.75},
+    {"svg": "beats/beat27/hand_2", "in": 9.65, "out": 10.3},
+    {"svg": "beats/beat27/hand_3", "in": 10.2, "out": 10.85},
+    {"svg": "beats/beat27/hand_4", "in": 10.75, "out": 11.4},
+    {"svg": "beats/beat27/hand_5", "in": 11.3}
+  ], "labels": [
+
   ] }
 ]

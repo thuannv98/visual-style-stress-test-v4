@@ -114,3 +114,32 @@ Nhãn thêm so với kịch bản: "Hawaii" và "Tahiti" ở cảnh 16b.
 | Khoai môn, khoai mỡ, chuối, lợn, chó, gà | S5 và S8 trong kịch bản | PAGE |
 | Cây con bọc rêu ẩm, treo trong chòi, tránh hơi muối | S8 (Holmes 1981), một nguồn | PAGE |
 | Dáng chòi, thân thuyền, giống vật nuôi, buồng chuối chín | Tự dựng. Chuối để trồng được chở dạng chồi, ở đây vẽ quả cho dễ nhận | RECALL |
+
+## Cảnh 4, 6, 9, 10
+
+- Cảnh 4: đĩa biển là sơ đồ. Không vẽ nhà sử học.
+- Cảnh 6: con số 400 ngôn ngữ và khoảng 5.000 năm từ S1 trong kịch bản. Hình cây là tự sinh.
+- Cảnh 9: hai cách hiểu từ S3 và S4 trong kịch bản. Hai nửa có cùng một làng, cùng cỡ. Dáng nhà, dáng thuyền: RECALL.
+- Cảnh 10: tuyến như Khung 1. Vòng tròn chỉ có ở nhánh đông. Nhánh tây không có điểm dừng vì chưa biết đường đi.
+
+## Cảnh 18 và 19
+
+| Chi tiết | Cơ sở | Mức |
+|---|---|---|
+| Thức ăn tươi, khô, lên men; nước mưa chảy từ buồm; nước đựng trong bầu; dây câu kéo sau thuyền | [Holmes 1981](https://archive.hokulea.com/ike/canoe_living/holmes_provisioning.html) | PAGE |
+| Bát gỗ, cá khô xẻ, gói lá buộc dây | Tự dựng | RECALL |
+| Làm việc vặt, chơi nhạc, nhớ nhà | S9 trong kịch bản | PAGE |
+| Đàn nhỏ, trang phục, tư thế | Tự dựng | RECALL |
+
+## Cảnh 24
+
+| Chi tiết | Cơ sở | Mức |
+|---|---|---|
+| Dừng lâu ở Samoa và Tonga, khoảng 1.800 năm | [Wilmshurst và cộng sự 2011](https://pmc.ncbi.nlm.nih.gov/articles/PMC3033267) | PAGE |
+| Quần đảo Society trước (khoảng 1025 đến 1120), rồi các đảo còn lại trong một đợt (khoảng 1190 đến 1290); Rapa Nui khoảng 1200 đến 1253 | Như trên | PAGE |
+| Đường đi cụ thể, việc qua quần đảo Cook, nơi xuất phát tới New Zealand | Phác họa | RECALL |
+
+## Cảnh 25 và 27
+
+- Cảnh 25: không vẽ trang phục, bờ biển hay tên nơi, vì chưa biết nơi gặp.
+- Cảnh 27: vệt nước và đường chỉ tay là cùng một nét. Bàn tay lấy từ cảnh 1.

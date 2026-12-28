@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+<rect id="paper" width="1920" height="1080" fill="#EFE6D2"/>
+<g id="fill" transform="translate(4 4)">
+</g>
+<g id="line" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<g id="band_5_line"><path d="M492.0 681.9L492.4 741.0L492.2 767.2M1086.4 681.8L1086.4 740.3L1299.5 741.2L1366.3 740.8M1366.3 740.8L1366.6 766.9M1366.3 740.8L1381.2 740.7M1381.4 681.8L1381.2 740.7M1381.2 740.7L1533.8 740.3L1631.3 740.9L1631.4 682.0" stroke="#231F20" stroke-width="8"/></g>
+</g>
+</svg>

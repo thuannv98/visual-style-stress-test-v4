@@ -76,5 +76,21 @@ def standing_silhouette(pid="person"):
     return silhouette(keep + [Part("arm", arm)], pid)
 
 
+def robe_silhouette(pid="person"):
+    """Standing, side view, with no clothing to read: for people whose dress is not documented here."""
+    keep = [p.shape for p in steering(SHELL) if p.id.startswith("head") or p.id.startswith("foot")]
+    body = blob([(-16, -306, 1), (-46, -284), (-50, -200), (-52, -90), (-48, -10, 1), (46, -10, 1), (48, -90), (44, -200), (36, -284), (16, -306, 1)])
+    return Part(pid, unary_union([g.buffer(0) for g in keep] + [body]).buffer(4).buffer(-4), fill=INK, stroke=0)
+
+
+def back_silhouette(pid="person"):
+    """Standing, seen from behind: nothing to tell one person from another."""
+    legs = [limb([(s * 20, -140), (s * 24, -70), (s * 24, -8)], 36, 28) for s in (-1, 1)]
+    feet = [ellipse(s * 27, -6, 20, 8) for s in (-1, 1)]
+    body = blob([(-22, -306, 1), (-60, -286), (-52, -200), (-48, -84, 1), (48, -84, 1), (52, -200), (60, -286), (22, -306, 1)])
+    arms = [limb([(s * 54, -272), (s * 70, -206), (s * 64, -146)], 32, 24) for s in (-1, 1)]
+    return Part(pid, unary_union(legs + feet + arms + [body, rect(-14, -330, 28, 34), ellipse(0, -358, 40, 46)]), fill=INK, stroke=0)
+
+
 def steering_silhouette(pid="helm"):
     return silhouette(steering(SHELL), pid)
