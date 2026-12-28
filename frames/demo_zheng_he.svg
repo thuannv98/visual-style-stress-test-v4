@@ -7,41 +7,42 @@
   <rect x="0" y="0" width="1920" height="1080" fill="#EFE6D2" />
   <rect x="60" y="60" width="1800" height="960" fill="url(#sea_hatch)" stroke="#231F20" stroke-width="8" />
   <g id="land_fills" transform="translate(4, 4)" fill="#F8F3E8">
-    <path id="fill_asia_indian_ocean" d="M 60.0,60.0 L 1860.0,60.0 L 1708.4,186.8 L 1556.8,346.2 L 1405.3,395.1 L 1363.6,722.9 L 1263.2,603.4 L 1140.0,358.9 L 916.4,512.8 L 865.3,599.8 L 723.2,340.8 L 495.8,322.6 L 230.5,516.5 L 145.3,358.9 L 60.0,204.9 Z" />
-    <path id="fill_east_africa" d="M 60.0,530.9 L 366.9,534.6 L 164.2,820.8 L 135.8,1020.0 L 60.0,1020.0 Z" />
+    <path id="fill_asia_indian_ocean" d="M 60.0,60.0 L 1770.0,60.0 L 1626.0,186.8 L 1482.0,346.2 L 1338.0,395.1 L 1298.4,722.9 L 1203.0,603.4 L 1086.0,358.9 L 873.6,512.8 L 825.0,599.8 L 690.0,340.8 L 474.0,322.6 L 222.0,516.5 L 141.0,358.9 L 60.0,204.9 Z" />
+    <path id="fill_east_africa" d="M 60.0,530.9 L 351.6,534.6 L 159.0,820.8 L 132.0,1020.0 L 60.0,1020.0 Z" />
   </g>
   <g id="land_strokes" fill="none" stroke="#231F20" stroke-linecap="round" stroke-linejoin="round">
-    <path id="land_asia_indian_ocean" d="M 60.0,60.0 L 1860.0,60.0 L 1708.4,186.8 L 1556.8,346.2 L 1405.3,395.1 L 1363.6,722.9 L 1263.2,603.4 L 1140.0,358.9 L 916.4,512.8 L 865.3,599.8 L 723.2,340.8 L 495.8,322.6 L 230.5,516.5 L 145.3,358.9 L 60.0,204.9 Z" stroke-width="8" />
-    <path id="land_east_africa" d="M 60.0,530.9 L 366.9,534.6 L 164.2,820.8 L 135.8,1020.0 L 60.0,1020.0 Z" stroke-width="8" />
+    <path id="land_asia_indian_ocean" d="M 60.0,60.0 L 1770.0,60.0 L 1626.0,186.8 L 1482.0,346.2 L 1338.0,395.1 L 1298.4,722.9 L 1203.0,603.4 L 1086.0,358.9 L 873.6,512.8 L 825.0,599.8 L 690.0,340.8 L 474.0,322.6 L 222.0,516.5 L 141.0,358.9 L 60.0,204.9 Z" stroke-width="8" />
+    <path id="land_east_africa" d="M 60.0,530.9 L 351.6,534.6 L 159.0,820.8 L 132.0,1020.0 L 60.0,1020.0 Z" stroke-width="8" />
   </g>
   <g id="routes" fill="none" stroke="#C8372D" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
-    <path id="route_zheng_he" d="M 1647.8,168.7 L 1680.0,331.7 L 1462.1,530.9 L 1333.3,708.5 L 912.6,639.6 L 833.1,545.4 L 465.5,257.4" />
+    <path id="route_zheng_he" d="M 1568.4,168.7 L 1599.0,331.7 L 1392.0,530.9 L 1269.6,708.5 L 870.0,639.6 L 794.4,545.4 L 445.2,257.4" />
   </g>
   <g id="milestones">
-    <circle id="zh_nanjing" cx="1647.8" cy="168.7" r="7" fill="#EFE6D2" stroke="#231F20" stroke-width="3" />
-    <line x1="1387.5" y1="745.0" x2="1270" y2="709" stroke="#231F20" stroke-width="3" />
-    <circle id="zh_malacca" cx="1333.3" cy="708.5" r="7" fill="#EFE6D2" stroke="#231F20" stroke-width="3" />
-    <line x1="637.5" y1="573.0" x2="794" y2="551" stroke="#231F20" stroke-width="3" />
-    <circle id="zh_calicut" cx="833.1" cy="545.4" r="7" fill="#EFE6D2" stroke="#231F20" stroke-width="3" />
-    <line x1="470.0" y1="193.0" x2="445" y2="257" stroke="#231F20" stroke-width="3" />
-    <circle id="zh_hormuz" cx="465.5" cy="257.4" r="7" fill="#EFE6D2" stroke="#231F20" stroke-width="3" />
+    <line x1="1717.5" y1="420.0" x2="1568.4" y2="168.7" stroke="#231F20" stroke-width="3" />
+    <circle id="zh_nanjing" cx="1568.4" cy="168.7" r="7" fill="#EFE6D2" stroke="#231F20" stroke-width="3" />
+    <line x1="1395.0" y1="745.0" x2="1270" y2="709" stroke="#231F20" stroke-width="3" />
+    <circle id="zh_malacca" cx="1269.6" cy="708.5" r="7" fill="#EFE6D2" stroke="#231F20" stroke-width="3" />
+    <line x1="635.0" y1="575.0" x2="794" y2="551" stroke="#231F20" stroke-width="3" />
+    <circle id="zh_calicut" cx="794.4" cy="545.4" r="7" fill="#EFE6D2" stroke="#231F20" stroke-width="3" />
+    <line x1="467.5" y1="195.0" x2="445" y2="257" stroke="#231F20" stroke-width="3" />
+    <circle id="zh_hormuz" cx="445.2" cy="257.4" r="7" fill="#EFE6D2" stroke="#231F20" stroke-width="3" />
   </g>
   <g id="labels">
-    <g class="map-label" data-text="Nanjing" data-box="1460,140,180,48">
-      <rect x="1460" y="140" width="180" height="48" fill="#EFE6D2" stroke="#231F20" stroke-width="3" />
-      <text x="1472" y="175" font-family="Georgia, serif" font-size="34" font-weight="bold" fill="#231F20">Nanjing</text>
+    <g class="map-label" data-text="Nanjing" data-box="1620,420,195,50">
+      <rect x="1620" y="420" width="195" height="50" fill="#EFE6D2" stroke="#231F20" stroke-width="3" />
+      <text x="1634" y="457" font-family="Georgia, serif" font-size="34" font-weight="bold" fill="#231F20">Nanjing</text>
     </g>
-    <g class="map-label" data-text="Malacca" data-box="1295,745,185,48">
-      <rect x="1295" y="745" width="185" height="48" fill="#EFE6D2" stroke="#231F20" stroke-width="3" />
-      <text x="1307" y="780" font-family="Georgia, serif" font-size="34" font-weight="bold" fill="#231F20">Malacca</text>
+    <g class="map-label" data-text="Malacca" data-box="1295,745,200,50">
+      <rect x="1295" y="745" width="200" height="50" fill="#EFE6D2" stroke="#231F20" stroke-width="3" />
+      <text x="1309" y="782" font-family="Georgia, serif" font-size="34" font-weight="bold" fill="#231F20">Malacca</text>
     </g>
-    <g class="map-label" data-text="Calicut" data-box="550,525,175,48">
-      <rect x="550" y="525" width="175" height="48" fill="#EFE6D2" stroke="#231F20" stroke-width="3" />
-      <text x="562" y="560" font-family="Georgia, serif" font-size="34" font-weight="bold" fill="#231F20">Calicut</text>
+    <g class="map-label" data-text="Calicut" data-box="540,525,190,50">
+      <rect x="540" y="525" width="190" height="50" fill="#EFE6D2" stroke="#231F20" stroke-width="3" />
+      <text x="554" y="562" font-family="Georgia, serif" font-size="34" font-weight="bold" fill="#231F20">Calicut</text>
     </g>
-    <g class="map-label" data-text="Hormuz" data-box="380,145,180,48">
-      <rect x="380" y="145" width="180" height="48" fill="#EFE6D2" stroke="#231F20" stroke-width="3" />
-      <text x="392" y="180" font-family="Georgia, serif" font-size="34" font-weight="bold" fill="#231F20">Hormuz</text>
+    <g class="map-label" data-text="Hormuz" data-box="370,145,195,50">
+      <rect x="370" y="145" width="195" height="50" fill="#EFE6D2" stroke="#231F20" stroke-width="3" />
+      <text x="384" y="182" font-family="Georgia, serif" font-size="34" font-weight="bold" fill="#231F20">Hormuz</text>
     </g>
   </g>
 </svg>

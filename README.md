@@ -1,29 +1,19 @@
-# Visual Style Stress Test v0.1.1 - YouTube History Animation
+# Visual Style Stress Test v7
 
-Bộ thử tải phong cách hình ảnh hoạt hình lịch sử châu Á & Đông Nam Á (phong cách mộc bản thủ công).
-
-## Cài đặt
-```bash
-npm install
-```
-
-## Các lệnh chính
-1. **Chạy Studio để xem chuyển động Khung 1 (Bản đồ Austronesia):**
-```bash
-npm start
-```
-
-2. **Xuất ảnh tĩnh PNG 1920×1080 (tại khung hình hoàn thiện cuối):**
-```bash
-npm run render:still
-```
-
-3. **Xuất video thử nghiệm đầy đủ hiệu ứng (Quét mực + Vẽ dần tuyến đường + Dập mực nhãn):**
-```bash
-npm run render:video
-```
-
-4. **Kiểm tra tự động tệp SVG (Bảng màu, độ dày nét 8px/3px, cấm gradient/filter/raster):**
-```bash
-npm run lint:svg
-```
+## Các bước chạy
+1. Cài phụ thuộc & SDL2 (nếu chưa có):
+   ```bash
+   brew install sdl2
+   npm install
+   ```
+2. Sinh SVG & kiểm tra luật:
+   ```bash
+   python3 scripts/build_and_validate.py
+   python3 validator/validate_zoom.py
+   ```
+3. Xuất khung giữa, khung cuối và video:
+   ```bash
+   npx remotion still remotion/index.ts Frame1 out/frame1_mid.png --frame=105
+   npx remotion still remotion/index.ts Frame1 out/frame1_end.png --frame=209
+   npx remotion render remotion/index.ts Frame1 out/frame1_austronesia.mp4
+   ```

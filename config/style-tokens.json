@@ -1,12 +1,21 @@
 {
-  "version": "0.2.0",
+  "version": "0.2.0-v10",
+  "canvas": {
+    "viewportWidth": 1920,
+    "viewportHeight": 1080,
+    "frameMargin": 60,
+    "labelSafeMargin": 24,
+    "fps": 30
+  },
   "palette": {
     "paper": "#EFE6D2",
     "ink_black": "#231F20",
+    "charcoal": "#231F20",
     "vermilion": "#C8372D",
     "ochre": "#E0AE3A",
     "indigo": "#2D4A7C",
-    "shell_white": "#F8F3E8"
+    "shell_white": "#F8F3E8",
+    "shellWhite": "#F8F3E8"
   },
   "strokes": {
     "primary": 8,
@@ -26,20 +35,45 @@
   "layout": {
     "frame_margin": 60,
     "label_safe_padding": 24,
-    "max_red_area_percent": 8.0
+    "max_red_area_percent": 8.0,
+    "label_min_gap": 12,
+    "frame_safe_margin": 24
   },
   "typography": {
     "heading_family": "Georgia, serif",
     "label_family": "Georgia, serif",
     "title_size": 44,
     "label_size": 34,
-    "sub_label_size": 28
+    "sub_label_size": 28,
+    "overview_min_font_size": 36
   },
   "motion": {
     "fps": 30,
-    "easing": [0.42, 0, 0.58, 1],
+    "easing": [
+      0.42,
+      0,
+      0.58,
+      1
+    ],
     "ink_stamp_frames": 7,
     "ink_stamp_start_scale": 1.05,
-    "dash_pattern": "16,12"
+    "dash_pattern": "16,12",
+    "overview_labels": [
+      "ms_taiwan",
+      "ms_madagascar",
+      "ms_rapanui"
+    ],
+    "overview_label_boxes": {
+      "ms_rapanui": {
+        "x": 2030,
+        "y": 510,
+        "w": 520,
+        "h": 54,
+        "leader_to": [
+          2512,
+          772
+        ]
+      }
+    }
   }
 }

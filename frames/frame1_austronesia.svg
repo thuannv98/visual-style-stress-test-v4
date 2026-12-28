@@ -45,38 +45,38 @@
   </g>
   <g id="milestones">
     <circle id="ms_taiwan" cx="1084.4" cy="277.3" r="7" fill="#EFE6D2" stroke="#231F20" stroke-width="3" />
-    <line x1="1377.5" y1="328.0" x2="1042.7" y2="529.9" stroke="#231F20" stroke-width="3" />
+    <line x1="1400.0" y1="330.0" x2="1042.7" y2="529.9" stroke="#231F20" stroke-width="3" />
     <circle id="ms_isea" cx="1042.7" cy="529.9" r="7" fill="#EFE6D2" stroke="#231F20" stroke-width="3" />
     <circle id="ms_madagascar" cx="202.9" cy="706.7" r="7" fill="#EFE6D2" stroke="#231F20" stroke-width="3" />
     <circle id="ms_melanesia" cx="1548.9" cy="610.7" r="7" fill="#EFE6D2" stroke="#231F20" stroke-width="3" />
     <circle id="ms_polynesia" cx="1840.7" cy="658.2" r="7" fill="#EFE6D2" stroke="#231F20" stroke-width="3" />
-    <line x1="2385.0" y1="673.0" x2="2512" y2="772" stroke="#231F20" stroke-width="3" />
+    <line x1="2342.5" y1="625.0" x2="2512" y2="772" stroke="#231F20" stroke-width="3" />
     <circle id="ms_rapanui" cx="2629.2" cy="788.6" r="7" fill="#EFE6D2" stroke="#231F20" stroke-width="3" />
   </g>
   <g id="labels">
-    <g class="map-label" data-text="Taiwan" data-box="1135,230,165,48">
-      <rect x="1135" y="230" width="165" height="48" fill="#EFE6D2" stroke="#231F20" stroke-width="3" />
-      <text x="1147" y="265" font-family="Georgia, serif" font-size="34" font-weight="bold" fill="#231F20">Taiwan</text>
+    <g class="map-label" data-text="Taiwan" data-box="1135,164,180,50">
+      <rect x="1135" y="164" width="180" height="50" fill="#EFE6D2" stroke="#231F20" stroke-width="3" />
+      <text x="1149" y="201" font-family="Georgia, serif" font-size="34" font-weight="bold" fill="#231F20">Taiwan</text>
     </g>
-    <g class="map-label" data-text="Island Southeast Asia" data-box="1185,280,385,48">
-      <rect x="1185" y="280" width="385" height="48" fill="#EFE6D2" stroke="#231F20" stroke-width="3" />
-      <text x="1197" y="315" font-family="Georgia, serif" font-size="34" font-weight="bold" fill="#231F20">Island Southeast Asia</text>
+    <g class="map-label" data-text="Island Southeast Asia" data-box="1185,280,430,50">
+      <rect x="1185" y="280" width="430" height="50" fill="#EFE6D2" stroke="#231F20" stroke-width="3" />
+      <text x="1199" y="317" font-family="Georgia, serif" font-size="34" font-weight="bold" fill="#231F20">Island Southeast Asia</text>
     </g>
-    <g class="map-label" data-text="Madagascar" data-box="100,815,245,48">
-      <rect x="100" y="815" width="245" height="48" fill="#EFE6D2" stroke="#231F20" stroke-width="3" />
-      <text x="112" y="850" font-family="Georgia, serif" font-size="34" font-weight="bold" fill="#231F20">Madagascar</text>
+    <g class="map-label" data-text="Madagascar" data-box="100,815,270,50">
+      <rect x="100" y="815" width="270" height="50" fill="#EFE6D2" stroke="#231F20" stroke-width="3" />
+      <text x="114" y="852" font-family="Georgia, serif" font-size="34" font-weight="bold" fill="#231F20">Madagascar</text>
     </g>
-    <g class="map-label" data-text="Melanesia" data-box="1485,485,205,44">
-      <rect x="1485" y="485" width="205" height="44" fill="#EFE6D2" stroke="#231F20" stroke-width="3" />
-      <text x="1497" y="516" font-family="Georgia, serif" font-size="28" font-weight="bold" fill="#231F20">Melanesia</text>
+    <g class="map-label" data-text="Melanesia" data-box="1485,485,230,46">
+      <rect x="1485" y="485" width="230" height="46" fill="#EFE6D2" stroke="#231F20" stroke-width="3" />
+      <text x="1499" y="518" font-family="Georgia, serif" font-size="28" font-weight="bold" fill="#231F20">Melanesia</text>
     </g>
-    <g class="map-label" data-text="Polynesia" data-box="1825,525,200,44">
-      <rect x="1825" y="525" width="200" height="44" fill="#EFE6D2" stroke="#231F20" stroke-width="3" />
-      <text x="1837" y="556" font-family="Georgia, serif" font-size="28" font-weight="bold" fill="#231F20">Polynesia</text>
+    <g class="map-label" data-text="Polynesia" data-box="1825,525,225,46">
+      <rect x="1825" y="525" width="225" height="46" fill="#EFE6D2" stroke="#231F20" stroke-width="3" />
+      <text x="1839" y="558" font-family="Georgia, serif" font-size="28" font-weight="bold" fill="#231F20">Polynesia</text>
     </g>
-    <g class="map-label" data-text="Rapa Nui (Easter Island)" data-box="2165,625,440,48">
-      <rect x="2165" y="625" width="440" height="48" fill="#EFE6D2" stroke="#231F20" stroke-width="3" />
-      <text x="2177" y="660" font-family="Georgia, serif" font-size="34" font-weight="bold" fill="#231F20">Rapa Nui (Easter Island)</text>
+    <g class="map-label" data-text="Rapa Nui (Easter Island)" data-box="2090,575,505,50">
+      <rect x="2090" y="575" width="505" height="50" fill="#EFE6D2" stroke="#231F20" stroke-width="3" />
+      <text x="2104" y="612" font-family="Georgia, serif" font-size="34" font-weight="bold" fill="#231F20">Rapa Nui (Easter Island)</text>
     </g>
   </g>
 </svg>

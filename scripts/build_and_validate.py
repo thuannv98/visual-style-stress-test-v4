@@ -7,7 +7,6 @@ import xml.etree.ElementTree as ET
 
 
 def project(lon, lat, proj):
-    # Chuyển kinh độ Tây (<0) sang hệ liên tục nếu bản đồ vượt kinh tuyến 180
     norm_lon = lon + 360.0 if (lon < 0 and proj["lon_max"] > 180) else lon
     margin = 60.0
     usable_w = proj["canvas_width"] - 2 * margin
@@ -46,17 +45,14 @@ def build_svg(tokens, map_data, out_svg_path):
         "  </defs>",
         f'  <rect x="0" y="0" width="{w}" height="{h}" fill="{pal["paper"]}" />',
         f'  <rect x="{margin}" y="{margin}" width="{w - 2*margin}" height="{h - 2*margin}" fill="url(#sea_hatch)" stroke="{pal["ink_black"]}" stroke-width="{st["primary"]}" />',
+        f'  <g id="land_fills" transform="translate({wb["offset_x"]}, {wb["offset_y"]})" fill="{pal["shell_white"]}">',
     ]
-
-    # Lớp fill lệch khớp mộc bản
-    lines.append(f'  <g id="land_fills" transform="translate({wb["offset_x"]}, {wb["offset_y"]})" fill="{pal["shell_white"]}">')
     for lm in map_data["landmasses"]:
         pts = [project(lon, lat, p) for lon, lat in lm["coords"]]
         d = "M " + " L ".join(f"{x},{y}" for x, y in pts) + " Z"
         lines.append(f'    <path id="fill_{lm["id"]}" d="{d}" />')
     lines.append("  </g>")
 
-    # Lớp viền đất liền (8px cho đảo lớn, 3px cho đảo nhỏ)
     lines.append(f'  <g id="land_strokes" fill="none" stroke="{pal["ink_black"]}" stroke-linecap="round" stroke-linejoin="round">')
     for lm in map_data["landmasses"]:
         pts = [project(lon, lat, p) for lon, lat in lm["coords"]]
@@ -65,7 +61,6 @@ def build_svg(tokens, map_data, out_svg_path):
         lines.append(f'    <path id="land_{lm["id"]}" d="{d}" stroke-width="{sw}" />')
     lines.append("  </g>")
 
-    # Tuyến đường đỏ son (8px)
     lines.append(f'  <g id="routes" fill="none" stroke="{pal["vermilion"]}" stroke-width="{st["primary"]}" stroke-linecap="round" stroke-linejoin="round">')
     for rt in map_data["routes"]:
         pts = [project(lon, lat, p) for lon, lat in rt["waypoints"]]
@@ -74,12 +69,11 @@ def build_svg(tokens, map_data, out_svg_path):
         lines.append(f'    <path id="{rt["id"]}" d="{d}"{dash} />')
     lines.append("  </g>")
 
-    # Đường dẫn ngắn 3px & vòng mốc 3px
-    lines.append(f'  <g id="milestones">')
+    lines.append('  <g id="milestones">')
     for ms in map_data["milestones"]:
         cx, cy = project(ms["lon"], ms["lat"], p)
+        lb = ms["label_box"]
         if "leader_to" in ms:
-            lb = ms["label_box"]
             lx = lb["x"] + lb["w"] / 2.0
             ly = lb["y"] if ms["leader_to"][1] < lb["y"] else lb["y"] + lb["h"]
             tx, ty = ms["leader_to"]
@@ -87,7 +81,6 @@ def build_svg(tokens, map_data, out_svg_path):
         lines.append(f'    <circle id="{ms["id"]}" cx="{cx}" cy="{cy}" r="7" fill="{pal["paper"]}" stroke="{pal["ink_black"]}" stroke-width="{st["detail"]}" />')
     lines.append("  </g>")
 
-    # Nhãn địa danh
     lines.append('  <g id="labels">')
     for ms in map_data["milestones"]:
         lb = ms["label_box"]
@@ -95,7 +88,7 @@ def build_svg(tokens, map_data, out_svg_path):
         box_str = f'{lb["x"]},{lb["y"]},{lb["w"]},{lb["h"]}'
         lines.append(f'    <g class="map-label" data-text="{ms["label"]}" data-box="{box_str}">')
         lines.append(f'      <rect x="{lb["x"]}" y="{lb["y"]}" width="{lb["w"]}" height="{lb["h"]}" fill="{pal["paper"]}" stroke="{pal["ink_black"]}" stroke-width="{st["detail"]}" />')
-        lines.append(f'      <text x="{lb["x"] + 12}" y="{lb["y"] + lb["h"] - 13}" font-family="Georgia, serif" font-size="{fsize}" font-weight="bold" fill="{pal["ink_black"]}">{ms["label"]}</text>')
+        lines.append(f'      <text x="{lb["x"] + 14}" y="{lb["y"] + lb["h"] - 13}" font-family="Georgia, serif" font-size="{fsize}" font-weight="bold" fill="{pal["ink_black"]}">{ms["label"]}</text>')
         lines.append("    </g>")
     lines.append("  </g>")
     lines.append("</svg>")
@@ -127,7 +120,7 @@ def validate_svg(svg_path, tokens):
 
         sw = elem.attrib.get("stroke-width")
         if sw is not None and float(sw) not in allowed_strokes:
-            errors.append(f"[ĐỘ DÀY NÉT] {sw}px trên <{tag} id='{eid}'> (Chỉ cho phép 8px hoặc 3px)")
+            errors.append(f"[ĐỘ DÀY NÉT] {sw}px trên <{tag} id='{eid}'>")
 
         for prop in ("stroke", "fill"):
             c = elem.attrib.get(prop)
@@ -148,7 +141,7 @@ def validate_svg(svg_path, tokens):
                 coast_segs.extend((eid, s[0], s[1]) for s in segs)
 
         if elem.attrib.get("class") == "map-label":
-            bx, by, bw, bh = [float(x) for x in elem.attrib["data-box"].split(",")]
+            bx, by, bw, bh = [float(v) for v in elem.attrib["data-box"].split(",")]
             label_boxes.append((elem.attrib["data-text"], (bx, by, bx + bw, by + bh)))
 
     safe_x1, safe_y1 = margin + pad, margin + pad
@@ -156,7 +149,7 @@ def validate_svg(svg_path, tokens):
 
     for text, (bx1, by1, bx2, by2) in label_boxes:
         if bx1 < safe_x1 or by1 < safe_y1 or bx2 > safe_x2 or by2 > safe_y2:
-            errors.append(f"[NHÃN NGOÀI VÙNG AN TOÀN] '{text}' ({bx1},{by1}->{bx2},{by2}) cách viền < {pad}px")
+            errors.append(f"[NHÃN NGOÀI VÙNG AN TOÀN] '{text}' ({bx1},{by1}->{bx2},{by2})")
         for rid, p1, p2 in route_segs:
             if seg_intersects_box(p1, p2, (bx1, by1, bx2, by2)):
                 errors.append(f"[NHÃN ĐÈ TUYẾN] '{text}' cắt qua '{rid}'")
@@ -164,17 +157,38 @@ def validate_svg(svg_path, tokens):
             if seg_intersects_box(p1, p2, (bx1, by1, bx2, by2)):
                 errors.append(f"[NHÃN ĐÈ ĐẢO] '{text}' cắt qua '{cid}'")
 
-    # Tính % diện tích đỏ (với nét đứt 16/12, tỷ lệ phủ nét thực tế ~ 16/28)
+    min_gap = tokens["layout"].get("label_min_gap", 12)
+    for i in range(len(label_boxes)):
+        t1, (ax1, ay1, ax2, ay2) = label_boxes[i]
+        for j in range(i + 1, len(label_boxes)):
+            t2, (bx1, by1, bx2, by2) = label_boxes[j]
+            dx = max(0.0, bx1 - ax2, ax1 - bx2)
+            dy = max(0.0, by1 - ay2, ay1 - by2)
+            # If overlapping or gap in both axes is smaller than min_gap when boxes are near
+            if ax1 < bx2 and ax2 > bx1:
+                gap_y = max(0.0, by1 - ay2, ay1 - by2)
+                if gap_y < min_gap:
+                    errors.append(f"[KHOẢNG CÁCH NHÃN] '{t1}' và '{t2}' cách nhau {gap_y:.1f}px (< {min_gap}px)")
+            elif ay1 < by2 and ay2 > by1:
+                gap_x = max(0.0, bx1 - ax2, ax1 - bx2)
+                if gap_x < min_gap:
+                    errors.append(f"[KHOẢNG CÁCH NHÃN] '{t1}' và '{t2}' cách nhau {gap_x:.1f}px (< {min_gap}px)")
+            else:
+                dist = math.hypot(dx, dy)
+                if dist < min_gap:
+                    errors.append(f"[KHOẢNG CÁCH NHÃN] '{t1}' và '{t2}' cách nhau {dist:.1f}px (< {min_gap}px)")
+
     red_area_pct = ((red_length * (16.0 / 28.0) * tokens["strokes"]["primary"]) / (w * h)) * 100.0
     if red_area_pct > tokens["layout"]["max_red_area_percent"]:
-        errors.append(f"[DIỆN TÍCH ĐỎ] {red_area_pct:.2f}% vượt ngưỡng {tokens['layout']['max_red_area_percent']}%")
+        errors.append(f"[DIỆN TÍCH ĐỎ] {red_area_pct:.2f}% vượt ngưỡng")
 
     print(f"=== KẾT QUẢ KIỂM TRA: {svg_path} ===")
     print(f"  - Bảng màu: {'ĐẠT' if not any('[BẢNG MÀU]' in e for e in errors) else 'TRƯỢT'}")
     print(f"  - Độ dày nét (8px / 3px): {'ĐẠT' if not any('[ĐỘ DÀY NÉT]' in e for e in errors) else 'TRƯỢT'}")
-    print(f"  - Diện tích màu đỏ: {red_area_pct:.2f}% (Ngưỡng <= {tokens['layout']['max_red_area_percent']}%) -> ĐẠT")
+    print(f"  - Diện tích màu đỏ: {red_area_pct:.2f}% -> {'ĐẠT' if red_area_pct <= tokens['layout']['max_red_area_percent'] else 'TRƯỢT'}")
     print(f"  - Nhãn nằm trọn trong khung (lề >= {pad}px): {'ĐẠT' if not any('[NHÃN NGOÀI' in e for e in errors) else 'TRƯỢT'}")
     print(f"  - Nhãn không cắt tuyến đỏ hay bờ đảo: {'ĐẠT' if not any('[NHÃN ĐÈ' in e for e in errors) else 'TRƯỢT'}")
+    print(f"  - Khoảng cách tối thiểu giữa nhãn (>= {min_gap}px): {'ĐẠT' if not any('[KHOẢNG CÁCH NHÃN]' in e for e in errors) else 'TRƯỢT'}")
 
     if errors:
         for e in errors:
