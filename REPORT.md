@@ -80,18 +80,6 @@ Script đo được nhãn, viền, gạch biển và luật nét. Nó **không**
   [ĐẠT] GIỮ TOÀN CẢNH
 => ĐẠT
 
-=== KIỂM TRA CHUYỂN ĐỘNG: Beat16b, 57 khung hình đo trên Chrome, mỗi 10 khung ===
-  [ĐẠT] CỠ CHỮ
-  [ĐẠT] SỐ TỪ
-  [ĐẠT] TIÊU ĐỀ
-  [ĐẠT] NHÃN CHẠM NHÃN
-  [ĐẠT] NHÃN CHẠM TUYẾN
-  [ĐẠT] NHÃN ĐÈ BỜ BIỂN
-  [ĐẠT] VIỀN KHUNG
-  [ĐẠT] GẠCH BIỂN
-  [ĐẠT] GIỮ TOÀN CẢNH
-=> ĐẠT
-
 === KIỂM TRA CHUYỂN ĐỘNG: Beat17b, 28 khung hình đo trên Chrome, mỗi 15 khung ===
   [ĐẠT] CỠ CHỮ
   [ĐẠT] SỐ TỪ
@@ -104,7 +92,7 @@ Script đo được nhãn, viền, gạch biển và luật nét. Nó **không**
   [ĐẠT] GIỮ TOÀN CẢNH
 => ĐẠT
 
-=== KIỂM TRA CHUYỂN ĐỘNG: Beat04, 28 khung hình đo trên Chrome, mỗi 15 khung ===
+=== KIỂM TRA CHUYỂN ĐỘNG: Beat16b, 57 khung hình đo trên Chrome, mỗi 10 khung ===
   [ĐẠT] CỠ CHỮ
   [ĐẠT] SỐ TỪ
   [ĐẠT] TIÊU ĐỀ
@@ -117,6 +105,18 @@ Script đo được nhãn, viền, gạch biển và luật nét. Nó **không**
 => ĐẠT
 
 === KIỂM TRA CHUYỂN ĐỘNG: Beat06, 20 khung hình đo trên Chrome, mỗi 15 khung ===
+  [ĐẠT] CỠ CHỮ
+  [ĐẠT] SỐ TỪ
+  [ĐẠT] TIÊU ĐỀ
+  [ĐẠT] NHÃN CHẠM NHÃN
+  [ĐẠT] NHÃN CHẠM TUYẾN
+  [ĐẠT] NHÃN ĐÈ BỜ BIỂN
+  [ĐẠT] VIỀN KHUNG
+  [ĐẠT] GẠCH BIỂN
+  [ĐẠT] GIỮ TOÀN CẢNH
+=> ĐẠT
+
+=== KIỂM TRA CHUYỂN ĐỘNG: Beat04, 28 khung hình đo trên Chrome, mỗi 15 khung ===
   [ĐẠT] CỠ CHỮ
   [ĐẠT] SỐ TỪ
   [ĐẠT] TIÊU ĐỀ
@@ -152,7 +152,7 @@ Script đo được nhãn, viền, gạch biển và luật nét. Nó **không**
   [ĐẠT] GIỮ TOÀN CẢNH
 => ĐẠT
 
-=== KIỂM TRA CHUYỂN ĐỘNG: Beat19, 22 khung hình đo trên Chrome, mỗi 15 khung ===
+=== KIỂM TRA CHUYỂN ĐỘNG: Beat18, 32 khung hình đo trên Chrome, mỗi 15 khung ===
   [ĐẠT] CỠ CHỮ
   [ĐẠT] SỐ TỪ
   [ĐẠT] TIÊU ĐỀ
@@ -164,7 +164,7 @@ Script đo được nhãn, viền, gạch biển và luật nét. Nó **không**
   [ĐẠT] GIỮ TOÀN CẢNH
 => ĐẠT
 
-=== KIỂM TRA CHUYỂN ĐỘNG: Beat18, 32 khung hình đo trên Chrome, mỗi 15 khung ===
+=== KIỂM TRA CHUYỂN ĐỘNG: Beat19, 22 khung hình đo trên Chrome, mỗi 15 khung ===
   [ĐẠT] CỠ CHỮ
   [ĐẠT] SỐ TỪ
   [ĐẠT] TIÊU ĐỀ
@@ -284,18 +284,6 @@ Script đo được nhãn, viền, gạch biển và luật nét. Nó **không**
   [ĐẠT] GIỮ TOÀN CẢNH
 => ĐẠT
 
-=== KIỂM TRA CHUYỂN ĐỘNG: Beat15, 33 khung hình đo trên Chrome, mỗi 10 khung ===
-  [ĐẠT] CỠ CHỮ
-  [ĐẠT] SỐ TỪ
-  [ĐẠT] TIÊU ĐỀ
-  [ĐẠT] NHÃN CHẠM NHÃN
-  [ĐẠT] NHÃN CHẠM TUYẾN
-  [ĐẠT] NHÃN ĐÈ BỜ BIỂN
-  [ĐẠT] VIỀN KHUNG
-  [ĐẠT] GẠCH BIỂN
-  [ĐẠT] GIỮ TOÀN CẢNH
-=> ĐẠT
-
 === KIỂM TRA CHUYỂN ĐỘNG: Frame2, 1 khung hình đo trên Chrome, mỗi 150 khung ===
   [ĐẠT] CỠ CHỮ
   [ĐẠT] SỐ TỪ
@@ -308,7 +296,7 @@ Script đo được nhãn, viền, gạch biển và luật nét. Nó **không**
   [ĐẠT] GIỮ TOÀN CẢNH
 => ĐẠT
 
-=== KIỂM TRA CHUYỂN ĐỘNG: Frame4, 1 khung hình đo trên Chrome, mỗi 150 khung ===
+=== KIỂM TRA CHUYỂN ĐỘNG: Beat15, 33 khung hình đo trên Chrome, mỗi 10 khung ===
   [ĐẠT] CỠ CHỮ
   [ĐẠT] SỐ TỪ
   [ĐẠT] TIÊU ĐỀ
@@ -321,6 +309,18 @@ Script đo được nhãn, viền, gạch biển và luật nét. Nó **không**
 => ĐẠT
 
 === KIỂM TRA CHUYỂN ĐỘNG: Frame3, 1 khung hình đo trên Chrome, mỗi 150 khung ===
+  [ĐẠT] CỠ CHỮ
+  [ĐẠT] SỐ TỪ
+  [ĐẠT] TIÊU ĐỀ
+  [ĐẠT] NHÃN CHẠM NHÃN
+  [ĐẠT] NHÃN CHẠM TUYẾN
+  [ĐẠT] NHÃN ĐÈ BỜ BIỂN
+  [ĐẠT] VIỀN KHUNG
+  [ĐẠT] GẠCH BIỂN
+  [ĐẠT] GIỮ TOÀN CẢNH
+=> ĐẠT
+
+=== KIỂM TRA CHUYỂN ĐỘNG: Frame4, 1 khung hình đo trên Chrome, mỗi 150 khung ===
   [ĐẠT] CỠ CHỮ
   [ĐẠT] SỐ TỪ
   [ĐẠT] TIÊU ĐỀ

@@ -35,14 +35,14 @@ def rain():
 
 
 def runoff():
-    """Water gathers along the foot of the sail and drops into the gourd."""
-    edge = curve([(372, 190), (420, 330), (574, 536), FOOT])
-    drip = [(FOOT[0] - 22, FOOT[1] - 6), (FOOT[0] - 34, FOOT[1] + 6), (FOOT[0] - 38, DECK - 48)]
-    return [Part("runoff", unary_union([limb([(x + 22, y - 20) for x, y in edge[::10]], 8, 20), limb(drip, 16, 13)]), fill=INDIGO, stroke=0)]
+    """Water runs down the sail, spills over its lower edge and falls into the gourd."""
+    edge = curve([(350, 60), (372, 190), (430, 350), (556, 520)])
+    fall = curve([(edge[-1][0] + 22, edge[-1][1] - 20), (592, 560), (590, 620), (590, DECK - 58)])
+    return [Part("runoff", unary_union([limb([(x + 22, y - 20) for x, y in edge[::10]] + [fall[0]], 8, 20), limb(fall, 20, 16)]), fill=INDIGO, stroke=0)]
 
 
 def gourd():
-    x, y = 760, DECK
+    x, y = 590, DECK
     body = blob([(x - 16, y - 66, 1), (x - 22, y - 58), (x - 58, y - 36), (x - 50, y - 4), (x, y), (x + 50, y - 4), (x + 58, y - 36), (x + 22, y - 58), (x + 16, y - 66, 1)])
     return [Part("gourd", body, fill=RED), Part("gourd_mouth", ellipse(x, y - 66, 26, 8), fill=INDIGO, stroke=DETAIL)]
 

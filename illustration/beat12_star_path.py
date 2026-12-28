@@ -112,8 +112,13 @@ def cloud(x, y, k, pid, fill):
 
 def cloud_bank():
     """Two banks that close over the stars from the left and from the right."""
-    return ([cloud(120, 90, 1.2, "cloud_1", INK_L), cloud(700, 70, 1.25, "cloud_2", INK_L), cloud(390, 190, 1.1, "cloud_3", SHELL)],
-            [cloud(1250, 80, 1.25, "cloud_4", INK_L), cloud(1820, 100, 1.2, "cloud_5", INK_L), cloud(1530, 200, 1.12, "cloud_6", SHELL)])
+    def bank(pid, x0, x1, first, second):
+        """One dark mass, solid up to the top of the frame, so no sky shows through."""
+        solid = rect(x0, -60, x1 - x0, 150)
+        return Part(pid, unary_union([cloud(*first, pid, INK_L).shape, cloud(*second, pid, INK_L).shape, solid]).buffer(8).buffer(-8), fill=INK_L)
+
+    return ([bank("bank_left", -60, 1040, (120, 90, 1.2), (740, 70, 1.25)), cloud(390, 190, 1.1, "cloud_3", SHELL)],
+            [bank("bank_right", 1100, 1980, (1250, 80, 1.25), (1820, 100, 1.2)), cloud(1530, 200, 1.12, "cloud_6", SHELL)])
 
 
 # ---------- beat 14 ----------

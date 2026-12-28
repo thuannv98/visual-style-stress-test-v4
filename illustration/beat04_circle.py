@@ -25,7 +25,8 @@ def course(x0, x1, y, colour, pid):
 
 if __name__ == "__main__":
     end = CX + int(RX * math.sqrt(1 - (40 / RY) ** 2))
-    stop = unary_union([line((end - 22, CY + 18), (end + 22, CY + 62)), line((end - 22, CY + 62), (end + 22, CY + 18))])
+    cross = end - 52
+    stop = unary_union([line((cross - 22, CY + 18), (cross + 22, CY + 62)), line((cross - 22, CY + 62), (cross + 22, CY + 18))])
     boat = affine(small_canoe(CX, CY + 40), .62, (CX, CY + 40), 0)
     for p in boat:
         if p.id == "hull":
@@ -34,5 +35,5 @@ if __name__ == "__main__":
     front = [Part("near_water", water, fill=PAPER, stroke=0, details=[(hatch(ellipse(CX, CY, RX, RY), 34).intersection(water), DETAIL, INDIGO)])]
     write_layers("beats/beat04", {
         "disc": disc(), "canoe": boat, "front": front,
-        "course": [course(1200, end - 40, CY + 40, INK, "course")], "stop": [Part("stop", rect(0, 0, 1, 1), stroke=0, details=[(stop, OUTLINE, INK, "free")])],
+        "course": [course(1200, cross - 50, CY + 40, INK, "course")], "stop": [Part("stop", rect(0, 0, 1, 1), stroke=0, details=[(stop, OUTLINE, INK, "free")])],
         "onward": [course(1200, 1900, CY + 40, RED, "onward")]}, pad={"canoe": 60})
