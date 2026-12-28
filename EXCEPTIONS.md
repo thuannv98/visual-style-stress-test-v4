@@ -16,9 +16,13 @@
 
 ## Các cảnh 2, 11, 16, 17: chưa đạt
 
+Cảnh 16 và 17 có hai bản để so: bản đầu (`Beat16`, `Beat17`) và bản sửa (`Beat16b`, `Beat17b`). Mục 3 và 5 chỉ đúng với bản đầu.
+
 1. **Chưa xem được ảnh chụp Hōkūleʻa.** Thuyền dựng từ bản vẽ có kích thước và mô tả bằng chữ, không phải từ ảnh. Cần đối chiếu với 1 hoặc 2 ảnh trước khi chốt.
 2. **Trang phục thủy thủ (cảnh 17) chưa có nguồn.** Áo thun, quần ngắn là tạm.
 3. **Cảnh 16 ít chuyển động:** 19 giây chỉ có thuyền nhấp nhô, sóng trôi và hai nhãn hiện ra.
 4. **Cảnh 11 để trống phần trên** trong 8 giây đầu, và người đo tỷ lệ là khối đặc, trông thô cạnh các hình khác.
 5. **Cảnh 17:** chữ đọc rằng hoa tiêu thức khoảng 20 giờ một ngày, nhưng hình để trống ghế hoa tiêu.
 6. Cảnh 16: mọi người đều là bóng đen, để không ai bị tách ra bằng màu da. Điểm đỏ là ghế, không phải người.
+7. **Tuyến ở cảnh 16b là phác họa.** Nguồn chỉ cho điểm đi, điểm đến, việc lấy thêm độ đông và nơi thấy đất liền. Độ cong chính xác là ước lượng, nên vẽ nét đứt.
+8. Cảnh 16b: từ giây 10 đến 19 vẫn chỉ có thuyền nhấp nhô và một nhãn hiện ra.

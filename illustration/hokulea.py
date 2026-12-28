@@ -8,7 +8,7 @@ import math
 from shapely.geometry import box
 
 import crew
-from svgkit import (DETAIL, H, INDIGO, INDIGO_L, INK, OCHRE, OCHRE_L, OUTLINE, PAPER, RED, SHELL, W,
+from svgkit import (DETAIL, H, INDIGO, INDIGO_L, INK, INK_L, OCHRE, OCHRE_L, OUTLINE, PAPER, RED, SHELL, W,
                     Part, blob, curve, ellipse, hatch, limb, line, place, poly, rect, unary_union, write_layers)
 
 M, X0, WATER = 185, 170, 830
@@ -120,7 +120,8 @@ def beat17():
     night = [Part("night_sky", rect(-20, -20, W + 40, WATER + 14), fill=INDIGO_L, stroke=0), moon] + stars
     sun = [Part("sun", ellipse(400, 210, 72, 72), fill=OCHRE)]
     canoe = hull() + [canvas(4.8, 11, "canvas")] + beam_ends()
-    return {"sun": sun, "night": night, "sea_back": sea(), "rig": rig() + sweep(), "helm_a": helm(INDIGO), "helm_b": helm(OCHRE), "deck": deck() + seat(False), "canoe": canoe, "sea_front": sea(True), "cut": cut_open(),
+    nav = place(crew.navigator_drawn(INK_L), *P(2.62, 1.28)[:2], K, prefix="navigator_")
+    return {"sun": sun, "night": night, "sea_back": sea(), "rig": rig() + sweep(), "helm_a": helm(INDIGO), "helm_b": helm(OCHRE), "deck": deck() + seat(False), "deck_navigator": deck() + seat(False) + nav, "canoe": canoe, "sea_front": sea(True), "cut": cut_open(),
             "bed_a": bed(OCHRE), "bed_b": bed(INDIGO)}
 
 

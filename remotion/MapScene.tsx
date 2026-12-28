@@ -81,6 +81,8 @@ export interface RouteItem {
   is_dashed?: boolean;
   start_sec?: number;
   end_sec?: number;
+  /** A small canoe that travels at the head of the line. */
+  marker?: "canoe";
   waypoints: [number, number][];
 }
 
@@ -161,6 +163,20 @@ function buildPolylinePath(waypoints: [number, number][], proj: ProjectionConfig
   if (!waypoints.length) return "";
   const pts = waypoints.map(([lon, lat]) => projectCoord(lon, lat, proj, margin));
   return `M ${pts.map(([x, y]) => `${x},${y}`).join(" L ")}`;
+}
+
+/** The point a share t (0 to 1) of the way along a line, by length. */
+function pointAlong(pts: [number, number][], t: number): [number, number] {
+  const seg = pts.slice(1).map((p, i) => Math.hypot(p[0] - pts[i][0], p[1] - pts[i][1]));
+  let left = seg.reduce((a, b) => a + b, 0) * t;
+  for (let i = 0; i < seg.length; i++) {
+    if (left <= seg[i]) {
+      const k = seg[i] ? left / seg[i] : 0;
+      return [pts[i][0] + (pts[i + 1][0] - pts[i][0]) * k, pts[i][1] + (pts[i + 1][1] - pts[i][1]) * k];
+    }
+    left -= seg[i];
+  }
+  return pts[pts.length - 1];
 }
 
 function nearestLand(lands: LandmassItem[], lon: number, lat: number): LandmassItem {
@@ -426,6 +442,20 @@ export const MapScene: React.FC<MapSceneProps> = ({ mapData, tokens }) => {
               </g>
             );
           })}
+
+          {mapData.routes
+            .filter((rt) => rt.marker)
+            .map((rt) => {
+              const start = rt.start_sec ?? 0;
+              const t = interpolate(frame, [start * fps, (rt.end_sec ?? start + 1) * fps], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: easingFn });
+              const [cx, cy] = pointAlong(rt.waypoints.map(([lon, lat]) => projectCoord(lon, lat, proj, margin)), t);
+              return (
+                <g key={`marker_${rt.id}`} transform={`translate(${cx} ${cy}) scale(${1 / zoomScale})`} style={{ opacity: inkStampStyle(start).opacity }} stroke={pal.ink_black} strokeWidth={detailStroke} strokeLinejoin="round" strokeLinecap="round">
+                  <path d="M4 -8 L10 -82 Q-34 -62 -40 -92 Q-34 -34 4 -8 Z" fill={pal.ochre} />
+                  <path d="M-46 -16 Q-30 -6 0 -6 Q30 -6 46 -16 Q34 12 0 12 Q-34 12 -46 -16 Z" fill={pal.shell_white} />
+                </g>
+              );
+            })}
 
           <rect x={margin} y={margin} width={canvasW - margin * 2} height={canvasH - margin * 2} fill={`url(#paper_grain_${mapData.id})`} pointerEvents="none" />
         </svg>

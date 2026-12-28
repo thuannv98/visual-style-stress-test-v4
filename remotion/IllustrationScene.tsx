@@ -1,6 +1,7 @@
 import React from "react";
 import "@fontsource/gelasio/700.css";
-import { AbsoluteFill, Img, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
+import { AbsoluteFill, Img, Sequence, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
+import { MapScene, type MapData } from "./MapScene";
 import type { StyleTokens } from "./MapScene";
 
 export interface SceneLabel {
@@ -39,6 +40,8 @@ export interface SceneData {
   /** Used instead of svg when parts of the scene move. Back to front. */
   layers?: SceneLayer[];
   duration_sec?: number;
+  /** A map shown for part of the scene, under the scene's own labels. `data` is filled in by Root from data/<file>.json. */
+  map?: { file: string; in: number; out: number; data?: MapData };
   labels: SceneLabel[];
 }
 
@@ -54,7 +57,8 @@ export const IllustrationScene: React.FC<SceneProps> = ({ scene, tokens }) => {
   const { palette: pal, strokes, woodblock: wb, typography: type } = tokens;
   const step = wb.paper_grain_step;
   const layer: React.CSSProperties = { position: "absolute", left: 0, top: 0, width: "100%", height: "100%", transformOrigin: "0 0" };
-  const sec = useCurrentFrame() / useVideoConfig().fps;
+  const { fps } = useVideoConfig();
+  const sec = useCurrentFrame() / fps;
   // appears like a stamp over 4 frames; leaves the same way
   const shown = (l: { in?: number; out?: number }) =>
     Math.min(l.in === undefined ? 1 : clamp((sec - l.in) * 7.5), l.out === undefined ? 1 : clamp((l.out - sec) * 7.5));
@@ -87,6 +91,11 @@ export const IllustrationScene: React.FC<SceneProps> = ({ scene, tokens }) => {
           </div>
         );
       })}
+      {scene.map?.data && (
+        <Sequence from={Math.round(scene.map.in * fps)} durationInFrames={Math.round((scene.map.out - scene.map.in) * fps)} style={{ opacity: shown(scene.map) }}>
+          <MapScene mapData={scene.map.data} tokens={tokens} />
+        </Sequence>
+      )}
       <svg style={layer}>
         <defs>
           <pattern id="grain" width={step} height={step} patternUnits="userSpaceOnUse">

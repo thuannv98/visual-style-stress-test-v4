@@ -43,6 +43,22 @@ def sleeping(shirt):
     return h + [Part("shirt", body, fill=shirt), Part("arm", arm), Part("cover", cover, fill=SHELL, details=folds)]
 
 
+def navigator_drawn(shirt, shorts=SHELL):
+    """The seated navigator in the drawn style, head turned away so there is no face. Origin: the seat."""
+    hair = blob([(-30, -178), (-40, -212), (-34, -246), (0, -262), (36, -248), (44, -214), (34, -180), (4, -168)])
+    neck = rect(-12, -178, 28, 26)
+    body = blob([(-14, -164, 1), (-42, -146), (-46, -70), (-36, 0, 1), (32, 0, 1), (38, -70), (36, -146), (16, -164, 1)])
+    thigh = blob([(-34, -46, 1), (30, -48), (92, -42), (96, 2, 1), (-34, 2, 1)])
+    shin = limb([(76, -8), (80, 74)], 32, 26)
+    foot = blob([(62, 92, 1), (66, 70), (90, 70), (116, 86), (116, 92, 1)])
+    back_arm = limb([(-30, -132), (-52, -96), (-80, -74)], 28, 22)
+    arm = limb([(20, -128), (44, -88), (72, -54)], 28, 22)
+    sleeve = lambda a, b: limb([a, b], 42, 40)
+    return [Part("arm_back", back_arm), Part("arm_back_sleeve", sleeve((-28, -138), (-46, -108)), fill=shirt), Part("shin", shin), Part("foot", foot),
+            Part("neck", neck), Part("shirt", body, fill=shirt), Part("shorts", thigh, fill=shorts),
+            Part("arm", arm), Part("arm_sleeve", sleeve((18, -134), (36, -104)), fill=shirt), Part("hair", hair, fill=INK, stroke=DETAIL)]
+
+
 def navigator(pid="navigator"):
     """Seated silhouette, facing forward, one hand resting on the rail. Origin: the seat."""
     g = [ellipse(6, -212, 40, 46), blob([(-34, 0), (-44, -70), (-36, -140), (0, -166), (30, -140), (34, -60), (30, 0)]),

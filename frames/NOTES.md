@@ -74,3 +74,15 @@ Chỉ đọc được bản vẽ và chữ. **Chưa xem được ảnh chụp n�
 - Chỉ vẽ nửa đuôi của một thân; cột buồm thứ hai nằm ngoài khung.
 - Hoa tiêu là bóng người, không có nét mặt, không phải chân dung Mau Piailug.
 - Lịch 4 giờ làm, 8 giờ nghỉ là nếp thường ngày trên Hōkūleʻa, không phải lịch riêng của chuyến 1976.
+
+### Bản sửa 16b và 17b
+
+| Chi tiết | Cơ sở | Mức |
+|---|---|---|
+| Rời vịnh Honolua, Maui, ngày 1/5/1976; thấy đảo Mataiva ngày 1/6; tới Tahiti ngày 4/6 | [Ben Finney](https://archive.hokulea.com/holokai/1976/ben_finney.html) | PAGE |
+| Đi sát gió để lấy thêm độ đông, rồi gió đông nam dưới xích đạo đẩy về phía tây nam | Như trên. Trang không cho kinh độ | PAGE |
+| Độ cong của tuyến, điểm xa nhất về phía đông (khoảng 147° tây) | Ước lượng để vẽ | RECALL |
+| Hoa tiêu ngồi trên bệ phía đuôi, thức khoảng 20 giờ một ngày | [Đời sống trên thuyền](https://archive.hokulea.com/ike/canoe_living/daily_life.html) | PAGE |
+| Áo và tóc của hoa tiêu | Tự dựng. Quay lưng, không thấy mặt | RECALL |
+
+Nhãn thêm so với kịch bản: "Hawaii" và "Tahiti" ở cảnh 16b.

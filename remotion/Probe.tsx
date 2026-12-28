@@ -3,6 +3,9 @@ import { continueRender, delayRender, useCurrentFrame } from "remotion";
 import { IllustrationScene, type SceneProps } from "./IllustrationScene";
 import { MapScene, type MapSceneProps } from "./MapScene";
 
+// the hair spaces set around an ʻokina are not part of the label
+const plain = (d: HTMLElement) => d.textContent!.replace(/\u200A/g, "");
+
 /**
  * A map or an illustrated scene, plus an optional measurement of what the browser really laid out.
  * With probe=true every frame logs one line of JSON for scripts/check_motion.mjs.
@@ -11,7 +14,7 @@ import { MapScene, type MapSceneProps } from "./MapScene";
 export const Probe: React.FC<(MapSceneProps | SceneProps) & { probe?: boolean }> = ({ probe, ...props }) => {
   const frame = useCurrentFrame();
   const map = "mapData" in props ? props.mapData : null;
-  const names = map ? map.milestones.map((m) => m.label) : "scene" in props ? props.scene.labels.map((l) => l.text) : [];
+  const names = map ? map.milestones.map((m) => m.label) : "scene" in props ? [...props.scene.labels.map((l) => l.text), ...(props.scene.map?.data?.milestones.map((m) => m.label) ?? [])] : [];
   const key = names.join("|");
   const ref = useRef<HTMLDivElement>(null);
 
@@ -29,7 +32,7 @@ export const Probe: React.FC<(MapSceneProps | SceneProps) & { probe?: boolean }>
         const cs = getComputedStyle(d);
         const b = box(d);
         // real glyph size on screen, whatever mix of parent transforms produced it
-        return { text: d.textContent, box: b, font: parseFloat(cs.fontSize) * ((b[3] - b[1]) / d.offsetHeight), opacity: Number(cs.opacity) };
+        return { text: plain(d), box: b, font: parseFloat(cs.fontSize) * ((b[3] - b[1]) / d.offsetHeight), opacity: Number(cs.opacity) };
       };
       const sample = (sel: string, step: number) =>
         Array.from(root.querySelectorAll<SVGPathElement>(sel)).map((p) => {
@@ -50,7 +53,7 @@ export const Probe: React.FC<(MapSceneProps | SceneProps) & { probe?: boolean }>
         "PROBE" +
           JSON.stringify({
             frame,
-            labels: text.filter((d) => names.includes(d.textContent!)).map(read),
+            labels: text.filter((d) => names.includes(plain(d))).map(read),
             title: text.filter((d) => map && d.textContent === map.title).map(read)[0] ?? null,
             routes: sample('path[id^="route_"]', 8),
             land: sample('path[id^="land_"]', 10),

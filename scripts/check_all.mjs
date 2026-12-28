@@ -3,7 +3,7 @@ import { bundle } from "@remotion/bundler";
 import { spawn } from "node:child_process";
 import path from "node:path";
 
-const jobs = [["Frame1", 5], ["ZhengHeDemo", 15], ["Beat02", 15], ["Beat11", 15], ["Beat16", 15], ["Beat17", 15], ["Frame2", 150], ["Frame3", 150], ["Frame4", 150], ["CharacterSheet", 150]];
+const jobs = [["Frame1", 5], ["ZhengHeDemo", 15], ["Beat02", 15], ["Beat11", 15], ["Beat16", 15], ["Beat17", 15], ["Beat16b", 10], ["Beat17b", 15], ["Frame2", 150], ["Frame3", 150], ["Frame4", 150], ["CharacterSheet", 150]];
 // One build for all runs: separate builds at the same time break each other's cache.
 const BUNDLE = process.env.BUNDLE ?? (await bundle({ entryPoint: path.resolve("remotion/index.ts"), publicDir: path.resolve("frames") }));
 let failed = 0;

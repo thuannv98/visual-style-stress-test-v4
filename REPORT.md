@@ -68,6 +68,42 @@ Script đo được nhãn, viền, gạch biển và luật nét. Nó **không**
   [ĐẠT] GIỮ TOÀN CẢNH
 => ĐẠT
 
+=== KIỂM TRA CHUYỂN ĐỘNG: Beat17, 28 khung hình đo trên Chrome, mỗi 15 khung ===
+  [ĐẠT] CỠ CHỮ
+  [ĐẠT] SỐ TỪ
+  [ĐẠT] TIÊU ĐỀ
+  [ĐẠT] NHÃN CHẠM NHÃN
+  [ĐẠT] NHÃN CHẠM TUYẾN
+  [ĐẠT] NHÃN ĐÈ BỜ BIỂN
+  [ĐẠT] VIỀN KHUNG
+  [ĐẠT] GẠCH BIỂN
+  [ĐẠT] GIỮ TOÀN CẢNH
+=> ĐẠT
+
+=== KIỂM TRA CHUYỂN ĐỘNG: Beat16b, 57 khung hình đo trên Chrome, mỗi 10 khung ===
+  [ĐẠT] CỠ CHỮ
+  [ĐẠT] SỐ TỪ
+  [ĐẠT] TIÊU ĐỀ
+  [ĐẠT] NHÃN CHẠM NHÃN
+  [ĐẠT] NHÃN CHẠM TUYẾN
+  [ĐẠT] NHÃN ĐÈ BỜ BIỂN
+  [ĐẠT] VIỀN KHUNG
+  [ĐẠT] GẠCH BIỂN
+  [ĐẠT] GIỮ TOÀN CẢNH
+=> ĐẠT
+
+=== KIỂM TRA CHUYỂN ĐỘNG: Beat17b, 28 khung hình đo trên Chrome, mỗi 15 khung ===
+  [ĐẠT] CỠ CHỮ
+  [ĐẠT] SỐ TỪ
+  [ĐẠT] TIÊU ĐỀ
+  [ĐẠT] NHÃN CHẠM NHÃN
+  [ĐẠT] NHÃN CHẠM TUYẾN
+  [ĐẠT] NHÃN ĐÈ BỜ BIỂN
+  [ĐẠT] VIỀN KHUNG
+  [ĐẠT] GẠCH BIỂN
+  [ĐẠT] GIỮ TOÀN CẢNH
+=> ĐẠT
+
 === KIỂM TRA CHUYỂN ĐỘNG: Frame2, 1 khung hình đo trên Chrome, mỗi 150 khung ===
   [ĐẠT] CỠ CHỮ
   [ĐẠT] SỐ TỪ
@@ -92,7 +128,7 @@ Script đo được nhãn, viền, gạch biển và luật nét. Nó **không**
   [ĐẠT] GIỮ TOÀN CẢNH
 => ĐẠT
 
-=== KIỂM TRA CHUYỂN ĐỘNG: Beat17, 28 khung hình đo trên Chrome, mỗi 15 khung ===
+=== KIỂM TRA CHUYỂN ĐỘNG: CharacterSheet, 1 khung hình đo trên Chrome, mỗi 150 khung ===
   [ĐẠT] CỠ CHỮ
   [ĐẠT] SỐ TỪ
   [ĐẠT] TIÊU ĐỀ
@@ -105,18 +141,6 @@ Script đo được nhãn, viền, gạch biển và luật nét. Nó **không**
 => ĐẠT
 
 === KIỂM TRA CHUYỂN ĐỘNG: Frame4, 1 khung hình đo trên Chrome, mỗi 150 khung ===
-  [ĐẠT] CỠ CHỮ
-  [ĐẠT] SỐ TỪ
-  [ĐẠT] TIÊU ĐỀ
-  [ĐẠT] NHÃN CHẠM NHÃN
-  [ĐẠT] NHÃN CHẠM TUYẾN
-  [ĐẠT] NHÃN ĐÈ BỜ BIỂN
-  [ĐẠT] VIỀN KHUNG
-  [ĐẠT] GẠCH BIỂN
-  [ĐẠT] GIỮ TOÀN CẢNH
-=> ĐẠT
-
-=== KIỂM TRA CHUYỂN ĐỘNG: CharacterSheet, 1 khung hình đo trên Chrome, mỗi 150 khung ===
   [ĐẠT] CỠ CHỮ
   [ĐẠT] SỐ TỪ
   [ĐẠT] TIÊU ĐỀ
@@ -519,6 +543,24 @@ Mục "tuyến chạy trên đất liền" ở phần 3 dùng bờ biển Natura
   [ĐẠT] Không có chữ trong hình
   [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
 === LUẬT PHONG CÁCH: frames/beats/beat17/deck_line.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat17/deck_navigator.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat17/deck_navigator_fill.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat17/deck_navigator_line.svg ===
   [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
   [ĐẠT] Hai độ dày nét (8 và 3 px)
   [ĐẠT] Không gradient, blur, ảnh nhúng

@@ -7,8 +7,13 @@ import tokens from "../config/style-tokens.json";
 import austronesiaMap from "../data/map_austronesia.json";
 import zhengHeMap from "../data/map_zheng_he.json";
 import beat02 from "../data/beat02.json";
+import beat16Route from "../data/beat16_route.json";
 import beats from "../data/beats.json";
 import scenes from "../data/scenes.json";
+
+// Maps that an illustrated scene can show part-way through, by file name.
+const sceneMaps: Record<string, MapData> = { beat16_route: beat16Route as unknown as MapData };
+const withMap = (s: SceneData): SceneData => (s.map ? { ...s, map: { ...s.map, data: sceneMaps[s.map.file] } } : s);
 
 // Remotion types composition props as Record<string, unknown>.
 const ProbedScene = Probe as unknown as React.FC<Record<string, unknown>>;
@@ -47,7 +52,7 @@ export const Root = () => {
         height={tokens.canvas.viewportHeight}
         defaultProps={{ mapData: beat02 as unknown as MapData, tokens: tokens as unknown as StyleTokens, probe: false }}
       />
-      {([...scenes, ...beats] as unknown as SceneData[]).map((scene) => (
+      {([...scenes, ...beats] as unknown as SceneData[]).map(withMap).map((scene) => (
         <Composition
           key={scene.id}
           id={scene.id}
