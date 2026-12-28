@@ -68,7 +68,7 @@ Chỉ đọc được bản vẽ và chữ. **Chưa xem được ảnh chụp n�
 | Dài 64 ft 9 in, mớn nước 2 ft 6 in, mái chèo lái ở đuôi, bạt phủ chỗ ngủ, ghế hoa tiêu, lan can | [Bản vẽ](https://hokulea.com/wp-content/uploads/hokulea-diagram.pdf) | PAGE |
 | Chỗ ngủ dọc hai bên sàn, dưới bạt, khoảng 6 × 3 ft, hai người dùng chung; bệ hoa tiêu ở phía sau | [Đời sống trên thuyền](https://archive.hokulea.com/ike/canoe_living/daily_life.html) | PAGE |
 | Mái chèo lái dài khoảng 18 ft trên trục, luôn có người giữ; đồ dự trữ trong thân; buồm càng cua | [Smithsonian](https://www.smithsonianmag.com/smithsonian-institution/nine-days-sailor-scholars-life-aboard-canoe-circumnavigating-globe-180959369/) | PAGE |
-| Màu buồm: [Soundings 2016](https://soundingsonline.com/boats/hokulea-is-more-than-just-an-ocean-voyaging-canoe/) tả buồm đỏ. Ở đây vẽ màu vàng nhạt, vì đỏ chỉ dành cho điểm nhìn. Chưa rõ màu buồm năm 1976 | Quy ước | PAGE |
+| Buồm đỏ | [Soundings 2016](https://soundingsonline.com/boats/hokulea-is-more-than-just-an-ocean-voyaging-canoe/). Ở đây cố ý vẽ vàng nhạt, vì đỏ chỉ dành cho điểm nhìn. Chưa rõ màu buồm năm 1976 | PAGE |
 | Dáng đuôi, vị trí cột buồm, đường khâu buồm, hình bệ hoa tiêu, đồ trong khoang, trang phục | Tái dựng | RECALL |
 
 - Chỉ vẽ nửa đuôi của một thân; cột buồm thứ hai nằm ngoài khung.
