@@ -8,7 +8,7 @@ from shapely.geometry import box
 from shapely.ops import unary_union
 
 from geo import projector
-from svgkit import DETAIL, INDIGO, INK, OCHRE, OCHRE_L, OUTLINE, PAPER, RED, ROOT, SHELL, Part, blob, ellipse, hatch, line, place, poly, rect, write_layers
+from svgkit import DETAIL, INDIGO, INK, OCHRE, OCHRE_L, OUTLINE, PAPER, RED, ROOT, SHELL, Part, blob, ellipse, hatch, limb, line, place, poly, rect, write_layers
 
 sys.path.insert(0, os.path.join(ROOT, "scripts"))
 from build_land import natural_earth  # noqa: E402
@@ -74,20 +74,35 @@ def gap():
 
 # ---------- beat 22 ----------
 def ship():
-    """A plain two-masted hull. Its shape is a guess, so it stays a silhouette with an empty deck."""
-    hull = blob([(-190, -52, 1), (-120, -14), (0, -4), (120, -16), (184, -66, 1), (140, 30), (60, 52), (-90, 52), (-150, 24)])
-    sails = [poly([(-150, -84), (-116, -250), (-2, -196), (-34, -34)]), poly([(20, -74), (48, -214), (146, -166), (118, -30)])]
-    masts = [line((-66, 0), (-74, -236)).buffer(5), line((70, 0), (62, -214)).buffer(5)]
-    return Part("ship", unary_union([hull] + sails + masts), fill=INK, stroke=0, details=[(line((-128, -164), (-22, -114)), DETAIL, OCHRE_L), (line((38, -142), (128, -98)), DETAIL, OCHRE_L)])
+    """A sailing ship in the manner of the Borobudur reliefs, bow to the right, nobody on deck.
+
+    From published descriptions: canted square sails with a lower boom, two-legged masts, a bowsprit
+    sail, an outrigger shorter than the hull, a deckhouse and a quarter rudder. The hull's own lines are a guess.
+    """
+    hull = blob([(-178, -64, 1), (-120, -26), (0, -14), (120, -28), (186, -78, 1), (146, 14), (70, 36), (-96, 36), (-146, 12)])
+    sail = lambda x, y, k: poly([(x - 62 * k, y + 40 * k), (x - 34 * k, y - 84 * k), (x + 70 * k, y - 40 * k), (x + 42 * k, y + 84 * k)])
+    mast = lambda x, h: [line((x - 16, -14), (x, -h)).buffer(4), line((x + 16, -14), (x, -h)).buffer(4)]
+    out = [Part("rudder", limb([(-128, -30), (-160, 62)], 12, 24), fill=OCHRE_L, stroke=DETAIL)]
+    out += [Part("mast", g, fill=OCHRE, stroke=DETAIL) for g in mast(-62, 214) + mast(66, 190)]
+    out += [Part("bowsprit", line((150, -50), (236, -122)).buffer(4), fill=OCHRE, stroke=DETAIL), Part("spritsail", poly([(192, -108), (200, -160), (252, -140), (242, -88)]), fill=OCHRE_L, stroke=DETAIL)]
+    out += [Part("house", poly([(-34, -16), (-34, -48), (-42, -48), (0, -70), (42, -48), (34, -48), (34, -16)]), fill=SHELL, stroke=DETAIL)]
+    out += [Part("sail_aft", sail(-62, -130, 1), fill=OCHRE_L, stroke=DETAIL), Part("sail_fore", sail(66, -118, .86), fill=OCHRE_L, stroke=DETAIL)]
+    out += [Part("hull", hull, fill=OCHRE, stroke=DETAIL)]
+    out += [Part("strut", line((x, 0), (x + 6, 52)).buffer(4), fill=OCHRE_L, stroke=DETAIL) for x in (-70, 0, 70)]
+    return out + [Part("outrigger", limb([(-104, 50), (0, 58), (112, 48)], 15), fill=OCHRE_L, stroke=DETAIL)]
+
+
+# canvas pixels: the sea south of Borneo, the Sunda Strait, then open ocean
+COURSE = [(1446, 494), (1392, 498), (1342, 499), (1311, 505), (1286, 524), (1220, 562), (1100, 612), (900, 662), (700, 690), (560, 700)]
 
 
 def broken():
     """Even dashes that thin out, tilt and stop in open sea, well short of land."""
-    pts = line((1430, 520), (1310, 560), (1120, 612), (900, 660), (700, 690), (560, 700), smooth=True)
+    pts = line(*COURSE, smooth=True)
     out, s, i = [], 0, 0
     while s < pts.length:
         a, b = pts.interpolate(s), pts.interpolate(min(pts.length, s + 26))
-        loose = max(0, (s - 430) / (pts.length - 430))
+        loose = max(0, (s - 400) / (pts.length - 400))
         g = line((a.x, a.y), (b.x, b.y))
         out.append(affinity.translate(affinity.rotate(g, loose * (46 if i % 2 else -38)), 0, loose * (30 if i % 3 else -34)))
         s += 44 + 90 * loose
@@ -105,4 +120,10 @@ if __name__ == "__main__":
     write_layers("beats/beat21", {"madagascar": madagascar(), "window": window(), "thread_language": thread(LANGUAGE, -60), "thread_dna": thread(DNA, -8),
                                   "start": [Part("start", ellipse(*START, 14, 14), fill=OCHRE, stroke=DETAIL)],
                                   "speech": speech(LANGUAGE[0] + 116, LANGUAGE[1] + 6), "helix": place(helix(0, 0), DNA[0] - 110, DNA[1] + 108, .8), "gap": gap()})
-    write_layers("beats/beat22", {"line": broken(), "ship": [ship().moved(lambda g: affinity.translate(affinity.scale(g, -.62, .62, origin=(0, 0)), 1130, 585))]}, pad={"ship": 400})
+    k = .3
+    craft = [p.moved(lambda g: affinity.translate(affinity.scale(g, -k, k, origin=(0, 0)), 960, 540)) for p in ship()]
+    write_layers("beats/beat22", {"line": broken(), "ship": craft}, amp=.4, pad={"ship": 700})
+    from geo import projector as _p  # the course must stay off the land
+    import json
+    lands = [poly([_p("beat22")(*c) for c in l["coords"]]) for l in json.load(open(os.path.join(ROOT, "data", "beat22.json")))["landmasses"]]
+    print("beat 22 course over land, px:", round(sum(line(*COURSE, smooth=True).intersection(g).length for g in lands), 1))

@@ -1,7 +1,7 @@
 {
   "id": "beat20",
   "title": "",
-  "_beat": "20, script v3. Western line as in beat 10",
+  "_beat": "20, script v3. Western line as in beat 10, but starting off southern Borneo",
   "projection": {
     "type": "Equirectangular Pacific-Centered",
     "central_meridian": 140,
@@ -37,28 +37,24 @@
       "dim_sec": 5.4,
       "waypoints": [
         [
-          121,
-          4.6
+          114.3,
+          -4.6
         ],
         [
-          119.6,
-          1.6
+          111.5,
+          -5.1
         ],
         [
-          118.2,
-          -1.4
+          108.5,
+          -5.2
         ],
         [
-          117.2,
-          -4.4
+          106.4,
+          -5.55
         ],
         [
-          113,
-          -5.6
-        ],
-        [
-          106.8,
-          -5.0
+          105.88,
+          -5.77
         ],
         [
           104.6,

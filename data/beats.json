@@ -260,7 +260,8 @@
     {"svg": "beats/beat07/icon_7_new", "in": 8.5}
   ], "labels": [
     {"id": "p", "text": "Pottery", "x": 670, "y": 112, "w": 240, "h": 76, "in": 2.0},
-    {"id": "s", "text": "Stone tools", "x": 730, "y": 280, "w": 320, "h": 76, "in": 3.0}
+    {"id": "s", "text": "Stone tools", "x": 730, "y": 280, "w": 320, "h": 76, "in": 3.0},
+    {"id": "n", "text": "Not exact find sites", "x": 1250, "y": 110, "w": 500, "h": 76, "in": 3.8}
   ] },
   { "id": "Beat08", "duration_sec": 16, "map": {"file": "beat08", "in": 0, "out": 16, "behind": true}, "layers": [
     {"svg": "beats/beat08/threads_taiwan", "in": 9.2, "wipe": {"from": 1700, "to": 440, "start": 9.2, "end": 11.2}},
@@ -301,7 +302,8 @@
   ] },
   { "id": "Beat22", "duration_sec": 16, "map": {"file": "beat22", "in": 0, "out": 16, "behind": true}, "layers": [
     {"svg": "beats/beat22/line", "in": 2.4, "wipe": {"from": 1450, "to": 520, "start": 2.4, "end": 12.0}},
-    {"svg": "beats/beat22/ship", "in": 0.8, "pad": 400, "slide": {"from": [130, -45], "to": [-110, 40], "start": 2.4, "end": 13.0}}
+    {"svg": "beats/beat22/ship", "in": 0.8, "out": 5.5, "pad": 700, "slide": {"from": [486, -68], "to": [351, -60], "start": 2.4, "end": 5.4}},
+    {"svg": "beats/beat22/ship", "in": 5.4, "pad": 700, "slide": {"from": [351, -60], "to": [50, 66], "start": 5.4, "end": 13.0}}
   ], "labels": [
     {"id": "o", "text": "One suggestion", "x": 740, "y": 376, "w": 400, "h": 76, "in": 8.6},
     {"id": "r", "text": "Route unknown", "x": 560, "y": 820, "w": 390, "h": 76, "in": 13.0}
@@ -314,8 +316,10 @@
     {"svg": "beats/beat23/focus", "in": 7.2},
     {"svg": "beats/beat23/rice_new", "in": 10.6}
   ], "labels": [
-    {"id": "c", "text": "Comoros:\nrice, mung beans", "x": 285, "y": 140, "w": 440, "h": 130, "in": 5.6},
-    {"id": "m", "text": "Madagascar:\nrice, later", "x": 1240, "y": 140, "w": 350, "h": 130, "in": 10.0},
+    {"id": "c0", "text": "Comoros", "x": 385, "y": 194, "w": 240, "h": 76, "out": 5.65},
+    {"id": "m0", "text": "Madagascar", "x": 1255, "y": 194, "w": 320, "h": 76, "out": 10.05},
+    {"id": "c", "text": "Comoros:\nrice, mung beans", "x": 285, "y": 140, "w": 440, "h": 130, "in": 5.7},
+    {"id": "m", "text": "Madagascar:\nrice, later", "x": 1240, "y": 140, "w": 350, "h": 130, "in": 10.1},
     {"id": "q", "text": "?", "x": 1360, "y": 760, "w": 110, "h": 110, "in": 13.6, "size": 110, "faint": true},
     {"id": "e", "text": "Earlier arrivals: debated", "x": 1105, "y": 940, "w": 620, "h": 76, "in": 14.2}
   ] },

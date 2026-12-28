@@ -152,7 +152,7 @@ Script đo được nhãn, viền, gạch biển và luật nét. Nó **không**
   [ĐẠT] GIỮ TOÀN CẢNH
 => ĐẠT
 
-=== KIỂM TRA CHUYỂN ĐỘNG: Beat23, 20 khung hình đo trên Chrome, mỗi 30 khung ===
+=== KIỂM TRA CHUYỂN ĐỘNG: Beat23, 40 khung hình đo trên Chrome, mỗi 15 khung ===
   [ĐẠT] CỠ CHỮ
   [ĐẠT] SỐ TỪ
   [ĐẠT] TIÊU ĐỀ
@@ -486,6 +486,7 @@ islands in the data: 679 dots drawn: 273
 North America without Greenland, million km2: 21.3
 eye (262, 772) sight at island 707 sea at island 883
 beat 20 ends (362.1428571428571, 716.0) (1448.571428571429, 460.0) | beat 21 points (1453.9999999999986, 570.0) (1393.9999999999986, 728.4000000000001)
+beat 22 course over land, px: 0.0
 taiwan 755 310
 malay 611 478
 madagascar 176 673

@@ -1,6 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="-400 -400 2720 1880" width="2720" height="1880">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-700 -700 3320 2480" width="3320" height="2480">
 <style>path{vector-effect:non-scaling-stroke}</style>
 <g id="line" fill="none" stroke-linecap="round" stroke-linejoin="round">
-<g id="ship_line"><path d="M1209.1 482.5L1143.3 514.6" stroke="#E6C477" stroke-width="3"/><path d="M1105.3 496.6L1082.7 507.8L1050.7 524.6" stroke="#E6C477" stroke-width="3"/></g>
+<g id="rudder_line"><path d="M996.7 532.3L996.7 530.7L997.7 529.7L999.3 529.8L1000.2 530.9M1004.8 542.1L1006.3 545.9L1011.3 558.1L1011.2 559.5L1010.6 560.8L1009.5 561.7L1008.2 562.1L1006.0 561.7L1004.5 559.9L1000.8 547.0" stroke="#231F20" stroke-width="3"/></g>
+<g id="mast_line"><path d="M980.4 475.9L980.7 479.8M982.1 535.0L981.0 520.4M983.4 519.5L984.5 534.7" stroke="#231F20" stroke-width="3"/></g>
+<g id="mast_line"><path d="M972.8 535.8L973.7 523.5M976.2 522.4L975.2 535.7M977.6 481.1L978.0 475.9L979.0 474.9L980.3 475.5L980.1 480.0" stroke="#231F20" stroke-width="3"/></g>
+<g id="mast_line"><path d="M941.5 483.0L941.8 486.1M944.3 535.3L942.8 520.9M945.1 520.0L946.7 535.5" stroke="#231F20" stroke-width="3"/></g>
+<g id="mast_line"><path d="M935.0 534.1L935.8 523.8M938.2 522.8L937.3 534.5M938.7 487.4L939.1 483.0L940.1 481.9L941.3 482.4L941.2 486.3" stroke="#231F20" stroke-width="3"/></g>
+<g id="bowsprit_line"><path d="M905.2 517.7L896.0 510.1M898.5 509.1L916.4 523.9L916.8 524.7L916.6 525.5L915.9 525.9L915.1 525.9" stroke="#231F20" stroke-width="3"/></g>
+<g id="spritsail_line"><path d="M902.8 507.4L887.7 513.3L884.6 498.0L900.1 492.1Z" stroke="#231F20" stroke-width="3"/></g>
+<g id="house_line"><path d="M970.4 524.9L972.7 526.1L970.3 526.1L970.4 535.6L950.3 535.5L950.2 525.9L947.8 525.9L960.2 519.4L965.1 522.1" stroke="#231F20" stroke-width="3"/></g>
+<g id="sail_aft_line"><path d="M997.4 513.6L966.2 526.6L957.9 489.2L989.4 476.1Z" stroke="#231F20" stroke-width="3"/></g>
+<g id="sail_fore_line"><path d="M956.4 515.3L929.9 526.3L922.2 494.3L949.2 483.0Z" stroke="#231F20" stroke-width="3"/></g>
+<g id="hull_line"><path d="M937.2 550.7L929.3 549.9L924.2 548.8L920.0 546.8L916.7 544.1L914.2 540.7L911.5 535.3L904.7 516.3L916.0 526.6L919.6 529.1L923.6 531.1L929.1 532.9L936.0 534.3L953.0 535.9L964.0 536.1L974.5 535.7L984.8 534.7L993.8 533.1L998.2 531.8L1003.2 529.3L1013.6 521.2L1006.3 539.3L1004.1 543.1L1000.3 547.5L998.0 549.0L994.5 550.0L981.1 551.4M958.0 551.7L939.6 550.9M978.7 551.5L960.4 551.8" stroke="#231F20" stroke-width="3"/></g>
+<g id="strut_line"><path d="M978.4 554.1L979.9 540.0L980.3 539.4L981.1 539.1L981.9 539.4L982.3 540.3L980.8 553.8" stroke="#231F20" stroke-width="3"/></g>
+<g id="strut_line"><path d="M957.6 555.1L959.2 540.0L959.7 539.4L960.4 539.1L961.2 539.5L961.6 540.3L960.0 555.2" stroke="#231F20" stroke-width="3"/></g>
+<g id="strut_line"><path d="M936.9 553.3L938.5 539.9L939.0 539.2L939.8 539.0L940.6 539.4L940.8 540.2L939.3 553.6" stroke="#231F20" stroke-width="3"/></g>
+<g id="outrigger_line"><path d="M992.5 553.2L993.2 554.1L993.4 555.3L992.8 556.5L991.8 557.1L973.1 559.0L962.5 559.6L948.0 558.9L926.6 556.6L925.1 555.8L924.6 554.4L925.3 552.8L926.9 552.2L948.6 554.5L960.5 555.2L972.5 554.6L991.2 552.7Z" stroke="#231F20" stroke-width="3"/></g>
 </g>
 </svg>

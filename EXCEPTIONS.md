@@ -35,9 +35,9 @@
 15. **Cảnh 19:** trang phục và khăn đỏ là tự dựng, chưa có nguồn. Đàn nhỏ và việc buộc lại dây có trong S9.
 16. **Cảnh 25:** sáu bóng người không có trang phục để đọc, hai bên là hình phản chiếu của nhau. Hai nhóm cùng tiến lại gần bằng nhau, vì chưa biết ai đi tới đâu.
 17. **Cảnh 27:** ngón tay tô thẳng màu vàng đất, không qua màu đỏ như cảnh 1, để đường đỏ trên lòng bàn tay là điểm đỏ duy nhất.
-18. **Cảnh 7:** tám hình gốm và rìu đá rải đều để dễ đọc. Chúng không đánh dấu nơi khai quật. Tuyến là phác họa.
+18. **Cảnh 7:** tám hình gốm và rìu đá rải đều để dễ đọc. Chúng không đánh dấu nơi khai quật; nhãn "Not exact find sites" nói rõ. Tuyến là phác họa.
 19. **Cảnh 8:** hai chùm dây chung từ Vanuatu và Tonga. Dây không nói người nào gần với nhóm nào. Dây là mối liên hệ, không phải đường đi. Ba đèn ở Vanuatu tách ra để đếm được, không phải ba địa điểm.
 20. **Cảnh 21:** Madagascar và Borneo không cùng tỷ lệ. Điểm Ma'anyan đặt gần đúng theo trí nhớ. Điểm Banjar là Banjarmasin.
-21. **Cảnh 22:** dáng tàu và buồm là tự dựng, chưa có nguồn. Đường gãy không phải tuyến thật.
-22. **Cảnh 23:** độ sâu lớp đất là sơ đồ. Số hạt không phải số liệu. Chưa có người đối chiếu bảng số liệu cây trồng. Đậu xanh vẽ màu chàm vì bảng màu không có xanh lá. Có thêm nhãn "Madagascar: rice, later" ngoài danh sách của kịch bản, để biết cột nào là Madagascar.
+21. **Cảnh 22:** buồm vuông nghiêng, cột hai chân, buồm mũi, phao, chòi và bánh lái bên theo mô tả tàu trên phù điêu Borobudur (nguồn thứ cấp). Đường nét thân tàu là tự dựng. Chưa đối chiếu ảnh phù điêu, và không có bằng chứng tàu trong lời kể trông như vậy. Đường gãy không phải tuyến thật; đoạn qua eo Sunda chỉ để không cắt ngang đất liền.
+22. **Cảnh 23:** độ sâu lớp đất là sơ đồ. Số hạt không phải số liệu. Chưa có người đối chiếu bảng số liệu cây trồng. Đậu xanh vẽ màu chàm vì bảng màu không có xanh lá. Hai cột có tên ngay từ khung đầu.
 23. **Cảnh 26:** có bốn nhãn từ (lima xuất hiện hai lần), vượt mức ba nhãn chính, vì lời kể nêu bốn nơi. Bàn tay che New Guinea và một phần Thái Bình Dương.

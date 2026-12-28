@@ -156,7 +156,8 @@ Nhãn thêm so với kịch bản: "Hawaii" và "Tahiti" ở cảnh 16b.
 | 21: Southeast Barito và Banjar | C23, C40 | PAGE |
 | 21: vị trí vùng Ma'anyan trên bản đồ | Gần đúng | RECALL |
 | 22: một học giả gợi ý, tuyến không rõ | C25, C26 | PAGE |
-| 22: dáng tàu, dáng buồm | Tự dựng | RECALL |
+| 22: buồm vuông nghiêng có sào dưới, cột hai chân, buồm mũi, phao ngắn hơn thân, chòi, bánh lái bên | [Wikipedia, Borobudur ship](https://en.wikipedia.org/wiki/Borobudur_ship), dẫn Inglis 2014, tr. 108 đến 116. Chưa mở được luận văn gốc | PAGE, nguồn thứ cấp |
+| 22: đường nét thân tàu | Tự dựng | RECALL |
 | 23: gạo và đậu xanh ở Comoros sớm hơn, gạo ở Madagascar muộn hơn, không có đậu xanh | C28, S12, do máy đọc bảng | PAGE |
 | 26: lima, lima, dimy, rima | C35, C36, C41 | PAGE |
 
