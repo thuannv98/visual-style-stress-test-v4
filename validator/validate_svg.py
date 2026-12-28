@@ -1,158 +1,57 @@
-import sys
+"""Style rules that can be read from the SVG files themselves.
+
+    python3 validator/validate_svg.py frames/frame3_exam.svg [more.svg ...]
+
+Label positions are not checked here: scripts/check_motion.mjs measures them on real frames.
+"""
+import json
+import os
 import re
-import math
+import sys
 import xml.etree.ElementTree as ET
 
-ALLOWED_COLORS = {
-    "#EFE6D2", "#231F20", "#C8372D", "#E0AE3A", "#2D4A7C", "#F8F3E8",
-    "NONE", "TRANSPARENT", "WHITE", "BLACK"
-}
-ALLOWED_STROKES = {8.0, 3.0, 0.0}
-FORBIDDEN_TAGS = {"linearGradient", "radialGradient", "filter", "image", "feGaussianBlur"}
-
-FRAME_MARGIN = 60
-SAFE_PADDING = 24  # Cách viền khung ít nhất 24px
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+TOKENS = json.load(open(os.path.join(ROOT, "config", "style-tokens.json"), encoding="utf-8"))
+PAL = {k: v.upper() for k, v in TOKENS["palette"].items()}
+FORBIDDEN = {"linearGradient", "radialGradient", "filter", "image", "feGaussianBlur", "use", "foreignObject"}
 
 
-def parse_number(val, default=0.0):
-    if not val:
-        return default
-    m = re.search(r"-?\d+(\.\d+)?", str(val))
-    return float(m.group(0)) if m else default
+def tint(c):
+    k, p = TOKENS["tint_percent"] / 100, PAL["paper"]
+    return "#%02X%02X%02X" % tuple(round(int(c[i:i + 2], 16) * k + int(p[i:i + 2], 16) * (1 - k)) for i in (1, 3, 5))
 
 
-def get_attr(elem, name):
-    # Hỗ trợ cả kebab-case (SVG) và camelCase
-    val = elem.attrib.get(name)
-    if val is not None:
-        return val
-    style = elem.attrib.get("style", "")
-    m = re.search(rf"{name}\s*:\s*([^;]+)", style)
-    return m.group(1).strip() if m else None
+COLOURS = set(PAL.values()) | {tint(c) for c in PAL.values()} | {"NONE"}
+STROKES = {float(TOKENS["strokes"]["primary"]), float(TOKENS["strokes"]["detail"])}
 
 
-def extract_path_points(d):
-    nums = [float(x) for x in re.findall(r"-?\d+(?:\.\d+)?", d or "")]
-    pts = []
-    for i in range(0, len(nums) - 1, 2):
-        pts.append((nums[i], nums[i + 1]))
-    return pts
-
-
-def seg_intersects_box(p1, p2, box):
-    bx1, by1, bx2, by2 = box
-    # Lấy mẫu 25 điểm trên đoạn thẳng để kiểm tra giao cắt chính xác
-    for i in range(26):
-        t = i / 25.0
-        x = p1[0] + (p2[0] - p1[0]) * t
-        y = p1[1] + (p2[1] - p1[1]) * t
-        if bx1 <= x <= bx2 and by1 <= y <= by2:
-            return True
-    return False
-
-
-def validate_svg(file_path):
-    try:
-        tree = ET.parse(file_path)
-        root = tree.getroot()
-    except Exception as e:
-        print(f"[ERROR] Không đọc được tệp SVG: {e}")
-        sys.exit(1)
-
-    width = parse_number(root.attrib.get("width"), 2800)
-    height = parse_number(root.attrib.get("height"), 1080)
-
-    safe_x1 = FRAME_MARGIN + SAFE_PADDING
-    safe_y1 = FRAME_MARGIN + SAFE_PADDING
-    safe_x2 = width - FRAME_MARGIN - SAFE_PADDING
-    safe_y2 = height - FRAME_MARGIN - SAFE_PADDING
-
-    errors = []
-    parent_map = {c: p for p in root.iter() for c in p}
-
-    # 1. Quét toàn bộ cây (kể cả bên trong <defs> và <mask>)
-    route_segments = []
-    coast_segments = []
-    label_boxes = []
-
-    for elem in root.iter():
-        tag = elem.tag.split("}")[-1]
-        elem_id = elem.attrib.get("id", "")
-
-        if tag in FORBIDDEN_TAGS:
-            errors.append(f"[THẺ CẤM] Phát hiện <{tag}> (id='{elem_id}').")
-
-        # Bỏ qua kiểm tra màu/nét bên trong <mask>
-        ancestors = []
-        curr = elem
-        while curr in parent_map:
-            curr = parent_map[curr]
-            ancestors.append(curr.tag.split("}")[-1])
-        if "mask" in ancestors:
-            continue
-
-        # Kiểm tra độ dày nét (bao gồm cả nét gạch biển trong <pattern>)
-        sw_raw = get_attr(elem, "stroke-width")
-        if sw_raw is not None:
-            sw = parse_number(sw_raw, -1)
-            if sw not in ALLOWED_STROKES:
-                ctx = f" trong <{ancestors[0]}>" if ancestors else ""
-                errors.append(
-                    f"[NÉT] Độ dày nét không hợp lệ '{sw_raw}' trên <{tag} id='{elem_id}'>{ctx} (Chỉ cho phép 8px hoặc 3px)."
-                )
-
-        # Kiểm tra màu sắc
-        for prop in ("stroke", "fill"):
-            c = get_attr(elem, prop)
-            if c and not c.startswith("url("):
-                if c.strip().upper() not in ALLOWED_COLORS:
-                    errors.append(
-                        f"[MÀU] Màu ngoài bảng '{c}' ở '{prop}' trên <{tag} id='{elem_id}'>."
-                    )
-
-        # Thu thập tọa độ tuyến đỏ và bờ đảo
-        if tag == "path":
-            pts = extract_path_points(elem.attrib.get("d", ""))
-            segs = [(pts[i], pts[i + 1]) for i in range(len(pts) - 1)]
-            if "route" in elem_id:
-                route_segments.extend((elem_id, s[0], s[1]) for s in segs)
-            elif "land" in elem_id:
-                coast_segments.extend((elem_id, s[0], s[1]) for s in segs)
-
-        # Thu thập hộp nhãn (<g class="map-label" data-box="x,y,w,h">)
-        if elem.attrib.get("class") == "map-label" and "data-box" in elem.attrib:
-            bx, by, bw, bh = [float(v) for v in elem.attrib["data-box"].split(",")]
-            label_text = elem.attrib.get("data-text", elem_id)
-            label_boxes.append((label_text, (bx, by, bx + bw, by + bh)))
-
-    # 2. Kiểm tra nhãn nằm gọn trong vùng an toàn và không đè tuyến/đảo
-    for text, (bx1, by1, bx2, by2) in label_boxes:
-        if bx1 < safe_x1 or by1 < safe_y1 or bx2 > safe_x2 or by2 > safe_y2:
-            errors.append(
-                f"[NHÃN NGOÀI VÙNG AN TOÀN] Nhãn '{text}' ({bx1:.0f},{by1:.0f} -> {bx2:.0f},{by2:.0f}) "
-                f"vi phạm khoảng cách tối thiểu {SAFE_PADDING}px tới viền khung ({safe_x1:.0f},{safe_y1:.0f} -> {safe_x2:.0f},{safe_y2:.0f})."
-            )
-
-        for rid, p1, p2 in route_segments:
-            if seg_intersects_box(p1, p2, (bx1, by1, bx2, by2)):
-                errors.append(f"[VA CHẠM TUYẾN] Hộp nhãn '{text}' đè lên tuyến đường '{rid}'.")
-
-        for cid, p1, p2 in coast_segments:
-            if seg_intersects_box(p1, p2, (bx1, by1, bx2, by2)):
-                errors.append(f"[VA CHẠM ĐẢO] Hộp nhãn '{text}' đè lên đường bờ biển '{cid}'.")
-
-    if errors:
-        print(f"[FAIL] Tệp {file_path} không đạt tiêu chuẩn:")
-        for err in errors:
-            print(f" - {err}")
-        sys.exit(1)
-
-    print(f"[PASS] Tệp {file_path} đạt 100% tiêu chuẩn luật v0.1 (Nét 3px/8px, màu chuẩn, {len(label_boxes)} nhãn an toàn).")
-    sys.exit(0)
+def check(path):
+    bad = {k: set() for k in ("Bảng màu (6 màu và bản nhạt 60%)", "Hai độ dày nét (8 và 3 px)", "Không gradient, blur, ảnh nhúng",
+                              "Không có chữ trong hình", "Lớp nét chỉ có nét, lớp màu chỉ có màu")}
+    colour, width, tags, text, split = bad.values()
+    for e in ET.parse(path).getroot().iter():
+        tag = e.tag.split("}")[-1]
+        if tag in FORBIDDEN:
+            tags.add(tag)
+        if tag in ("text", "tspan"):
+            text.add("".join(e.itertext())[:30])
+        a = dict(e.attrib)
+        a.update(re.findall(r"([\w-]+)\s*:\s*([^;]+)", a.get("style", "")))
+        for prop in ("fill", "stroke"):
+            c = a.get(prop)
+            if c and not c.startswith("url(") and c.upper() not in COLOURS:
+                colour.add(c)
+        w = a.get("stroke-width")
+        if w and float(re.sub("px$", "", w)) not in STROKES:
+            width.add(w)
+        if path.endswith("_fill.svg") and "stroke" in a or path.endswith("_line.svg") and a.get("fill", "none") != "none":
+            split.add(tag)
+    print(f"=== LUẬT PHONG CÁCH: {os.path.relpath(path, ROOT)} ===")
+    for name, hits in bad.items():
+        print(f"  [{'TRƯỢT' if hits else 'ĐẠT'}] {name}" + (f": {', '.join(sorted(hits))}" if hits else ""))
+    return not any(bad.values())
 
 
 if __name__ == "__main__":
-    if len(sys.argv) < 2:
-        print("Sử dụng: python validate_svg.py <path_to_svg>")
-        sys.exit(1)
-    validate_svg(sys.argv[1])
+    results = [check(os.path.abspath(p)) for p in sys.argv[1:]]
+    sys.exit(0 if results and all(results) else 1)

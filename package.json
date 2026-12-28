@@ -1,21 +1,26 @@
 {
-  "name": "visual-style-stress-test-v7",
-  "version": "0.2.0",
+  "name": "visual-style-stress-test",
+  "version": "0.3.0",
   "private": true,
   "scripts": {
     "start": "remotion studio remotion/index.ts",
-    "lint:svg": "python3 scripts/build_and_validate.py",
-    "lint:zoom": "python3 validator/validate_zoom.py",
-    "render:mid": "remotion still remotion/index.ts Frame1 out/frame1_mid.png --frame=105",
-    "render:end": "remotion still remotion/index.ts Frame1 out/frame1_end.png --frame=209",
-    "render:video": "remotion render remotion/index.ts Frame1 out/frame1_austronesia.mp4"
+    "build": "python3 scripts/build_and_validate.py",
+    "check": "node scripts/check_all.mjs",
+    "typecheck": "tsc --noEmit -p .",
+    "render": "node scripts/render_all.mjs"
   },
   "dependencies": {
+    "@fontsource/gelasio": "6.0.1",
+    "@remotion/bundler": "4.0.543",
+    "@remotion/cli": "4.0.543",
+    "@remotion/renderer": "4.0.543",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
     "remotion": "4.0.543",
-    "@remotion/bundler": "4.0.543",
-    "@remotion/cli": "4.0.543",
-    "@remotion/renderer": "4.0.543"
+    "world-atlas": "2.0.2"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.33",
+    "typescript": "^5.9.3"
   }
 }

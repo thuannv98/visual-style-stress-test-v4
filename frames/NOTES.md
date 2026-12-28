@@ -1,4 +1,48 @@
-# NOTES - Khung 1: Bản đồ Austronesia
-- **Nguồn dữ liệu:** Đường bờ biển rút gọn phỏng theo dữ liệu Natural Earth Vector (Public Domain / CC0).
-- **Điểm tái dựng:** Tuyến đường di cư đường biển từ Đài Loan qua Đông Nam Á tới Madagascar và Đảo Phục Sinh mang tính chất minh họa giả định cho khung thử tải v0.1.
-- **Vấn đề ghi nhận:** Tuyến đường màu đỏ dài nếu tính cả 2 nhánh có nguy cơ vượt ngưỡng 8% diện tích khung, cần điều chế lại ở bản v0.2.
+# NOTES: Khung 1 đến 4 và bảng nhân vật
+
+Nội dung các khung là giả định để thử phong cách, chưa phải hình cho video. Mọi hình tạo bằng code, không dùng mô hình tạo ảnh.
+Mức xác thực: `PAGE` đã mở trang, `RECALL` từ trí nhớ và **chưa kiểm chứng**.
+
+Thời gian làm: khoảng 20 phút máy cho cả bộ, không đo riêng từng khung.
+
+## Khung 1: bản đồ Austronesia và demo Trịnh Hòa
+
+- Bờ biển: Natural Earth 1:50m (phạm vi công cộng), qua gói npm `world-atlas` 2.0.2. Thay toàn bộ đa giác vẽ tay của v10, vì khi thêm châu Phi thì bản cũ thiếu hẳn bán đảo Ả Rập và Iran. Đây là thay đổi nhìn thấy được trên khung đã đóng băng.
+- Đảo quá nhỏ so với tỷ lệ (Fiji, Tonga, Samoa, Hawaii, Tahiti, Rapa Nui...) vẽ thành chấm, không đúng kích thước.
+- Tuyến là minh họa, nét đứt. Đã nắn ra biển để không cắt qua đảo. Không phải tuyến có tư liệu.
+
+## Khung 2: mặt cắt tàu thời Trịnh Hòa
+
+| Chi tiết | Cơ sở | Mức |
+|---|---|---|
+| Vách ngăn kín nước, sống đáy | Có ở tàu đắm Tuyền Châu và Shinan, theo [NOVA](https://www.pbs.org/wgbh/nova/sultan/archeology2.html) | PAGE |
+| 13 khoang | Marco Polo ghi "13 holds" cho tàu lớn, theo [Wikipedia](https://en.wikipedia.org/wiki/Baochuan). Không phải số liệu tàu Trịnh Hòa | PAGE, nguồn thứ cấp |
+| Trục bánh lái | Trục dài khoảng 11 m tìm thấy ở xưởng tàu Nam Kinh, theo Wikipedia. Phần bánh không còn, nên vẽ nét đứt | PAGE, nguồn thứ cấp |
+| Kích thước | Đang tranh cãi, nên không ghi số đo. Hình người tương ứng tàu dài khoảng 45 m, gần ước tính 45,7 m của Church | PAGE, nguồn thứ cấp |
+| Số buồm, cabin, chỗ ngủ, cách xếp hàng, dáng thân | Tái dựng | RECALL |
+
+NOVA nói rõ: không có bằng chứng khảo cổ nào về chính các tàu kho báu. Thân tàu vẽ nét liền vì dựa trên loại tàu đã khai quật, không phải trên một con tàu Trịnh Hòa.
+
+## Khung 3: thi Hương
+
+| Chi tiết | Cơ sở | Mức |
+|---|---|---|
+| Thí sinh tự mang lều, cọc, chõng, nón lá, bình nước, ống quyển treo trước ngực | [Bài về thi Hương, Chim Việt Cành Nam](https://rongmotamhon.net/static/chimvie3/42/chquynh_vanga_thihuong.htm) | PAGE |
+| Dấu đóng trên quyển thi trong lúc thi | Như trên (dấu Nhật Trung) | PAGE |
+| Chòi canh | Như trên, trường Nam Định có 7 chòi; ảnh 1897 ở [VnExpress](https://e.vnexpress.net/photo/arts/a-glimpse-into-vietnamese-exams-in-19th-century-4937115.html) | PAGE (chỉ đọc chú thích, chưa xem ảnh) |
+| Áo dài năm thân, khăn vấn, dáng lều hình vòm, bàn viết, tư thế ngồi | Chưa có nguồn | RECALL |
+| Vị trí và kích thước con dấu | Phóng to để làm điểm nhìn | Quy ước |
+
+Hoa văn con dấu và các dòng chữ là họa tiết trừu tượng, không giả chữ Hán. Trước khi dùng cho video thi Hương cần đối chiếu trang phục và lều với ảnh Nam Định 1897.
+
+## Khung 4: Borobudur
+
+- Từ [Wikipedia](https://en.wikipedia.org/wiki/Borobudur) (PAGE, nguồn thứ cấp): 6 tầng vuông gồm cả chân đế, 3 tầng tròn, 32/24/16 tháp nhỏ, cao 35 m, chân đế 123 m và tường 4 m, số hốc tượng 104/104/88/72/64. Mỗi mặt đứng vẽ một phần tư số hốc và nửa trước của mỗi vòng tháp.
+- Ước lượng (RECALL): chiều rộng và chiều cao từng tầng phía trên chân đế, bề ngang tháp chính, số cổng, dãy núi phía sau.
+- Tượng Phật chỉ là ký hiệu dáng ngồi. Đường đỏ dừng dưới các tầng tròn để không gạch ngang phần thiêng.
+
+## Nhân vật
+
+- `character_sheet.svg` để xem, `rig/candidate_*.svg` để dựng chuyển động: 3 tư thế, đi có 2 nhịp, mỗi phần là một nhóm có `data-pivot`.
+- Mặt: hai nét thẳng khi nhìn trước, hai cung nhẹ khi nhìn xuống. Không vẽ nét xếch.
+- Mỗi hình đều có `_fill` và `_line` riêng. Tệp gộp đã dịch lớp màu 4 px; tệp `_fill` thì chưa dịch.

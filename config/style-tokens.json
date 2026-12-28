@@ -1,5 +1,5 @@
 {
-  "version": "0.2.0-v10",
+  "version": "0.2.0-v11",
   "canvas": {
     "viewportWidth": 1920,
     "viewportHeight": 1080,
@@ -40,12 +40,12 @@
     "frame_safe_margin": 24
   },
   "typography": {
-    "heading_family": "Georgia, serif",
-    "label_family": "Georgia, serif",
+    "heading_family": "Gelasio, Georgia, serif",
+    "label_family": "Gelasio, Georgia, serif",
     "title_size": 44,
-    "label_size": 34,
-    "sub_label_size": 28,
-    "overview_min_font_size": 36
+    "label_size": 38,
+    "sub_label_size": 36,
+    "min_font_size": 36
   },
   "motion": {
     "fps": 30,
@@ -57,23 +57,7 @@
     ],
     "ink_stamp_frames": 7,
     "ink_stamp_start_scale": 1.05,
-    "dash_pattern": "16,12",
-    "overview_labels": [
-      "ms_taiwan",
-      "ms_madagascar",
-      "ms_rapanui"
-    ],
-    "overview_label_boxes": {
-      "ms_rapanui": {
-        "x": 2030,
-        "y": 510,
-        "w": 520,
-        "h": 54,
-        "leader_to": [
-          2512,
-          772
-        ]
-      }
-    }
-  }
+    "dash_pattern": "14,18"
+  },
+  "tint_percent": 60
 }

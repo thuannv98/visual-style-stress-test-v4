@@ -1,8 +1,15 @@
+import React from "react";
 import { Composition } from "remotion";
-import { MapScene } from "./MapScene";
+import type { MapData, StyleTokens } from "./MapScene";
+import type { SceneData } from "./IllustrationScene";
+import { Probe } from "./Probe";
 import tokens from "../config/style-tokens.json";
 import austronesiaMap from "../data/map_austronesia.json";
 import zhengHeMap from "../data/map_zheng_he.json";
+import scenes from "../data/scenes.json";
+
+// Remotion types composition props as Record<string, unknown>.
+const ProbedScene = Probe as unknown as React.FC<Record<string, unknown>>;
 
 const fps = tokens.motion.fps;
 const frame1Duration = Math.round((austronesiaMap.camera?.duration_sec ?? 7.0) * fps);
@@ -13,22 +20,34 @@ export const Root = () => {
     <>
       <Composition
         id="Frame1"
-        component={MapScene}
+        component={ProbedScene}
         durationInFrames={frame1Duration}
         fps={fps}
         width={tokens.canvas.viewportWidth}
         height={tokens.canvas.viewportHeight}
-        defaultProps={{ mapData: austronesiaMap, tokens }}
+        defaultProps={{ mapData: austronesiaMap as unknown as MapData, tokens: tokens as unknown as StyleTokens, probe: false }}
       />
       <Composition
         id="ZhengHeDemo"
-        component={MapScene}
+        component={ProbedScene}
         durationInFrames={zhengHeDuration}
         fps={fps}
         width={tokens.canvas.viewportWidth}
         height={tokens.canvas.viewportHeight}
-        defaultProps={{ mapData: zhengHeMap, tokens }}
+        defaultProps={{ mapData: zhengHeMap as unknown as MapData, tokens: tokens as unknown as StyleTokens, probe: false }}
       />
+      {(scenes as SceneData[]).map((scene) => (
+        <Composition
+          key={scene.id}
+          id={scene.id}
+          component={ProbedScene}
+          durationInFrames={5 * fps}
+          fps={fps}
+          width={tokens.canvas.viewportWidth}
+          height={tokens.canvas.viewportHeight}
+          defaultProps={{ scene, tokens: tokens as unknown as StyleTokens, probe: false }}
+        />
+      ))}
     </>
   );
 };

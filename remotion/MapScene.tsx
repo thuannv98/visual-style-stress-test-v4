@@ -1,4 +1,5 @@
 import React from "react";
+import "@fontsource/gelasio/700.css";
 import {
   AbsoluteFill,
   Easing,
@@ -44,8 +45,23 @@ export interface MilestoneItem {
   lat: number;
   trigger_sec?: number;
   sub_label?: boolean;
-  label_box?: { x: number; y: number; w: number; h: number };
-  leader_to?: [number, number];
+  /** Canvas pixels, used while the camera is at scale 1. */
+  label_box?: LabelBox;
+  /** Draw a line from the label to the milestone. */
+  leader?: boolean;
+}
+
+export interface LabelBox {
+  x: number;
+  y: number;
+  w: number;
+  h: number;
+}
+
+/** What to show once the pull-back has stopped. Screen pixels. */
+export interface OverviewConfig {
+  title?: { x: number; y: number };
+  labels: Record<string, LabelBox>;
 }
 
 export interface RouteItem {
@@ -65,6 +81,7 @@ export interface MapData {
   landmasses: LandmassItem[];
   milestones: MilestoneItem[];
   routes: RouteItem[];
+  overview?: OverviewConfig;
 }
 
 export interface StyleTokens {
@@ -195,6 +212,13 @@ export const MapScene: React.FC<MapSceneProps> = ({ mapData, tokens }) => {
   const compPrimaryStroke = Number((primaryStroke / zoomScale).toFixed(2));
   const compDetailStroke = Number((detailStroke / zoomScale).toFixed(2));
   const compHatchStroke = Number((tokens.sea_pattern.stroke_width / zoomScale).toFixed(2));
+  // Hatch, grain and dashes keep their screen size, like the strokes, so nothing gets denser on pull-back.
+  const hatchTile = tokens.sea_pattern.tile_size / zoomScale;
+  const grainStep = tokens.woodblock.paper_grain_step / zoomScale;
+  const dashPattern = tokens.motion.dash_pattern
+    .split(",")
+    .map((v) => Number(v) / zoomScale)
+    .join(",");
 
   const inkStampStyle = (triggerSec: number): React.CSSProperties => {
     const startF = Math.round(triggerSec * fps);
@@ -211,8 +235,37 @@ export const MapScene: React.FC<MapSceneProps> = ({ mapData, tokens }) => {
     return { opacity, transform: `scale(${scale})` };
   };
 
-  const titleTop = interpolate(zoomMix, [0, 1], [96, 24]);
-  const titleLeft = interpolate(zoomMix, [0, 1], [96, Math.round((viewportW - 560) / 2)]);
+  // Three label states, so no label is ever caught mid-zoom at an unreadable size:
+  // camera (scale 1) -> nothing while pulling back -> overview (screen-space boxes).
+  const state = !hasZoomOut || frame < zoomStartFrame ? "camera" : frame < zoomEndFrame ? "moving" : "overview";
+  const overviewSec = zoomEndFrame / fps;
+  const labels = mapData.milestones.flatMap((ms) => {
+    const box = state === "camera" ? ms.label_box : state === "overview" ? mapData.overview?.labels[ms.id] : undefined;
+    if (!box) return [];
+    const [cx, cy] = projectCoord(ms.lon, ms.lat, proj, margin);
+    return [
+      {
+        ms,
+        x: state === "camera" ? box.x + panX : box.x,
+        y: box.y,
+        w: box.w,
+        h: box.h,
+        px: translateX + cx * zoomScale,
+        py: translateY + cy * zoomScale,
+        leader: ms.leader || state === "overview",
+        stampSec: state === "camera" ? ms.trigger_sec ?? 0 : overviewSec,
+      },
+    ];
+  });
+
+  // The title leaves before the camera moves and returns in the empty strip above the overview.
+  const moves = panEndFrame > panStartFrame && panTargetX !== 0;
+  const titleOut = moves
+    ? interpolate(frame, [panStartFrame - 8, panStartFrame], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" })
+    : 1;
+  const titlePos = state === "overview" ? mapData.overview?.title ?? { x: 96, y: 24 } : { x: 96, y: 96 };
+  const titleStyle: React.CSSProperties =
+    state === "overview" ? inkStampStyle(overviewSec) : { ...inkStampStyle(0.1), ...(titleOut < 1 ? { opacity: titleOut } : {}) };
 
   return (
     <AbsoluteFill style={{ backgroundColor: pal.paper, overflow: "hidden" }}>
@@ -229,14 +282,14 @@ export const MapScene: React.FC<MapSceneProps> = ({ mapData, tokens }) => {
           <defs>
             <pattern
               id={`sea_hatch_${mapData.id}`}
-              width={tokens.sea_pattern.tile_size}
-              height={tokens.sea_pattern.tile_size}
+              width={hatchTile}
+              height={hatchTile}
               patternUnits="userSpaceOnUse"
             >
               <line
                 x1={0}
-                y1={tokens.sea_pattern.tile_size}
-                x2={tokens.sea_pattern.tile_size}
+                y1={hatchTile}
+                x2={hatchTile}
                 y2={0}
                 stroke={pal.indigo}
                 strokeWidth={compHatchStroke}
@@ -244,14 +297,14 @@ export const MapScene: React.FC<MapSceneProps> = ({ mapData, tokens }) => {
             </pattern>
             <pattern
               id={`paper_grain_${mapData.id}`}
-              width={tokens.woodblock.paper_grain_step}
-              height={tokens.woodblock.paper_grain_step}
+              width={grainStep}
+              height={grainStep}
               patternUnits="userSpaceOnUse"
             >
               <circle
-                cx={tokens.woodblock.paper_grain_step / 2}
-                cy={tokens.woodblock.paper_grain_step / 2}
-                r={1}
+                cx={grainStep / 2}
+                cy={grainStep / 2}
+                r={1 / zoomScale}
                 fill={pal.ink_black}
                 fillOpacity={tokens.woodblock.paper_grain_opacity}
               />
@@ -292,7 +345,7 @@ export const MapScene: React.FC<MapSceneProps> = ({ mapData, tokens }) => {
             strokeWidth={compPrimaryStroke}
           />
 
-          <g transform={`translate(${tokens.woodblock.offset_x}, ${tokens.woodblock.offset_y})`} fill={pal.shell_white}>
+          <g transform={`translate(${tokens.woodblock.offset_x / zoomScale}, ${tokens.woodblock.offset_y / zoomScale})`} fill={pal.shell_white}>
             {mapData.landmasses.map((lm) => (
               <path key={`fill_${lm.id}`} d={buildPolygonPath(lm.coords, proj, margin)} />
             ))}
@@ -315,91 +368,84 @@ export const MapScene: React.FC<MapSceneProps> = ({ mapData, tokens }) => {
                 key={rt.id}
                 id={rt.id}
                 d={buildPolylinePath(rt.waypoints, proj, margin)}
-                strokeDasharray={rt.is_dashed ?? mapData.isDashed ? tokens.motion.dash_pattern : undefined}
+                strokeDasharray={rt.is_dashed ?? mapData.isDashed ? dashPattern : undefined}
               />
             ))}
           </g>
 
           {mapData.milestones.map((ms) => {
             const [cx, cy] = projectCoord(ms.lon, ms.lat, proj, margin);
-            const stamp = inkStampStyle(ms.trigger_sec ?? 0);
-            const isOverview = zoomMix > 0.5;
-            const overviewIds = tokens.motion?.overview_labels ?? ["ms_taiwan", "ms_madagascar", "ms_rapanui"];
-            const isLabelVisible = !isOverview || overviewIds.includes(ms.id);
-            const ovBox = isOverview ? tokens.motion?.overview_label_boxes?.[ms.id] : undefined;
-            const lb = ovBox ?? ms.label_box;
-            const leaderTarget = ovBox?.leader_to ?? ms.leader_to;
-            const leaderLine =
-              isLabelVisible && leaderTarget && lb ? (
-                <line
-                  x1={lb.x + lb.w / 2}
-                  y1={leaderTarget[1] < lb.y ? lb.y : lb.y + lb.h}
-                  x2={leaderTarget[0]}
-                  y2={leaderTarget[1]}
-                  stroke={pal.ink_black}
-                  strokeWidth={compDetailStroke}
-                />
-              ) : null;
             return (
-              <g key={`ms_${ms.id}`} style={stamp}>
-                {leaderLine}
-                <circle cx={cx} cy={cy} r={7 / zoomScale} fill={pal.paper} stroke={pal.ink_black} strokeWidth={compDetailStroke} />
+              <g key={`ms_${ms.id}`} style={{ opacity: inkStampStyle(ms.trigger_sec ?? 0).opacity }}>
+                <circle cx={cx} cy={cy} r={8 / zoomScale} fill={pal.paper} stroke={pal.ink_black} strokeWidth={compDetailStroke} />
               </g>
             );
           })}
 
           <rect x={margin} y={margin} width={canvasW - margin * 2} height={canvasH - margin * 2} fill={`url(#paper_grain_${mapData.id})`} pointerEvents="none" />
         </svg>
-
-        {mapData.milestones.map((ms) => {
-          const isOverview = zoomMix > 0.5;
-          const overviewIds = tokens.motion?.overview_labels ?? ["ms_taiwan", "ms_madagascar", "ms_rapanui"];
-          if (isOverview && !overviewIds.includes(ms.id)) return null;
-          const ovBox = isOverview ? tokens.motion?.overview_label_boxes?.[ms.id] : undefined;
-          const lb = ovBox ?? ms.label_box;
-          if (!lb) return null;
-          const baseSize = ms.sub_label ? tokens.typography.sub_label_size : tokens.typography.label_size;
-          const screenFontSize = isOverview ? Math.max(36, baseSize) : baseSize;
-          const invScaleStyle: React.CSSProperties = isOverview
-            ? { transform: `scale(${(1 / zoomScale).toFixed(3)})`, transformOrigin: "top left" }
-            : {};
-          return (
-            <div
-              key={`lbl_${ms.id}`}
-              style={{
-                position: "absolute",
-                left: lb.x,
-                top: lb.y,
-                minWidth: lb.w,
-                height: lb.h,
-                backgroundColor: pal.paper,
-                border: `${compDetailStroke}px solid ${pal.ink_black}`,
-                display: "inline-flex",
-                alignItems: "center",
-                justifyContent: "center",
-                paddingLeft: 14,
-                paddingRight: 14,
-                boxSizing: "border-box",
-                fontFamily: tokens.typography.label_family,
-                fontSize: screenFontSize,
-                fontWeight: "bold",
-                color: pal.ink_black,
-                whiteSpace: "nowrap",
-                ...inkStampStyle(ms.trigger_sec ?? 0),
-                ...invScaleStyle,
-              }}
-            >
-              {ms.label}
-            </div>
-          );
-        })}
       </div>
 
+      <svg width={viewportW} height={viewportH} style={{ position: "absolute", inset: 0 }}>
+        {labels
+          .filter((l) => l.leader)
+          .map((l) => {
+            // from the nearest point of the box to just short of the milestone ring
+            const sx = Math.min(Math.max(l.px, l.x + 24), l.x + l.w - 24);
+            const sy = l.py < l.y ? l.y : l.py > l.y + l.h ? l.y + l.h : l.y + l.h / 2;
+            const ex = l.py >= l.y && l.py <= l.y + l.h ? (l.px < l.x ? l.x : l.x + l.w) : sx;
+            const d = Math.hypot(l.px - ex, l.py - sy) || 1;
+            return (
+              <line
+                key={`leader_${l.ms.id}`}
+                x1={ex}
+                y1={sy}
+                x2={l.px - ((l.px - ex) / d) * 10}
+                y2={l.py - ((l.py - sy) / d) * 10}
+                stroke={pal.ink_black}
+                strokeWidth={detailStroke}
+                strokeLinecap="round"
+                style={{ opacity: inkStampStyle(l.stampSec).opacity }}
+              />
+            );
+          })}
+      </svg>
+
+      {labels.map((l) => (
+        <div
+          key={`lbl_${l.ms.id}`}
+          style={{
+            position: "absolute",
+            left: l.x,
+            top: l.y,
+            minWidth: l.w,
+            height: l.h,
+            backgroundColor: pal.paper,
+            border: `${detailStroke}px solid ${pal.ink_black}`,
+            display: "inline-flex",
+            alignItems: "center",
+            justifyContent: "center",
+            paddingLeft: 14,
+            paddingRight: 14,
+            boxSizing: "border-box",
+            fontFamily: tokens.typography.label_family,
+            fontSize: l.ms.sub_label ? tokens.typography.sub_label_size : tokens.typography.label_size,
+            fontWeight: "bold",
+            color: pal.ink_black,
+            whiteSpace: "nowrap",
+            ...inkStampStyle(l.stampSec),
+          }}
+        >
+          {l.ms.label}
+        </div>
+      ))}
+
+      {state !== "moving" && (
       <div
         style={{
           position: "absolute",
-          left: titleLeft,
-          top: titleTop,
+          left: titlePos.x,
+          top: titlePos.y,
           backgroundColor: pal.paper,
           border: `${primaryStroke}px solid ${pal.ink_black}`,
           padding: "10px 22px",
@@ -408,11 +454,12 @@ export const MapScene: React.FC<MapSceneProps> = ({ mapData, tokens }) => {
           fontWeight: "bold",
           color: pal.ink_black,
           whiteSpace: "nowrap",
-          ...inkStampStyle(0.1),
+          ...titleStyle,
         }}
       >
         {mapData.title}
       </div>
+      )}
     </AbsoluteFill>
   );
 };
