@@ -17,6 +17,8 @@ export interface SceneLabel {
   dot?: boolean;
   /** Type size, for a sign that stands alone. Never below the minimum. */
   size?: number;
+  /** A pale sign without a box, for something uncertain. */
+  faint?: boolean;
   /** The single label that may be red. */
   focal?: boolean;
   /** Seconds. Left out: visible from the start, or until the end. */
@@ -37,6 +39,8 @@ export interface SceneLayer {
   drift?: { perSec: number; every: number; axis?: "y" };
   /** Travel in a straight line between two offsets, starting and ending at these seconds. */
   slide?: { from: [number, number]; to: [number, number]; start: number; end: number; ease?: boolean };
+  /** Uncover the layer from one x to another, as a line being drawn. */
+  wipe?: { from: number; to: number; start: number; end: number };
   /** Show only this part of the frame: x, y, width, height. */
   clip?: [number, number, number, number];
 }
@@ -49,7 +53,7 @@ export interface SceneData {
   layers?: SceneLayer[];
   duration_sec?: number;
   /** A map shown for part of the scene, under the scene's own labels. `data` is filled in by Root from data/<file>.json. */
-  map?: { file: string; in: number; out: number; data?: MapData };
+  map?: { file: string; in: number; out: number; behind?: boolean; data?: MapData };
   /** Slow push toward a point that stays where it is. Line widths do not grow. */
   camera?: { in: number; out: number; scale: number; focus: [number, number] };
   labels: SceneLabel[];
@@ -101,16 +105,23 @@ export const IllustrationScene: React.FC<SceneProps> = ({ scene, tokens }) => {
     }
     return l.drift ? `translate${l.drift.axis === "y" ? "Y" : "X"}(${(((t * l.drift.perSec) % l.drift.every) * zoom).toFixed(1)}px)` : undefined;
   };
+  const map = scene.map?.data && (
+    <Sequence from={Math.round(scene.map.in * fps)} durationInFrames={Math.round((scene.map.out - scene.map.in) * fps)} style={{ opacity: scene.map.behind ? 1 : shown(scene.map) }}>
+      <MapScene mapData={scene.map.data} tokens={tokens} />
+    </Sequence>
+  );
   return (
     <AbsoluteFill style={{ backgroundColor: pal.paper }}>
+      {scene.map?.behind && map}
       {(scene.layers ?? [{ svg: scene.svg! }]).map((l) => {
         const opacity = shown(l);
         // the edge strips below would travel with a moving layer, so only still layers get them
         const still = !l.bob && !l.drift && !l.slide;
         const art = place(l.pad);
-        const [cx, cy, cw, ch] = l.clip ?? [0, 0, W, H];
+        const edge = l.wipe && l.wipe.from + (l.wipe.to - l.wipe.from) * clamp((sec - l.wipe.start) / (l.wipe.end - l.wipe.start));
+        const [cx, cy, cw, ch] = l.wipe ? [Math.min(l.wipe.from, edge!), 0, Math.abs(edge! - l.wipe.from), H] : l.clip ?? [0, 0, W, H];
         return (
-          <div key={l.svg + (l.in ?? "")} style={{ ...layer, opacity, clipPath: l.clip && `inset(${cy}px ${W - cx - cw}px ${H - cy - ch}px ${cx}px)` }}>
+          <div key={l.svg + (l.in ?? "")} style={{ ...layer, opacity, clipPath: (l.clip || l.wipe) && `inset(${cy}px ${W - cx - cw}px ${H - cy - ch}px ${cx}px)` }}>
           <div style={{ ...layer, transform: move(l) }}>
             {/* The shifted colour block would leave a bare 4 px strip at the left and top edges. */}
             {still &&
@@ -123,11 +134,7 @@ export const IllustrationScene: React.FC<SceneProps> = ({ scene, tokens }) => {
           </div>
         );
       })}
-      {scene.map?.data && (
-        <Sequence from={Math.round(scene.map.in * fps)} durationInFrames={Math.round((scene.map.out - scene.map.in) * fps)} style={{ opacity: shown(scene.map) }}>
-          <MapScene mapData={scene.map.data} tokens={tokens} />
-        </Sequence>
-      )}
+      {!scene.map?.behind && map}
       <svg style={layer}>
         <defs>
           <pattern id="grain" width={step} height={step} patternUnits="userSpaceOnUse">
@@ -154,7 +161,7 @@ export const IllustrationScene: React.FC<SceneProps> = ({ scene, tokens }) => {
         <div
           key={l.id}
           style={{
-            opacity: shown(l),
+            opacity: shown(l) * (l.faint ? 0.45 : 1),
             position: "absolute",
             left: l.x,
             top: l.y,
@@ -165,8 +172,8 @@ export const IllustrationScene: React.FC<SceneProps> = ({ scene, tokens }) => {
             alignItems: "center",
             justifyContent: "center",
             padding: "0 14px",
-            backgroundColor: pal.paper,
-            border: `${strokes.detail}px solid ${pal.ink_black}`,
+            backgroundColor: l.faint ? undefined : pal.paper,
+            border: l.faint ? undefined : `${strokes.detail}px solid ${pal.ink_black}`,
             fontFamily: type.label_family,
             fontWeight: "bold",
             fontSize: Math.max(l.size ?? 0, type.sub_label_size),

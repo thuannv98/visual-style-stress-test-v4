@@ -79,18 +79,28 @@ def fermented(x=1715):
     return out + [bowl("bowl_fermented", x)]
 
 
+K = .84
+
+
 def sea(front):
-    pts = [(x, WATER + (8 if (x // 80) % 2 else -8)) for x in range(-80, W + 120, 80)]
+    level = -60 + K * (WATER + 60)
+    pts = [(x, level + (8 if (x // 80) % 2 else -8)) for x in range(-80, W + 120, 80)]
     top = line(*pts, smooth=True)
     region = poly(list(top.coords) + [(W + 60, H + 30), (-80, H + 30)])
     return [Part("sea", region, fill=PAPER, stroke=0, details=[(hatch(region, 34), DETAIL, INDIGO), (top, OUTLINE, INDIGO, "free")])]
 
 
+def smaller(parts):
+    """Everything on the canoe, drawn smaller toward the top right, which leaves open sea behind the stern."""
+    from shapely import affinity
+    return [p.moved(lambda g: affinity.scale(g, K, K, origin=(1940, -60))) for p in parts]
+
+
 def fishing():
-    g = line((196, 716), (150, 760), (92, 880), (52, 990), smooth=True)
-    hook = line((52, 990), (50, 1024), (66, 1034), (76, 1018), smooth=True)
+    g = line((440, 556), (330, 640), (200, 740), (92, 850), smooth=True)
+    hook = line((92, 850), (76, 880), (92, 896), (106, 878), smooth=True)
     return [Part("line", rect(0, 0, 1, 1), stroke=0, details=[(g, DETAIL, INK, "free"), (hook, OUTLINE, INK, "free")])]
 
 
 if __name__ == "__main__":
-    write_layers("beats/beat18", {"sail": sail(), "rain": rain(), "boat": boat(), "sea": sea(True), "runoff": runoff(), "gourd": gourd(), "fresh": fresh(), "dried": dried(), "fermented": fermented(), "fishing": fishing()}, pad={"rain": 240})
+    write_layers("beats/beat18", {"sail": smaller(sail()), "rain": rain(), "boat": smaller(boat()), "sea": sea(True), "runoff": smaller(runoff()), "gourd": smaller(gourd()), "fresh": smaller(fresh()), "dried": smaller(dried()), "fermented": smaller(fermented()), "fishing": fishing()}, pad={"rain": 240})

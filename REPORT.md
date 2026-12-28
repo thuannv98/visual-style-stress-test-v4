@@ -80,18 +80,6 @@ Script đo được nhãn, viền, gạch biển và luật nét. Nó **không**
   [ĐẠT] GIỮ TOÀN CẢNH
 => ĐẠT
 
-=== KIỂM TRA CHUYỂN ĐỘNG: Beat17b, 28 khung hình đo trên Chrome, mỗi 15 khung ===
-  [ĐẠT] CỠ CHỮ
-  [ĐẠT] SỐ TỪ
-  [ĐẠT] TIÊU ĐỀ
-  [ĐẠT] NHÃN CHẠM NHÃN
-  [ĐẠT] NHÃN CHẠM TUYẾN
-  [ĐẠT] NHÃN ĐÈ BỜ BIỂN
-  [ĐẠT] VIỀN KHUNG
-  [ĐẠT] GẠCH BIỂN
-  [ĐẠT] GIỮ TOÀN CẢNH
-=> ĐẠT
-
 === KIỂM TRA CHUYỂN ĐỘNG: Beat16b, 57 khung hình đo trên Chrome, mỗi 10 khung ===
   [ĐẠT] CỠ CHỮ
   [ĐẠT] SỐ TỪ
@@ -104,7 +92,91 @@ Script đo được nhãn, viền, gạch biển và luật nét. Nó **không**
   [ĐẠT] GIỮ TOÀN CẢNH
 => ĐẠT
 
-=== KIỂM TRA CHUYỂN ĐỘNG: Beat06, 20 khung hình đo trên Chrome, mỗi 15 khung ===
+=== KIỂM TRA CHUYỂN ĐỘNG: Beat17b, 28 khung hình đo trên Chrome, mỗi 15 khung ===
+  [ĐẠT] CỠ CHỮ
+  [ĐẠT] SỐ TỪ
+  [ĐẠT] TIÊU ĐỀ
+  [ĐẠT] NHÃN CHẠM NHÃN
+  [ĐẠT] NHÃN CHẠM TUYẾN
+  [ĐẠT] NHÃN ĐÈ BỜ BIỂN
+  [ĐẠT] VIỀN KHUNG
+  [ĐẠT] GẠCH BIỂN
+  [ĐẠT] GIỮ TOÀN CẢNH
+=> ĐẠT
+
+=== KIỂM TRA CHUYỂN ĐỘNG: Beat07, 20 khung hình đo trên Chrome, mỗi 15 khung ===
+  [ĐẠT] CỠ CHỮ
+  [ĐẠT] SỐ TỪ
+  [ĐẠT] TIÊU ĐỀ
+  [ĐẠT] NHÃN CHẠM NHÃN
+  [ĐẠT] NHÃN CHẠM TUYẾN
+  [ĐẠT] NHÃN ĐÈ BỜ BIỂN
+  [ĐẠT] VIỀN KHUNG
+  [ĐẠT] GẠCH BIỂN
+  [ĐẠT] GIỮ TOÀN CẢNH
+=> ĐẠT
+
+=== KIỂM TRA CHUYỂN ĐỘNG: Beat08, 32 khung hình đo trên Chrome, mỗi 15 khung ===
+  [ĐẠT] CỠ CHỮ
+  [ĐẠT] SỐ TỪ
+  [ĐẠT] TIÊU ĐỀ
+  [ĐẠT] NHÃN CHẠM NHÃN
+  [ĐẠT] NHÃN CHẠM TUYẾN
+  [ĐẠT] NHÃN ĐÈ BỜ BIỂN
+  [ĐẠT] VIỀN KHUNG
+  [ĐẠT] GẠCH BIỂN
+  [ĐẠT] GIỮ TOÀN CẢNH
+=> ĐẠT
+
+=== KIỂM TRA CHUYỂN ĐỘNG: Beat20, 26 khung hình đo trên Chrome, mỗi 15 khung ===
+  [ĐẠT] CỠ CHỮ
+  [ĐẠT] SỐ TỪ
+  [ĐẠT] TIÊU ĐỀ
+  [ĐẠT] NHÃN CHẠM NHÃN
+  [ĐẠT] NHÃN CHẠM TUYẾN
+  [ĐẠT] NHÃN ĐÈ BỜ BIỂN
+  [ĐẠT] VIỀN KHUNG
+  [ĐẠT] GẠCH BIỂN
+  [ĐẠT] GIỮ TOÀN CẢNH
+=> ĐẠT
+
+=== KIỂM TRA CHUYỂN ĐỘNG: Beat21, 28 khung hình đo trên Chrome, mỗi 15 khung ===
+  [ĐẠT] CỠ CHỮ
+  [ĐẠT] SỐ TỪ
+  [ĐẠT] TIÊU ĐỀ
+  [ĐẠT] NHÃN CHẠM NHÃN
+  [ĐẠT] NHÃN CHẠM TUYẾN
+  [ĐẠT] NHÃN ĐÈ BỜ BIỂN
+  [ĐẠT] VIỀN KHUNG
+  [ĐẠT] GẠCH BIỂN
+  [ĐẠT] GIỮ TOÀN CẢNH
+=> ĐẠT
+
+=== KIỂM TRA CHUYỂN ĐỘNG: Beat23, 20 khung hình đo trên Chrome, mỗi 30 khung ===
+  [ĐẠT] CỠ CHỮ
+  [ĐẠT] SỐ TỪ
+  [ĐẠT] TIÊU ĐỀ
+  [ĐẠT] NHÃN CHẠM NHÃN
+  [ĐẠT] NHÃN CHẠM TUYẾN
+  [ĐẠT] NHÃN ĐÈ BỜ BIỂN
+  [ĐẠT] VIỀN KHUNG
+  [ĐẠT] GẠCH BIỂN
+  [ĐẠT] GIỮ TOÀN CẢNH
+=> ĐẠT
+
+=== KIỂM TRA CHUYỂN ĐỘNG: Beat22, 32 khung hình đo trên Chrome, mỗi 15 khung ===
+  [ĐẠT] CỠ CHỮ
+  [ĐẠT] SỐ TỪ
+  [ĐẠT] TIÊU ĐỀ
+  [ĐẠT] NHÃN CHẠM NHÃN
+  [ĐẠT] NHÃN CHẠM TUYẾN
+  [ĐẠT] NHÃN ĐÈ BỜ BIỂN
+  [ĐẠT] VIỀN KHUNG
+  [ĐẠT] GẠCH BIỂN
+  [ĐẠT] GIỮ TOÀN CẢNH
+=> ĐẠT
+
+=== KIỂM TRA CHUYỂN ĐỘNG: Beat26, 20 khung hình đo trên Chrome, mỗi 30 khung ===
   [ĐẠT] CỠ CHỮ
   [ĐẠT] SỐ TỪ
   [ĐẠT] TIÊU ĐỀ
@@ -117,6 +189,18 @@ Script đo được nhãn, viền, gạch biển và luật nét. Nó **không**
 => ĐẠT
 
 === KIỂM TRA CHUYỂN ĐỘNG: Beat04, 28 khung hình đo trên Chrome, mỗi 15 khung ===
+  [ĐẠT] CỠ CHỮ
+  [ĐẠT] SỐ TỪ
+  [ĐẠT] TIÊU ĐỀ
+  [ĐẠT] NHÃN CHẠM NHÃN
+  [ĐẠT] NHÃN CHẠM TUYẾN
+  [ĐẠT] NHÃN ĐÈ BỜ BIỂN
+  [ĐẠT] VIỀN KHUNG
+  [ĐẠT] GẠCH BIỂN
+  [ĐẠT] GIỮ TOÀN CẢNH
+=> ĐẠT
+
+=== KIỂM TRA CHUYỂN ĐỘNG: Beat06, 20 khung hình đo trên Chrome, mỗi 15 khung ===
   [ĐẠT] CỠ CHỮ
   [ĐẠT] SỐ TỪ
   [ĐẠT] TIÊU ĐỀ
@@ -284,7 +368,7 @@ Script đo được nhãn, viền, gạch biển và luật nét. Nó **không**
   [ĐẠT] GIỮ TOÀN CẢNH
 => ĐẠT
 
-=== KIỂM TRA CHUYỂN ĐỘNG: Frame2, 1 khung hình đo trên Chrome, mỗi 150 khung ===
+=== KIỂM TRA CHUYỂN ĐỘNG: Beat15, 33 khung hình đo trên Chrome, mỗi 10 khung ===
   [ĐẠT] CỠ CHỮ
   [ĐẠT] SỐ TỪ
   [ĐẠT] TIÊU ĐỀ
@@ -296,7 +380,7 @@ Script đo được nhãn, viền, gạch biển và luật nét. Nó **không**
   [ĐẠT] GIỮ TOÀN CẢNH
 => ĐẠT
 
-=== KIỂM TRA CHUYỂN ĐỘNG: Beat15, 33 khung hình đo trên Chrome, mỗi 10 khung ===
+=== KIỂM TRA CHUYỂN ĐỘNG: Frame2, 1 khung hình đo trên Chrome, mỗi 150 khung ===
   [ĐẠT] CỠ CHỮ
   [ĐẠT] SỐ TỪ
   [ĐẠT] TIÊU ĐỀ
@@ -401,6 +485,11 @@ Mục "tuyến chạy trên đất liền" ở phần 3 dùng bờ biển Natura
 islands in the data: 679 dots drawn: 273
 North America without Greenland, million km2: 21.3
 eye (262, 772) sight at island 707 sea at island 883
+beat 20 ends (362.1428571428571, 716.0) (1448.571428571429, 460.0) | beat 21 points (1453.9999999999986, 570.0) (1393.9999999999986, 728.4000000000001)
+taiwan 755 310
+malay 611 478
+madagascar 176 673
+rapa_nui 1771 738
 === LUẬT PHONG CÁCH: frames/beats/beat01/finger_0.svg ===
   [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
   [ĐẠT] Hai độ dày nét (8 và 3 px)
@@ -918,6 +1007,456 @@ eye (262, 772) sight at island 707 sea at island 883
   [ĐẠT] Không có chữ trong hình
   [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
 === LUẬT PHONG CÁCH: frames/beats/beat06/root_line.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat07/icon_0.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat07/icon_0_fill.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat07/icon_0_line.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat07/icon_0_new.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat07/icon_0_new_fill.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat07/icon_0_new_line.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat07/icon_1.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat07/icon_1_fill.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat07/icon_1_line.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat07/icon_1_new.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat07/icon_1_new_fill.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat07/icon_1_new_line.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat07/icon_2.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat07/icon_2_fill.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat07/icon_2_line.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat07/icon_2_new.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat07/icon_2_new_fill.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat07/icon_2_new_line.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat07/icon_3.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat07/icon_3_fill.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat07/icon_3_line.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat07/icon_3_new.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat07/icon_3_new_fill.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat07/icon_3_new_line.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat07/icon_4.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat07/icon_4_fill.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat07/icon_4_line.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat07/icon_4_new.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat07/icon_4_new_fill.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat07/icon_4_new_line.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat07/icon_5.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat07/icon_5_fill.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat07/icon_5_line.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat07/icon_5_new.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat07/icon_5_new_fill.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat07/icon_5_new_line.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat07/icon_6.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat07/icon_6_fill.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat07/icon_6_line.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat07/icon_6_new.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat07/icon_6_new_fill.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat07/icon_6_new_line.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat07/icon_7.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat07/icon_7_fill.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat07/icon_7_line.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat07/icon_7_new.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat07/icon_7_new_fill.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat07/icon_7_new_line.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat08/end_luzon.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat08/end_luzon_fill.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat08/end_luzon_line.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat08/end_taiwan.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat08/end_taiwan_fill.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat08/end_taiwan_line.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat08/glow.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat08/glow_fill.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat08/glow_line.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat08/light_0.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat08/light_0_fill.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat08/light_0_line.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat08/light_1.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat08/light_1_fill.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat08/light_1_line.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat08/light_2.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat08/light_2_fill.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat08/light_2_line.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat08/light_3.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat08/light_3_fill.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat08/light_3_line.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat08/threads_luzon.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat08/threads_luzon_fill.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat08/threads_luzon_line.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat08/threads_taiwan.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat08/threads_taiwan_fill.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat08/threads_taiwan_line.svg ===
   [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
   [ĐẠT] Hai độ dày nét (8 và 3 px)
   [ĐẠT] Không gradient, blur, ảnh nhúng
@@ -2669,6 +3208,348 @@ eye (262, 772) sight at island 707 sea at island 883
   [ĐẠT] Không gradient, blur, ảnh nhúng
   [ĐẠT] Không có chữ trong hình
   [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat20/end_east.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat20/end_east_fill.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat20/end_east_line.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat20/end_west.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat20/end_west_fill.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat20/end_west_line.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat20/thread.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat20/thread_fill.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat20/thread_line.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat21/gap.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat21/gap_fill.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat21/gap_line.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat21/helix.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat21/helix_fill.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat21/helix_line.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat21/madagascar.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat21/madagascar_fill.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat21/madagascar_line.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat21/speech.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat21/speech_fill.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat21/speech_line.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat21/start.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat21/start_fill.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat21/start_line.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat21/thread_dna.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat21/thread_dna_fill.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat21/thread_dna_line.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat21/thread_language.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat21/thread_language_fill.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat21/thread_language_line.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat21/window.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat21/window_fill.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat21/window_line.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat22/line.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat22/line_fill.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat22/line_line.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat22/ship.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat22/ship_fill.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat22/ship_line.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat23/comoros.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat23/comoros_fill.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat23/comoros_line.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat23/focus.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat23/focus_fill.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat23/focus_line.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat23/madagascar.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat23/madagascar_fill.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat23/madagascar_line.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat23/mung_old.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat23/mung_old_fill.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat23/mung_old_line.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat23/rice_new.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat23/rice_new_fill.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat23/rice_new_line.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat23/rice_old.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat23/rice_old_fill.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat23/rice_old_line.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
 === LUẬT PHONG CÁCH: frames/beats/beat25/ground.svg ===
   [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
   [ĐẠT] Hai độ dày nét (8 và 3 px)
@@ -2741,6 +3622,294 @@ eye (262, 772) sight at island 707 sea at island 883
   [ĐẠT] Không gradient, blur, ảnh nhúng
   [ĐẠT] Không có chữ trong hình
   [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat26/finger_0.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat26/finger_0_fill.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat26/finger_0_line.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat26/finger_0_new.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat26/finger_0_new_fill.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat26/finger_0_new_line.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat26/finger_1.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat26/finger_1_fill.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat26/finger_1_line.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat26/finger_1_new.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat26/finger_1_new_fill.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat26/finger_1_new_line.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat26/finger_2.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat26/finger_2_fill.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat26/finger_2_line.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat26/finger_2_new.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat26/finger_2_new_fill.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat26/finger_2_new_line.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat26/finger_3.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat26/finger_3_fill.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat26/finger_3_line.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat26/finger_3_new.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat26/finger_3_new_fill.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat26/finger_3_new_line.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat26/finger_4.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat26/finger_4_fill.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat26/finger_4_line.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat26/finger_4_new.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat26/finger_4_new_fill.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat26/finger_4_new_line.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat26/hand.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat26/hand_fill.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat26/hand_line.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat26/hand_lines.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat26/hand_lines_fill.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat26/hand_lines_line.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat26/place_madagascar.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat26/place_madagascar_fill.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat26/place_madagascar_line.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat26/place_malay.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat26/place_malay_fill.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat26/place_malay_line.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat26/place_rapa_nui.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat26/place_rapa_nui_fill.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat26/place_rapa_nui_line.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat26/place_taiwan.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat26/place_taiwan_fill.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat26/place_taiwan_line.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
 === LUẬT PHONG CÁCH: frames/beats/beat27/canoe.svg ===
   [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
   [ĐẠT] Hai độ dày nét (8 và 3 px)
@@ -2754,6 +3923,102 @@ eye (262, 772) sight at island 707 sea at island 883
   [ĐẠT] Không có chữ trong hình
   [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
 === LUẬT PHONG CÁCH: frames/beats/beat27/canoe_line.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat27/finger_0.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat27/finger_0_fill.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat27/finger_0_line.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat27/finger_1.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat27/finger_1_fill.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat27/finger_1_line.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat27/finger_2.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat27/finger_2_fill.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat27/finger_2_line.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat27/finger_3.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat27/finger_3_fill.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat27/finger_3_line.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat27/finger_4.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat27/finger_4_fill.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat27/finger_4_line.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat27/hand.svg ===
   [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
   [ĐẠT] Hai độ dày nét (8 và 3 px)
   [ĐẠT] Không gradient, blur, ảnh nhúng
@@ -2862,6 +4127,36 @@ eye (262, 772) sight at island 707 sea at island 883
   [ĐẠT] Không có chữ trong hình
   [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
 === LUẬT PHONG CÁCH: frames/beats/beat27/hand_5_line.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat27/hand_fill.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat27/hand_line.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat27/hand_lines.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat27/hand_lines_fill.svg ===
+  [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
+  [ĐẠT] Hai độ dày nét (8 và 3 px)
+  [ĐẠT] Không gradient, blur, ảnh nhúng
+  [ĐẠT] Không có chữ trong hình
+  [ĐẠT] Lớp nét chỉ có nét, lớp màu chỉ có màu
+=== LUẬT PHONG CÁCH: frames/beats/beat27/hand_lines_line.svg ===
   [ĐẠT] Bảng màu (6 màu và bản nhạt 60%)
   [ĐẠT] Hai độ dày nét (8 và 3 px)
   [ĐẠT] Không gradient, blur, ảnh nhúng

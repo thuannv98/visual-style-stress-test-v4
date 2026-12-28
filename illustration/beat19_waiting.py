@@ -68,10 +68,10 @@ GROUND = 800
 
 def group(flip):
     """Three people. The other group is this one mirrored: same height, same detail, no clothing shown."""
-    xs = ((0, 1.0), (-150, .96), (-285, 1.0))
+    xs = ((0, 1.0), (-180, .96), (-355, 1.0))
     out = []
     for i, (x, k) in enumerate(xs):
-        out += place([crew.robe_silhouette(f"person_{i}")], (W - 640 - x) if flip else 640 + x, GROUND, k * .95, flip=flip)
+        out += place([crew.plain_silhouette(f"person_{i}")], (W - 640 - x) if flip else 640 + x, GROUND, k * .95, flip=flip)
     return out
 
 

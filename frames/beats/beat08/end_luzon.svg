@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+<rect id="paper" width="1920" height="1080" fill="#EFE6D2"/>
+<g id="fill" transform="translate(4 4)">
+<g id="end_fill"><path d="M485.8 249.8L484.5 245.4L482.0 242.1L478.1 239.6L473.6 238.8L469.2 239.8L465.5 242.3L463.1 246.1L462.4 250.6L463.5 255.0L466.2 258.8L468.5 260.6L470.6 261.6L475.1 262.3L479.5 261.1L483.1 258.4L485.3 254.4Z" fill="#C8372D" fill-rule="evenodd"/></g>
+</g>
+<g id="line" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<g id="end_line"><path d="M485.0 250.4L484.0 246.2L481.9 243.1L478.4 240.6L474.2 239.6L470.0 240.3L466.4 242.5L464.1 245.9L463.2 250.0L463.5 252.7L464.2 254.7L466.7 258.2L470.4 260.6L474.6 261.5L478.7 260.6L482.1 258.2L484.3 254.7Z" stroke="#231F20" stroke-width="3"/></g>
+</g>
+</svg>

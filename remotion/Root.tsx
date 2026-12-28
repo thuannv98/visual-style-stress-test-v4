@@ -9,13 +9,20 @@ import zhengHeMap from "../data/map_zheng_he.json";
 import beat02 from "../data/beat02.json";
 import beat05 from "../data/beat05.json";
 import beat16Route from "../data/beat16_route.json";
+import beat07 from "../data/beat07.json";
+import beat08 from "../data/beat08.json";
+import beat20 from "../data/beat20.json";
+import beat22 from "../data/beat22.json";
+import beat26 from "../data/beat26.json";
 import beat10 from "../data/beat10.json";
 import beat24 from "../data/beat24.json";
 import beats from "../data/beats.json";
 import scenes from "../data/scenes.json";
 
 // Maps that an illustrated scene can show part-way through, by file name.
-const sceneMaps: Record<string, MapData> = { beat16_route: beat16Route as unknown as MapData };
+const sceneMaps: Record<string, MapData> = Object.fromEntries(
+  Object.entries({ beat16_route: beat16Route, beat07, beat08, beat20, beat22, beat26 }).map(([k, v]) => [k, v as unknown as MapData]),
+);
 const withMap = (s: SceneData): SceneData => (s.map ? { ...s, map: { ...s.map, data: sceneMaps[s.map.file] } } : s);
 
 // Remotion types composition props as Record<string, unknown>.

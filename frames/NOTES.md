@@ -129,7 +129,8 @@ Nhãn thêm so với kịch bản: "Hawaii" và "Tahiti" ở cảnh 16b.
 | Thức ăn tươi, khô, lên men; nước mưa chảy từ buồm; nước đựng trong bầu; dây câu kéo sau thuyền | [Holmes 1981](https://archive.hokulea.com/ike/canoe_living/holmes_provisioning.html) | PAGE |
 | Bát gỗ, cá khô xẻ, gói lá buộc dây | Tự dựng | RECALL |
 | Làm việc vặt, chơi nhạc, nhớ nhà | S9 trong kịch bản | PAGE |
-| Đàn nhỏ, trang phục, tư thế | Tự dựng | RECALL |
+| Đàn nhỏ (uke), buộc lại các phần của thuyền | S9 trong kịch bản | PAGE |
+| Trang phục, tư thế | Tự dựng | RECALL |
 
 ## Cảnh 24
 
@@ -143,3 +144,20 @@ Nhãn thêm so với kịch bản: "Hawaii" và "Tahiti" ở cảnh 16b.
 
 - Cảnh 25: không vẽ trang phục, bờ biển hay tên nơi, vì chưa biết nơi gặp.
 - Cảnh 27: vệt nước và đường chỉ tay là cùng một nét. Bàn tay lấy từ cảnh 1.
+
+## Cảnh 7, 8, 20 đến 23 và 26
+
+| Chi tiết | Cơ sở trong kịch bản | Mức |
+|---|---|---|
+| 7: đồ gốm và rìu đá, hướng nam rồi đông | C08, S5; S4 phản biện | PAGE |
+| 7: dáng nồi, hoa văn, rìu tra cán | Tự dựng | RECALL |
+| 8: ba người ở Vanuatu, một ở Tonga; gần với Amis, Atayal (Đài Loan) và Kankanaey (Philippines) | C39, S23 | PAGE |
+| 20: hơn 7.000 km | C22, tự tính | Tính toán |
+| 21: Southeast Barito và Banjar | C23, C40 | PAGE |
+| 21: vị trí vùng Ma'anyan trên bản đồ | Gần đúng | RECALL |
+| 22: một học giả gợi ý, tuyến không rõ | C25, C26 | PAGE |
+| 22: dáng tàu, dáng buồm | Tự dựng | RECALL |
+| 23: gạo và đậu xanh ở Comoros sớm hơn, gạo ở Madagascar muộn hơn, không có đậu xanh | C28, S12, do máy đọc bảng | PAGE |
+| 26: lima, lima, dimy, rima | C35, C36, C41 | PAGE |
+
+Bờ biển: Natural Earth 1:50m.

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+<style>path{vector-effect:non-scaling-stroke}</style>
+<g id="line" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<g id="pot_line"><path d="M689.6 482.3L696.1 494.8L703.6 482.4" stroke="#231F20" stroke-width="3"/><path d="M703.6 482.4L710.0 494.6L717.4 482.3" stroke="#231F20" stroke-width="3"/><path d="M717.4 482.3L723.9 494.3L731.0 482.1" stroke="#231F20" stroke-width="3"/><path d="M731.0 482.1L737.6 493.8L744.3 481.8" stroke="#231F20" stroke-width="3"/><path d="M744.3 481.8L751.0 493.4L757.4 481.4" stroke="#231F20" stroke-width="3"/><path d="M757.4 481.4L764.2 493.0L770.5 481.1" stroke="#231F20" stroke-width="3"/><path d="M691.1 475.1L731.0 475.3L769.2 474.5" stroke="#231F20" stroke-width="3"/><path d="M680.0 502.0L704.5 501.7L756.0 500.0L779.6 499.8" stroke="#231F20" stroke-width="3"/><path d="M707.7 455.6L690.3 476.1L683.3 486.2L681.2 490.9L680.1 495.8L680.0 501.3L680.8 506.9L682.4 512.3L686.1 519.8L690.7 526.0L696.1 530.6L702.8 534.4L710.5 537.3L721.3 539.9L729.0 540.5L736.9 539.8L748.2 537.0L756.4 533.7L763.6 529.5L767.5 526.3L772.6 520.2L776.5 512.8L778.4 507.4L779.4 501.9L779.7 496.5L779.0 491.2L777.5 486.9L775.0 482.4L769.9 475.4L753.4 456.3" stroke="#231F20" stroke-width="8"/></g>
+<g id="rim_line"><path d="M691.8 436.2L707.4 455.6L730.6 456.0L753.7 456.3L769.6 437.6L717.6 436.3Z" stroke="#231F20" stroke-width="8"/></g>
+</g>
+</svg>

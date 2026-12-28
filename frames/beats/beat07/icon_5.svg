@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+<rect id="paper" width="1920" height="1080" fill="#EFE6D2"/>
+<g id="fill" transform="translate(4 4)">
+<g id="handle_fill"><path d="M1280.3 678.1L1311.8 760.9L1313.6 763.4L1316.3 765.0L1318.5 765.5L1320.5 765.5L1323.7 764.5L1325.5 763.1L1327.3 760.6L1327.9 758.5L1327.6 755.5L1311.6 709.9L1299.5 673.6L1298.8 673.2L1298.1 673.7L1297.9 676.6L1280.7 677.2Z" fill="#E6C477" fill-rule="evenodd"/></g>
+<g id="blade_fill"><path d="M1298.6 672.0L1320.0 669.1L1320.6 668.7L1319.8 646.4L1319.6 642.4L1319.2 641.9L1298.9 646.1L1298.0 671.3ZM1233.4 681.6L1278.9 675.0L1279.2 674.3L1279.2 650.3L1278.4 650.0L1239.7 657.5L1232.9 680.7Z" fill="#E0AE3A" fill-rule="evenodd"/></g>
+<g id="lashing_fill"><path d="M1299.8 640.8L1278.7 641.3L1278.0 641.9L1277.5 666.2L1277.7 678.0L1278.3 678.8L1298.7 678.2L1299.5 677.6L1300.5 641.4Z" fill="#F8F3E8" fill-rule="evenodd"/></g>
+</g>
+<g id="line" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<g id="handle_line"><path d="M1281.0 677.9L1312.5 760.5L1313.5 762.1L1315.7 763.9L1318.5 764.7L1321.5 764.5L1324.1 763.2L1326.1 761.1L1327.1 758.4L1326.9 755.7L1310.8 710.2L1298.8 674.0" stroke="#231F20" stroke-width="8"/></g>
+<g id="blade_line"><path d="M1251.3 678.5L1254.7 655.4" stroke="#231F20" stroke-width="3"/><path d="M1278.5 650.8L1240.2 658.1L1233.7 680.8L1278.4 674.3M1298.8 671.2L1319.9 668.3L1318.8 642.6L1299.5 646.5" stroke="#231F20" stroke-width="8"/></g>
+<g id="lashing_line"><path d="M1278.5 652.2L1299.5 647.8" stroke="#231F20" stroke-width="3"/><path d="M1278.3 660.7L1299.2 656.3" stroke="#231F20" stroke-width="3"/><path d="M1278.3 669.2L1298.9 664.8" stroke="#231F20" stroke-width="3"/><path d="M1299.7 641.6L1298.7 677.4L1278.5 678.0L1278.3 666.1L1278.8 642.1Z" stroke="#231F20" stroke-width="3"/></g>
+</g>
+</svg>

@@ -76,11 +76,15 @@ def standing_silhouette(pid="person"):
     return silhouette(keep + [Part("arm", arm)], pid)
 
 
-def robe_silhouette(pid="person"):
-    """Standing, side view, with no clothing to read: for people whose dress is not documented here."""
-    keep = [p.shape for p in steering(SHELL) if p.id.startswith("head") or p.id.startswith("foot")]
-    body = blob([(-16, -306, 1), (-46, -284), (-50, -200), (-52, -90), (-48, -10, 1), (46, -10, 1), (48, -90), (44, -200), (36, -284), (16, -306, 1)])
-    return Part(pid, unary_union([g.buffer(0) for g in keep] + [body]).buffer(4).buffer(-4), fill=INK, stroke=0)
+def plain_silhouette(pid="person"):
+    """Standing, side view, arms and legs clear of the body, with no clothing to read."""
+    top = [p.shape for p in steering(SHELL) if p.id.startswith("head") or p.id.startswith("hair") or p.id.startswith("face")]
+    neck = rect(-12, -318, 26, 30)
+    body = blob([(-14, -304, 1), (-38, -286), (-36, -220), (-32, -140, 1), (32, -140, 1), (34, -220), (32, -286), (14, -304, 1)])
+    legs = [limb([(-14, -150), (-20, -78), (-24, -12)], 36, 26), limb([(14, -150), (22, -78), (24, -12)], 36, 26)]
+    feet = [ellipse(-15, -7, 23, 8), ellipse(34, -7, 23, 8)]
+    arms = [limb([(-22, -276), (-58, -216), (-60, -152)], 28, 20), limb([(18, -276), (54, -220), (70, -162)], 28, 20)]
+    return Part(pid, unary_union([g.buffer(0) for g in top] + [neck, body] + legs + feet + arms), fill=INK, stroke=0)
 
 
 def back_silhouette(pid="person"):
