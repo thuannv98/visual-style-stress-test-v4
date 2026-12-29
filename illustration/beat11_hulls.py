@@ -60,17 +60,3 @@ def sea(level=WATER):
     return [Part("sea", r, stroke=0, details=[(hatch(r, 34), DETAIL, INDIGO)]), Part("surface", rect(-20, level - 30, 1, 1), stroke=0, details=[(surf, OUTLINE, INDIGO, "free")])]
 
 
-if __name__ == "__main__":
-    food, pig, plant = cargo()
-    # the outrigger canoe alone, drawn larger; lines keep their width
-    near = lambda parts: place(parts, 960 - 565 * CLOSE, CLOSE_WATER - WATER * CLOSE, CLOSE)
-    write_layers("beats/beat11", {
-        "sea_near": sea(CLOSE_WATER), "hull_near": near(hull(A, "hull_a")),
-        "float_new_near": near(float_arm(RED)), "float_near": near(float_arm(OCHRE)),
-        "sea": sea(), "hulls": hull(A, "hull_a") + hull(B1, "hull_b1"),
-        "float_new": float_arm(RED), "float": float_arm(OCHRE),
-        "hull2_new": hull(B2, "hull_b2", RED), "hull2": hull(B2, "hull_b2"),
-        "deck_new": deck(RED),
-        "person": place([crew.standing_silhouette()], 1712, RIM - 54, 1.72 * M / 400, flip=True),
-        "food": food, "pig": pig, "plant": plant,
-    })

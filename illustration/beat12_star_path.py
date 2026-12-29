@@ -5,6 +5,7 @@ from shapely import affinity
 from shapely.ops import substring, unary_union
 
 import crew
+from canoe import sailing_above, sailing_side
 from beat11_hulls import B1, B2, RIM, deck, hull
 from svgkit import (DETAIL, H, INDIGO, INDIGO_L, INK, INK_L, OCHRE, OCHRE_L, OUTLINE, PAPER, RED, SHELL, W,
                     Part, blob, curve, ellipse, hatch, limb, line, place, poly, rect, write_layers)
@@ -66,43 +67,16 @@ def water_over(level, x0, x1):
 
 
 # ---------- beat 13 ----------
-SWELL, LONG, AMP = 660, 960, 32
-
-
-def swell(y=SWELL, amp=AMP):
-    return [(x, y + amp * math.cos(2 * math.pi * x / LONG)) for x in range(-2 * LONG, W + 2 * LONG + 1, 16)]
+LONG = 960
 
 
 def swell_sea():
-    top = swell()
-    sea = poly(top + [(W + 2 * LONG, H + 60), (-2 * LONG, H + 60)])
-    # movement under the surface dies away with depth
-    under = [(line(*swell(SWELL + d, AMP * a)), DETAIL, INDIGO_L) for d, a in ((90, .72), (180, .5), (270, .34), (360, .22))]
-    return [Part("swell_sea", sea, fill=INDIGO, stroke=0, details=under + [(line(*top), OUTLINE, INK, "free")])]
-
-
-def swell_focal():
-    return [Part("swell_line", rect(0, 0, 1, 1), stroke=0, details=[(line(*swell()), OUTLINE, RED, "free")])]
-
-
-HULL_SIDE = [(-330, -96, 1), (-240, -44), (-120, -34), (120, -34), (240, -44), (330, -96, 1), (262, 18), (120, 52), (-120, 52), (-262, 18)]
-
-
-def small_canoe(cx=960, y=SWELL, sail=True):
-    """A plain voyaging canoe from the side, waterline at y. Not a particular vessel."""
-    p = lambda a, b, *c: (cx + a, y + b, *c)
-    # the second hull shows past the first
-    twin = [Part("far_hull", blob([p(a + 46, b - 26, *c) for a, b, *c in HULL_SIDE]), fill=OCHRE_L)]
-    body = blob([p(*q) for q in HULL_SIDE])
-    out = twin
-    if sail:
-        foot, top = p(70, -40), p(96, -470)
-        edge = curve([foot, p(-90, -170), p(-170, -330), p(-196, -480)])
-        out += [Part("sail", poly(edge + curve([p(-196, -480), p(-60, -400), top])), fill=OCHRE_L, details=[(line(foot, p(-70, -404)), DETAIL, INK), (line(foot, p(20, -430)), DETAIL, INK)]),
-                Part("boom", limb(edge[::14] + [edge[-1]], 15), fill=OCHRE, stroke=DETAIL), Part("mast", limb([foot, top], 17), fill=OCHRE, stroke=DETAIL)]
-    out += [Part("sweep", limb([p(-400, 70), p(-128, -128)], 14), fill=OCHRE_L, stroke=DETAIL)]
-    out += place([crew.steering_silhouette()], *p(-196, -40)[:2], 190 / 400)
-    return out + [Part("hull", body, fill=OCHRE, details=[(line(p(-300, -70), p(-120, -8), p(120, -8), p(300, -70), smooth=True), DETAIL, INK)])]
+    """Long level swells seen from above the canoe, with a far horizon. All repeat every LONG pixels."""
+    crest = lambda y, a: line(*[(x, y + a * math.cos(2 * math.pi * (x - 960) / LONG)) for x in range(-LONG, W + LONG + 1, 20)], smooth=True)
+    top = crest(430, 8)
+    sea = Part("swell_sea", poly(list(top.coords) + [(W + LONG, H + 400), (-LONG, H + 400)]), fill=INDIGO,
+               details=[(crest(y, a), DETAIL, INDIGO_L) for y, a in ((505, 14), (600, 20), (720, 26), (860, 32), (1000, 38))])
+    return [sea], [Part("swell_line", rect(0, 0, 1, 1), stroke=0, details=[(crest(720, 26), OUTLINE, RED, "free")])]
 
 
 def cloud(x, y, k, pid, fill):
@@ -136,7 +110,7 @@ def curved_sea():
     return [Part("sea", region, fill=PAPER, stroke=0, details=[(hatch(region, 34), DETAIL, INDIGO), (line(*top), OUTLINE, INDIGO, "free")])]
 
 
-ISLE, EYE = 1600, (262, 772)          # the steersman's eye
+ISLE, EYE = 1600, (203, 765)          # the steersman's eye
 
 
 def sight_line(x):
@@ -175,7 +149,7 @@ def flock(right):
 
 def watcher():
     x = 400
-    return affine(small_canoe(x, sea_level(x)), .62, (x, sea_level(x)), math.degrees(math.atan((sea_level(x + 5) - sea_level(x - 5)) / 10)))
+    return affine(sailing_side(x, sea_level(x), 52), 1, (x, sea_level(x)), math.degrees(math.atan((sea_level(x + 5) - sea_level(x - 5)) / 10)))
 
 
 def affine(parts, k, at, turn):
@@ -188,7 +162,7 @@ if __name__ == "__main__":
         "sky": night(((120, 90), (330, 210), (520, 80), (690, 300), (800, 130), (210, 420), (1700, 120), (1610, 480), (1420, 300))),
         "track": [track], "star": [star(*RISE, 30, SHELL)], "star_lit": [star(*RISE, 44, RED)], "sea": star_sea(),
         "canoe": canoe_from_behind(), "water": water_over(930, 620, 1380)}, pad={"star": 0})
-    write_layers("beats/beat13", {"sky": night(((140, 110), (330, 250), (520, 90), (690, 210), (860, 60), (960, 40), (1180, 100), (1340, 260), (1500, 80), (1660, 220), (1820, 120))), "clouds_left": cloud_bank()[0], "clouds_right": cloud_bank()[1], "canoe": small_canoe(), "sea": swell_sea(), "swell": swell_focal()},
+    write_layers("beats/beat13", {"sky": night(((140, 110), (330, 250), (520, 90), (690, 210), (860, 60), (960, 40), (1180, 100), (1340, 260), (1500, 80), (1660, 220), (1820, 120))), "clouds_left": cloud_bank()[0], "clouds_right": cloud_bank()[1], "canoe": sailing_above(960, 740), "sea": swell_sea()[0], "swell": swell_sea()[1]},
                  pad={"clouds_left": 1100, "clouds_right": 1100, "canoe": 120, "sea": 960, "swell": 960})
     # from the steersman's eye, over the curve of the sea, to the cloud
     end = (ISLE - 30, sight_line(ISLE) - 96)

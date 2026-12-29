@@ -1,22 +1,23 @@
 [
   { "id": "Beat11", "duration_sec": 15, "layers": [
-    {"svg": "beats/beat11/sea_near", "out": 7.5},
-    {"svg": "beats/beat11/hull_near", "in": 0.3, "out": 7.5},
-    {"svg": "beats/beat11/float_new_near", "in": 2.2, "out": 7.5},
-    {"svg": "beats/beat11/sea", "in": 7.4},
-    {"svg": "beats/beat11/hulls", "in": 7.4},
-    {"svg": "beats/beat11/float", "in": 7.4},
-    {"svg": "beats/beat11/hull2_new", "in": 8.2, "out": 10.2},
-    {"svg": "beats/beat11/hull2", "in": 10.0},
-    {"svg": "beats/beat11/deck_new", "in": 9.0},
-    {"svg": "beats/beat11/person", "in": 10.6},
-    {"svg": "beats/beat11/food", "in": 12.0},
-    {"svg": "beats/beat11/pig", "in": 12.7},
-    {"svg": "beats/beat11/plant", "in": 13.4}
+    {"svg": "beats/beat11/sea"},
+    {"svg": "beats/beat11/hull_p0", "cels": {"order": ["beats/beat11/hull_p0", "beats/beat11/hull_p4", "beats/beat11/hull_p7", "beats/beat11/hull_p9", "beats/beat11/hull_p10", "beats/beat11/hull_p10", "beats/beat11/hull_p8", "beats/beat11/hull_p5", "beats/beat11/hull_p2", "beats/beat11/hull_m2", "beats/beat11/hull_m5", "beats/beat11/hull_m8", "beats/beat11/hull_m10", "beats/beat11/hull_m10", "beats/beat11/hull_m9", "beats/beat11/hull_m7", "beats/beat11/hull_m4", "beats/beat11/hull_p0", "beats/beat11/hull_p4", "beats/beat11/hull_p7", "beats/beat11/hull_p9", "beats/beat11/hull_p10", "beats/beat11/hull_p10", "beats/beat11/hull_p8", "beats/beat11/hull_p5", "beats/beat11/hull_p2", "beats/beat11/hull_m2", "beats/beat11/hull_m4", "beats/beat11/hull_m6", "beats/beat11/hull_m7", "beats/beat11/hull_m7", "beats/beat11/hull_m6", "beats/beat11/hull_m3", "beats/beat11/hull_m2", "beats/beat11/hull_p0", "beats/beat11/hull_p1", "beats/beat11/hull_p2", "beats/beat11/hull_p3", "beats/beat11/hull_p3", "beats/beat11/hull_p2", "beats/beat11/hull_p2", "beats/beat11/hull_p1", "beats/beat11/hull_p0", "beats/beat11/hull_p0", "beats/beat11/hull_p0", "beats/beat11/hull_p0", "beats/beat11/hull_p0"], "start": 0}, "pad": 40, "bob": {"dy": 5, "period": 5, "phase": 0}, "out": 7.5},
+    {"svg": "beats/beat11/poles_p10", "cels": {"order": ["beats/beat11/poles_p10", "beats/beat11/poles_p8", "beats/beat11/poles_p5", "beats/beat11/poles_p2", "beats/beat11/poles_m2", "beats/beat11/poles_m4", "beats/beat11/poles_m6", "beats/beat11/poles_m7", "beats/beat11/poles_m7", "beats/beat11/poles_m6", "beats/beat11/poles_m3"], "start": 2.2}, "pad": 40, "bob": {"dy": 5, "period": 5, "phase": 0}, "in": 2.2, "out": 3.3},
+    {"svg": "beats/beat11/float_m3", "cels": {"order": ["beats/beat11/float_m3", "beats/beat11/float_m2", "beats/beat11/float_p0", "beats/beat11/float_p1", "beats/beat11/float_p2", "beats/beat11/float_p3", "beats/beat11/float_p3", "beats/beat11/float_p2", "beats/beat11/float_p2", "beats/beat11/float_p1", "beats/beat11/float_p0", "beats/beat11/float_p0", "beats/beat11/float_p0", "beats/beat11/float_p0", "beats/beat11/float_p0"], "start": 3.2}, "pad": 40, "bob": {"dy": 5, "period": 5, "phase": 0}, "in": 3.2, "out": 7.5},
+    {"svg": "beats/beat11/outrigger", "pad": 40, "bob": {"dy": 4, "period": 5, "phase": 0}, "in": 7.4},
+    {"svg": "beats/beat11/far", "pad": 40, "bob": {"dy": 4, "period": 5.6, "phase": 1.2}, "in": 9.1},
+    {"svg": "beats/beat11/far_new", "pad": 40, "bob": {"dy": 4, "period": 5.6, "phase": 1.2}, "in": 8.2, "out": 9.4},
+    {"svg": "beats/beat11/near", "pad": 40, "bob": {"dy": 4, "period": 5.6, "phase": 1.2}, "in": 7.4},
+    {"svg": "beats/beat11/beams", "pad": 40, "bob": {"dy": 4, "period": 5.6, "phase": 1.2}, "in": 9.0},
+    {"svg": "beats/beat11/deck", "pad": 40, "bob": {"dy": 4, "period": 5.6, "phase": 1.2}, "in": 9.4},
+    {"svg": "beats/beat11/person", "pad": 40, "bob": {"dy": 4, "period": 5.6, "phase": 1.2}, "in": 10.6},
+    {"svg": "beats/beat11/food", "pad": 40, "bob": {"dy": 4, "period": 5.6, "phase": 1.2}, "in": 12.0},
+    {"svg": "beats/beat11/pig", "pad": 40, "bob": {"dy": 4, "period": 5.6, "phase": 1.2}, "in": 12.7},
+    {"svg": "beats/beat11/plant", "pad": 40, "bob": {"dy": 4, "period": 5.6, "phase": 1.2}, "in": 13.4}
   ], "labels": [
-    {"id": "outrigger_near", "text": "Outrigger canoe", "x": 745, "y": 930, "w": 430, "h": 76, "in": 4.9, "out": 7.4},
-    {"id": "outrigger", "text": "Outrigger canoe", "x": 330, "y": 930, "w": 430, "h": 76, "in": 7.5},
-    {"id": "double", "text": "Double canoe", "x": 1265, "y": 930, "w": 370, "h": 76, "in": 10.2}
+    {"id": "outrigger_near", "text": "Outrigger canoe", "x": 1330, "y": 850, "w": 430, "h": 76, "in": 4.9, "out": 7.4},
+    {"id": "outrigger", "text": "Outrigger canoe", "x": 255, "y": 880, "w": 430, "h": 76, "in": 7.5},
+    {"id": "double", "text": "Double canoe", "x": 1235, "y": 880, "w": 370, "h": 76, "in": 10.2}
   ] },
   { "id": "Beat16", "duration_sec": 19, "layers": [
     {"svg": "beats/beat16/sea_back"},
@@ -114,11 +115,11 @@
     {"svg": "beats/beat13/sky"},
     {"svg": "beats/beat13/clouds_left", "pad": 1100, "slide": {"from": [-1080, 0], "to": [0, 0], "start": 0.6, "end": 2.8, "ease": true}},
     {"svg": "beats/beat13/clouds_right", "pad": 1100, "slide": {"from": [1080, 0], "to": [0, 0], "start": 0.6, "end": 2.8, "ease": true}},
-    {"svg": "beats/beat13/canoe", "pad": 120, "bob": {"dy": 32, "rot": 6, "period": 6.4, "phase": -4.7124, "rotPhase": -6.2832, "origin": [960, 660]}},
     {"svg": "beats/beat13/sea", "pad": 960, "drift": {"perSec": 150, "every": 960}},
-    {"svg": "beats/beat13/swell", "in": 3.0, "pad": 960, "drift": {"perSec": 150, "every": 960}, "clip": [640, 0, 640, 1080]}
+    {"svg": "beats/beat13/swell", "in": 3.0, "pad": 960, "drift": {"perSec": 150, "every": 960}},
+    {"svg": "beats/beat13/canoe", "pad": 160, "bob": {"dy": 26, "rot": 2.5, "period": 6.4, "phase": 1.5708, "rotPhase": 0, "origin": [960, 740]}}
   ], "labels": [
-    {"id": "swell", "text": "Steady swell", "x": 775, "y": 900, "w": 370, "h": 76, "in": 3.4, "focal": true}
+    {"id": "swell", "text": "Steady swell", "x": 1340, "y": 930, "w": 370, "h": 76, "in": 3.4, "focal": true}
   ] },
   { "id": "Beat14", "duration_sec": 14, "layers": [
     {"svg": "beats/beat14/sun", "in": 0.4, "pad": 400, "slide": {"from": [700, 60], "to": [-560, 10], "start": 2.4, "end": 9.6}},

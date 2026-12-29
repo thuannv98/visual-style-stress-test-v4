@@ -34,6 +34,8 @@ export interface SceneLayer {
   in?: number;
   out?: number;
   fade?: number;
+  /** Drawings shown one after another, 10 a second, from this second. The last one stays. */
+  cels?: { order: string[]; start: number };
   /** Pixels drawn beyond the frame on every side, so a moving layer has no bare edge. */
   pad?: number;
   /** Slow rise and fall with the swell. */
@@ -120,6 +122,8 @@ export const IllustrationScene: React.FC<SceneProps> = ({ scene, tokens }) => {
       {scene.map?.behind && map}
       {(scene.layers ?? [{ svg: scene.svg! }]).map((l) => {
         const opacity = shown(l);
+        const cel = l.cels && Math.floor((sec - l.cels.start) * 10 + 1e-6);
+        const src = l.cels ? l.cels.order[Math.max(0, Math.min(l.cels.order.length - 1, cel!))] : l.svg;
         // the edge strips below would travel with a moving layer, so only still layers get them
         const still = !l.bob && !l.drift && !l.slide;
         const art = place(l.pad);
@@ -131,10 +135,10 @@ export const IllustrationScene: React.FC<SceneProps> = ({ scene, tokens }) => {
             {/* The shifted colour block would leave a bare 4 px strip at the left and top edges. */}
             {still &&
               ["inset(0 calc(100% - 8px) 0 0)", "inset(0 0 calc(100% - 8px) 0)"].map((clipPath) => (
-                <Img key={clipPath} src={staticFile(`${l.svg}_fill.svg`)} style={{ ...art, clipPath }} />
+                <Img key={clipPath} src={staticFile(`${src}_fill.svg`)} style={{ ...art, clipPath }} />
               ))}
-            <Img src={staticFile(`${l.svg}_fill.svg`)} style={{ ...art, transform: `translate(${wb.offset_x}px, ${wb.offset_y}px)` }} />
-            <Img src={staticFile(`${l.svg}_line.svg`)} style={art} />
+            <Img src={staticFile(`${src}_fill.svg`)} style={{ ...art, transform: `translate(${wb.offset_x}px, ${wb.offset_y}px)` }} />
+            <Img src={staticFile(`${src}_line.svg`)} style={art} />
           </div>
           </div>
         );

@@ -12,9 +12,10 @@ def boat():
     hull = blob([(40, 508, 1), (170, 592), (400, 634), (1520, 634), (1750, 592), (1880, 508, 1), (1786, 726), (1600, 862), (1240, 898), (680, 898), (320, 862), (134, 726)])
     zig = [(330, 640), (346, 700), (322, 764), (352, 826), (560, 846), (760, 838), (980, 850), (1200, 838), (1400, 848), (1570, 826), (1590, 764), (1566, 700), (1586, 640)]
     hold = poly(zig)
-    # the second hull shows past the first
-    twin = Part("far_hull", affinity.translate(hull, 0, -40).union(affinity.translate(hull, 22, -40)), fill=OCHRE_L)
-    return [twin, Part("hull", hull, fill=OCHRE), Part("hold", hold, fill=SHELL, details=[(line((x, 640), (x, 850)), DETAIL, INK) for x in (760, 1170)]),
+    # the second hull stands behind the deck, with the poles that join the two
+    twin = [Part("far_hull", affinity.translate(hull, 0, -104), fill=OCHRE_L)]
+    twin += [Part(f"pole_{i}", rect(x, 520, 26, 96), fill=OCHRE, stroke=DETAIL) for i, x in enumerate((330, 640, 1000, 1610))]
+    return twin + [Part("hull", hull, fill=OCHRE), Part("hold", hold, fill=SHELL, details=[(line((x, 640), (x, 850)), DETAIL, INK) for x in (760, 1170)]),
             Part("deck", rect(250, DECK, 1420, 34), fill=OCHRE_L, details=[(line((x, DECK), (x, DECK + 34)), DETAIL, INK) for x in range(330, 1660, 88)])]
 
 

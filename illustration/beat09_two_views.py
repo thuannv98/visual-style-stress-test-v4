@@ -2,7 +2,7 @@
 from shapely import affinity
 
 import crew
-from beat12_star_path import affine, small_canoe
+from canoe import sailing_side
 from svgkit import (DETAIL, H, INDIGO, INK, OCHRE, OCHRE_L, OUTLINE, PAPER, SHELL, W, Part, blob, ellipse, hatch, limb, line, place, poly, rect, unary_union, write_layers)
 
 SEA = 760
@@ -40,7 +40,7 @@ def village(x0):
 
 
 def boat(x, y, k, pid):
-    return [p.moved(lambda g: g) for p in place(affine(small_canoe(0, 0), k, (0, 0), 0), x, y, 1, prefix=pid)]
+    return [p.moved(lambda g: g) for p in place(sailing_side(0, 0, 76 * k, ropes=False, tips=False), x, y, 1, prefix=pid)]
 
 
 def bubble(x, y, pid):

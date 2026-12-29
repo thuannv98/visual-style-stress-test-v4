@@ -67,14 +67,14 @@ def main(script, out):
     work.mkdir(exist_ok=True)
     (work / "list.txt").write_text("".join(f"file '{f}'\n" for f in clips))
     mark = lambda s: [(0, t, "Draft", s)]
-    (work / "silent.ass").write_text(ass(mark("DRAFT 2"), 1080), encoding="utf-8")
-    (work / "review.ass").write_text(ass(mark("DRAFT 2 for review. Subtitle timing is estimated.") + tags + words, 1080 + STRIP), encoding="utf-8")
+    (work / "silent.ass").write_text(ass(mark("DRAFT 3"), 1080), encoding="utf-8")
+    (work / "review.ass").write_text(ass(mark("DRAFT 3 for review. Subtitle timing is estimated.") + tags + words, 1080 + STRIP), encoding="utf-8")
     (out / "narration-estimated.srt").write_text("\n".join(f"{i}\n{srt(a)} --> {srt(b)}\n{x}\n" for i, (a, b, _, x) in enumerate(words, 1)), encoding="utf-8")
     src = ["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", str(work / "list.txt")]
     enc = ["-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p", "-movflags", "+faststart"]
     rng = "scale=in_range=full:out_range=tv"
-    jobs = [subprocess.Popen(src + ["-vf", f"{rng},ass={work}/silent.ass", *enc, str(out / "DRAFT2-video-silent.mp4")]),
-            subprocess.Popen(src + ["-vf", f"{rng},pad=1920:{1080 + STRIP}:0:0:color=0xEFE6D2,ass={work}/review.ass", *enc, str(out / "DRAFT2-video-review-subtitles.mp4")])]
+    jobs = [subprocess.Popen(src + ["-vf", f"{rng},ass={work}/silent.ass", *enc, str(out / "DRAFT3-video-silent.mp4")]),
+            subprocess.Popen(src + ["-vf", f"{rng},pad=1920:{1080 + STRIP}:0:0:color=0xEFE6D2,ass={work}/review.ass", *enc, str(out / "DRAFT3-video-review-subtitles.mp4")])]
     sys.exit(max(j.wait() for j in jobs))
 
 

@@ -26,7 +26,7 @@
 6. **Cảnh 14 cong hơn Trái Đất thật rất nhiều**, để thấy vì sao đảo còn khuất. Đây là sơ đồ, không theo tỷ lệ.
 7. **Cảnh 15 không theo tỷ lệ:** cây và vật nuôi phóng to để đọc được. Dáng thuyền, chòi và cách xếp hàng là tự dựng.
 8. **Cảnh 12:** bốn ngôi sao và quỹ đạo (nghiêng 15°) chỉ là ví dụ, không phải sao có tên. Đảo vẽ nét đứt vì còn khuất.
-9. Cảnh 11 dùng hai cỡ hình, nối bằng cắt thẳng ở giây 7,4.
+9. **Cảnh 11** nhìn từ trên xuống, dùng hai cỡ hình, nối bằng cắt thẳng ở giây 7,4. Chưa có nguồn: chiều dài phao, khoảng cách phao, số thanh ngang (2 và 5). Độ nghiêng của thân khi chưa có phao là phóng đại.
 10. **Cảnh 5** phóng gấp 2 lần trong 1,3 giây. Đây là cú zoom nhấn có chủ đích, vượt giới hạn tốc độ máy.
 11. **Cảnh 6:** cây có 84 lá và hình dạng do máy sinh ngẫu nhiên. Không phải cây đã công bố, không đủ 400 ngôn ngữ. Có nhãn "Simplified tree" trên hình.
 12. **Cảnh 9:** mỗi bên có ba bóng người nhỏ và nhiều thuyền, vượt mức ba nhân vật chính. Nhà, thuyền là hình chung.
@@ -42,3 +42,6 @@
 22. **Cảnh 23:** độ sâu lớp đất là sơ đồ. Số hạt không phải số liệu. Chưa có người đối chiếu bảng số liệu cây trồng. Đậu xanh vẽ màu chàm vì bảng màu không có xanh lá. Hai cột có tên ngay từ khung đầu. Câu cuối dùng hai đường bằng nhau từ châu Phi và châu Á gặp ở Madagascar: đường nói về nguồn gốc, không phải tuyến đi hay tỷ lệ. Có thêm hai nhãn "Africa" và "Asia" ngoài danh sách của kịch bản.
 23. **Cảnh 8** mở bằng khung cuối cảnh 7, nên trong 1,6 giây đầu có nhãn và hình của cảnh 7 đang mờ đi.
 24. **Cảnh 26:** có bốn nhãn từ (lima xuất hiện hai lần), vượt mức ba nhãn chính, vì lời kể nêu bốn nơi. Bàn tay che New Guinea và một phần Thái Bình Dương.
+25. **Cảnh 13:** thuyền nhìn từ trên xuống nhưng chân trời nhìn ngang, nên phối cảnh không thật. Chấp nhận để thấy rõ hai thân là một thuyền. Mây che gần hết trời mà mặt biển không tối đi.
+26. **Buồm và dây (cảnh 4, 9, 13, 14, 18, 27):** cột đứng, sào thẳng buộc dọc cột, cần cong, dây néo và một dây lèo có nguồn (hokulea.com). Chưa có nguồn: độ cao cột so với sào, số chỗ buộc, chỗ dây lèo bắt vào thuyền. Cảnh 9 và 27 bỏ dây vì hình quá nhỏ. Cảnh 18 không vẽ dây néo trước vì mũi thuyền ngoài khung.
+27. **Cảnh 12** vẫn nhìn từ đuôi thuyền và không vẽ buồm, nên buồm xuất hiện đột ngột ở cảnh 13.

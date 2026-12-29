@@ -11,7 +11,7 @@ from shapely.geometry import MultiPoint, Polygon
 from shapely.ops import unary_union
 
 import crew
-from svgkit import DETAIL, INK, INK_L, OCHRE, OCHRE_L, OUTLINE, RED, SHELL, Part, curve, limb, line, place, poly, rect
+from svgkit import DETAIL, INK, INK_L, OCHRE, OCHRE_L, OUTLINE, SHELL, Part, curve, limb, line, place, poly, rect
 
 
 class View:
@@ -122,7 +122,7 @@ def standing(v, x, y, z, parts, tall, unit=400, flip=False, prefix=""):
 
 # ---------- the sailing canoe, from the side ----------
 
-def rig(v, z, sheet=(-4.2, -1.35, .9)):
+def rig(v, z, sheet=(-4.2, -1.35, .9), ropes=True):
     """Sail point down. A standing mast; the straight spar tied up along it; a curved boom on the other side.
 
     Forestay and shrouds hold the mast. One sheet runs from the boom to the stern.
@@ -151,6 +151,9 @@ def rig(v, z, sheet=(-4.2, -1.35, .9)):
     stern = v(*sheet)
     mid = boom[int(len(boom) * .66)]
     front = [free("sheet", line(mid, stern), line(head, v(1.95, -1.35, .6)), line(head, v(4.4, -1.35, 1.0))), Part("tack", limb([v(.5, 0, z + .16), v(1.1, 0, z + .16)], .2 * v.s), fill=SHELL, stroke=DETAIL)]
+    if not ropes:                              # drawn very small, cords would clot into black
+        cloth[0].details = cloth[0].details[1:2]
+        return cloth + poles
     return back + cloth + poles + ties + front
 
 
@@ -166,15 +169,10 @@ def sailing_above(cx, cy, scale=122):
     deck = slab(v, -3.75, 3.3, -.82, .82, z, .1, "deck", OCHRE_L)
     sweep = [tube(v, (-6.1, 0, -.1), (-2.85, 0, z + 1.12), .13, "sweep", OCHRE_L, DETAIL)]
     man = standing(v, -3.35, 0, z, [crew.steering_silhouette()], 2.1)
-    # red: the water piled up along both hulls where the swell lifts them
-    lift = []
-    for h, pid in ((far, "lift_far"), (near, "lift_near")):
-        b = h.body(v)
-        lift.append(Part(pid, affinity.translate(affinity.scale(b, .86, .86), 0, 34).difference(b.buffer(3)), fill=RED, stroke=0))
-    return lift + far.parts(v, "far_hull") + near.parts(v, "near_hull") + beams + ties + deck + rig(v, z, (-3.0, -1.35, .62)) + sweep + man
+    return far.parts(v, "far_hull") + near.parts(v, "near_hull") + beams + ties + deck + rig(v, z, (-3.0, -1.35, .62)) + sweep + man
 
 
-def sailing_side(cx, water, scale=70):
+def sailing_side(cx, water, scale=70, ropes=True, tips=True):
     """The same canoe from the side. The far hull shows only as two tips, so it counts as one boat."""
     v = View(cx, water, scale, turn=0, tilt=7)
     v.c = (cx, water - 1.35 * v.se * scale)
@@ -185,4 +183,4 @@ def sailing_side(cx, water, scale=70):
     deck = [Part("deck", rect(x0, y0, x1 - x0, y1 - y0), fill=OCHRE_L, stroke=DETAIL)]
     sweep = [tube(v, (-6.0, 0, -.6), (-2.85, 0, z + 1.35), .15, "sweep", OCHRE_L, DETAIL)]
     man = standing(v, -3.3, 0, z, [crew.steering_silhouette()], 2.4)
-    return [Part("far_hull", far.body(v), fill=OCHRE_L)] + sweep + [Part("near_hull", near.body(v), fill=OCHRE)] + deck + rig(v, z, (-2.25, -.95, z)) + man
+    return ([Part("far_hull", far.body(v), fill=OCHRE_L)] if tips else []) + sweep + [Part("near_hull", near.body(v), fill=OCHRE)] + deck + rig(v, z, (-2.25, -.95, z), ropes) + man

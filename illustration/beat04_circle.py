@@ -1,7 +1,7 @@
 """Beat 4: the sea as seen from a canoe, a flat disc with nothing on it."""
 import math
 
-from beat12_star_path import affine, small_canoe
+from canoe import sailing_side
 from svgkit import (DETAIL, INDIGO, INDIGO_L, INK, OUTLINE, PAPER, RED, Part, ellipse, hatch, line, poly, rect, unary_union, write_layers)
 
 CX, CY, RX, RY, THICK = 960, 640, 780, 200, 150
@@ -27,9 +27,9 @@ if __name__ == "__main__":
     end = CX + int(RX * math.sqrt(1 - (40 / RY) ** 2))
     cross = end - 52
     stop = unary_union([line((cross - 22, CY + 18), (cross + 22, CY + 62)), line((cross - 22, CY + 62), (cross + 22, CY + 18))])
-    boat = affine(small_canoe(CX, CY + 40), .62, (CX, CY + 40), 0)
+    boat = sailing_side(CX, CY + 40, 50)
     for p in boat:
-        if p.id == "hull":
+        if p.id == "near_hull":
             p.fill = RED
     water = poly([(700, CY + 46), (1220, CY + 46), (1220, CY + 110), (700, CY + 110)])
     front = [Part("near_water", water, fill=PAPER, stroke=0, details=[(hatch(ellipse(CX, CY, RX, RY), 34).intersection(water), DETAIL, INDIGO)])]

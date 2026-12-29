@@ -1,14 +1,15 @@
-"""Beat 11: whole canoes seen from above at an angle. Stills for approval.
+"""Beat 11: whole canoes seen from above at an angle. 
 
 Left, one narrow hull and its float. Right, two equal hulls under one deck. Neither is shown as
 coming first. The part being added is red.
 """
+import json
 import math
 
 import cargo as goods
 import crew
 from canoe import Hull, View, float_and_poles, lashing, slab, standing, tube
-from svgkit import DETAIL, H, INDIGO, INDIGO_L, OCHRE, OCHRE_L, RED, W, Part, hatch, line, poly, rect, write_layers
+from svgkit import DETAIL, H, INDIGO, OCHRE, OCHRE_L, RED, W, Part, hatch, rect, write_layers
 
 LONE = Hull(8.4, .78)
 OUT = -2.35                                         # the float's distance from the hull's middle line
@@ -41,27 +42,36 @@ def load(v):
             + standing(v, 2.3, .05, z, [crew.standing_silhouette()], 1.72, flip=True, prefix="crew_"))
 
 
-if __name__ == "__main__":
-    big = View(960, 560, 190)
-    left, right = View(455, 480, 98), View(1400, 480, 102)
-    write_layers("studies/beat11_1", {"sea": sea(), "hull": LONE.parts(big, "hull")})
-    hull, arm = outrigger(big)
-    write_layers("studies/beat11_2", {"sea": sea(), "hull": hull, "float": outrigger(big, RED)[1]})
-    hulls, beams, deck = double(right)
-    hull, arm = outrigger(left)
-    write_layers("studies/beat11_3", {"sea": sea(), "outrigger": hull + arm, "hulls": hulls, "beams": beams, "deck": double(right, RED)[2], "load": load(right)})
+# ---------- the rocking hull ----------
+POLES, FLOAT, STEADY = 2.2, 3.2, 4.6             # seconds: poles reach out, float is tied on, canoe is steady
 
-    from beat12_star_path import cloud_bank, night, sea_level
-    from canoe import sailing_above, sailing_side
-    from shapely import affinity
-    banks = cloud_bank()
-    crest = lambda y, a, x0=-960, x1=W + 960: [(x, y + a * math.sin((x - 960) / 960 * math.pi * 2 + math.pi / 2)) for x in range(x0, x1 + 1, 40)]
-    top = line(*crest(430, 8), smooth=True)
-    bands = [(line(*crest(y, a), smooth=True), DETAIL, INDIGO_L) for y, a in ((505, 14), (600, 20), (860, 32), (1000, 38))]
-    lift = line(*crest(720, 26), smooth=True)
-    night_sea = Part("sea", poly(list(top.coords) + [(W + 960, H + 400), (-960, H + 400)]), fill=INDIGO, details=bands + [(lift, DETAIL, INDIGO_L)])
-    write_layers("studies/beat13", {"sky": night(()), "clouds": banks[0] + banks[1], "sea": [night_sea], "canoe": sailing_above(960, 740)}, pad={"canoe": 120, "sea": 960})
-    x = 420
-    slope = math.degrees(math.atan((sea_level(x + 5) - sea_level(x - 5)) / 10))
-    at = (x, sea_level(x))
-    write_layers("studies/beat14", {"canoe": [p.moved(lambda g: affinity.rotate(g, slope, origin=at)) for p in sailing_side(*at, 52)]})
+
+def lean(t):
+    """Degrees the hull leans at t seconds. Wide on its own, then the float stops it."""
+    size = 10 if t < POLES else 10 - 4 * (t - POLES) / (FLOAT - POLES) if t < FLOAT else max(0, 5 * (1 - (t - FLOAT) / (STEADY - FLOAT)))
+    return round(size * math.sin(2 * math.pi * t / 1.7))
+
+
+if __name__ == "__main__":
+    big = lambda roll: View(960, 560, 190, roll=roll)
+    left, right = View(455, 480, 98), View(1400, 480, 102)
+    name = lambda a: f"m{-a}" if a < 0 else f"p{a}"
+    turns = {k: [lean(i / 10) for i in range(a, b)] for k, (a, b) in {"hull": (0, 47), "poles": (22, 33), "float": (32, 47)}.items()}
+    layers = {"sea": sea()}
+    for a in set(turns["hull"]):
+        layers["hull_" + name(a)] = LONE.parts(big(a), "hull")
+    for a in set(turns["poles"]):
+        layers["poles_" + name(a)] = [p for p in float_and_poles(big(a), LONE, OUT, 5.2, RED) if "float" not in p.id]
+    for a in set(turns["float"]):
+        layers["float_" + name(a)] = float_and_poles(big(a), LONE, OUT, 5.2, RED)
+    hull, arm = outrigger(left)
+    hulls, beams, deck = double(right, RED)
+    red_hull = TWINS[1].parts(right, "far_hull", RED)
+    far = [p for p in hulls if p.id.startswith("far")]
+    near = [p for p in hulls if p.id.startswith("near")]
+    goods_ = load(right)
+    pick = lambda k: [p for p in goods_ if p.id.startswith(k)]
+    layers |= {"outrigger": hull + arm, "far": far, "far_new": red_hull, "near": near, "beams": beams, "deck": deck,
+               "person": pick("crew_"), "food": pick("basket_"), "pig": pick("pig_"), "plant": pick("shoot_")}
+    write_layers("beats/beat11", layers, pad={k: 40 for k in layers if k != "sea"})
+    print(json.dumps({k: [f"beats/beat11/{k}_{name(a)}" for a in v] for k, v in turns.items()}))

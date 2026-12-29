@@ -17,7 +17,6 @@ import beat26 from "../data/beat26.json";
 import beat10 from "../data/beat10.json";
 import beat24 from "../data/beat24.json";
 import beats from "../data/beats.json";
-import studies from "../data/studies.json";
 import scenes from "../data/scenes.json";
 
 // Maps that an illustrated scene can show part-way through, by file name.
@@ -90,7 +89,7 @@ export const Root = () => {
         height={tokens.canvas.viewportHeight}
         defaultProps={{ mapData: beat10 as unknown as MapData, tokens: tokens as unknown as StyleTokens, probe: false }}
       />
-      {([...scenes, ...beats, ...studies] as unknown as SceneData[]).map(withMap).map((scene) => (
+      {([...scenes, ...beats] as unknown as SceneData[]).map(withMap).map((scene) => (
         <Composition
           key={scene.id}
           id={scene.id}

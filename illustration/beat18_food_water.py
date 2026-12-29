@@ -8,7 +8,7 @@ DECK, WATER = 780, 900
 
 
 def boat():
-    twin = blob([(150, 640, 1), (250, 742), (460, 772), (1940, 772, 1), (1940, 960, 1), (520, 960), (290, 880)])
+    twin = blob([(158, 660, 1), (262, 756), (470, 790), (1940, 790, 1), (1940, 960, 1), (520, 960), (300, 890)])
     hull = blob([(120, 690, 1), (230, 790), (450, 818), (1940, 818, 1), (1940, 1010, 1), (520, 1010), (270, 930)])
     return [Part("far_hull", twin, fill=OCHRE_L), Part("hull", hull, fill=OCHRE, details=[(line((190, 790), (430, 862), (1940, 862), smooth=True), DETAIL, INK)]),
             Part("deck", rect(400, DECK, 1560, 34), fill=OCHRE_L, details=[(line((x, DECK), (x, DECK + 34)), DETAIL, INK) for x in range(480, 1930, 88)])]
@@ -18,10 +18,20 @@ FOOT = (800, 716)
 
 
 def sail():
+    """The sail of the voyaging canoe, close up: a standing mast, the straight spar lashed along it, a curved boom."""
     edge = curve([FOOT, (560, 560), (400, 330), (330, -60)])
-    s = poly(edge + [(900, -60)])
-    seams = [(line((FOOT[0] - 6, FOOT[1] - 30), (x, -60)), DETAIL, INK) for x in (470, 620, 760)]
-    return [Part("sail", s, fill=OCHRE_L, details=seams), Part("boom", limb(edge[::12] + [edge[-1]], 24), fill=OCHRE), Part("mast", limb([(812, DECK), (906, -60)], 26), fill=OCHRE)]
+    s = poly(edge + [(850, -60)])
+    seams = [(line((FOOT[0] - 6, FOOT[1] - 30), (x + 20, 330), (x, -60), smooth=True), DETAIL, INK) for x in (450, 590, 720)]
+    spar, mast = [FOOT, (850, -60)], [(872, DECK), (914, -60)]
+    at = lambda p, y: p[0][0] + (p[1][0] - p[0][0]) * (p[0][1] - y) / (p[0][1] - p[1][1])
+    out = [Part("shroud", rect(0, 0, 1, 1), stroke=0, details=[(line((914, -60), (948, DECK)), DETAIL, INK, "free")]),
+           Part("sail", s, fill=OCHRE_L, details=seams), Part("boom", limb(edge[::12] + [edge[-1]], 24), fill=OCHRE), Part("spar", limb(spar, 22), fill=OCHRE), Part("mast", limb(mast, 28), fill=OCHRE)]
+    for i, y in enumerate((70, 250, 430, 610)):
+        a, b = at(spar, y) - 17, at(mast, y) + 20
+        out.append(Part(f"tie_{i}", poly([(a, y - 20), (b, y - 20), (b, y + 20), (a, y + 20)]), fill=SHELL, stroke=DETAIL,
+                        details=[(line((a - 2, y + d + 4), (b + 2, y + d - 4)), DETAIL, INK) for d in (-10, 0, 10)]))
+    cords = unary_union([line((FOOT[0] + d, FOOT[1] + 6), (FOOT[0] + 4 + d, DECK)) for d in (-6, 6)] + [line((430, 372), (452, DECK))])
+    return out + [Part("tack", limb([(FOOT[0] - 22, FOOT[1]), (FOOT[0] + 26, FOOT[1])], 26), fill=SHELL, stroke=DETAIL), Part("cords", rect(0, 0, 1, 1), stroke=0, details=[(cords, DETAIL, INK, "free")])]
 
 
 def rain():
