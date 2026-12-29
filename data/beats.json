@@ -98,27 +98,34 @@
   { "id": "Beat12", "duration_sec": 19, "layers": [
     {"svg": "beats/beat12/sky"},
     {"svg": "beats/beat12/track", "in": 16.6},
-    {"svg": "beats/beat12/star", "in": 8.75, "slide": {"from": [-6, 24], "to": [175.6, -653.6], "start": 4.6, "end": 20}},
-    {"svg": "beats/beat12/star_lit", "in": 4.6, "out": 8.9, "slide": {"from": [-6, 24], "to": [175.6, -653.6], "start": 4.6, "end": 20}},
-    {"svg": "beats/beat12/star", "in": 12.45, "slide": {"from": [-6, 24], "to": [132.0, -490.8], "start": 8.3, "end": 20}},
-    {"svg": "beats/beat12/star_lit", "in": 8.3, "out": 12.6, "slide": {"from": [-6, 24], "to": [132.0, -490.8], "start": 8.3, "end": 20}},
-    {"svg": "beats/beat12/star", "in": 15.649999999999999, "slide": {"from": [-6, 24], "to": [88.3, -328.0], "start": 12.0, "end": 20}},
-    {"svg": "beats/beat12/star_lit", "in": 12.0, "out": 15.799999999999999, "slide": {"from": [-6, 24], "to": [88.3, -328.0], "start": 12.0, "end": 20}},
-    {"svg": "beats/beat12/star_lit", "in": 15.2, "slide": {"from": [-6, 24], "to": [50.6, -187.2], "start": 15.2, "end": 20}},
-    {"svg": "beats/beat12/sea"},
-    {"svg": "beats/beat12/canoe"},
-    {"svg": "beats/beat12/water"}
+    {"svg": "beats/beat12/star", "in": 8.75, "slide": {"from": [-6, 24], "to": [111.4, -415.8], "start": 4.6, "end": 20}},
+    {"svg": "beats/beat12/star_lit", "in": 4.6, "slide": {"from": [-6, 24], "to": [111.4, -415.8], "start": 4.6, "end": 20}, "out": 8.9},
+    {"svg": "beats/beat12/star", "in": 12.45, "slide": {"from": [-6, 24], "to": [84.6, -315.9], "start": 8.3, "end": 20}},
+    {"svg": "beats/beat12/star_lit", "in": 8.3, "slide": {"from": [-6, 24], "to": [84.6, -315.9], "start": 8.3, "end": 20}, "out": 12.6},
+    {"svg": "beats/beat12/star", "in": 15.65, "slide": {"from": [-6, 24], "to": [57.9, -216.0], "start": 12.0, "end": 20}},
+    {"svg": "beats/beat12/star_lit", "in": 12.0, "slide": {"from": [-6, 24], "to": [57.9, -216.0], "start": 12.0, "end": 20}, "out": 15.8},
+    {"svg": "beats/beat12/star_lit", "in": 15.2, "slide": {"from": [-6, 24], "to": [34.7, -129.6], "start": 15.2, "end": 20}},
+    {"svg": "beats/beat12/island"},
+    {"svg": "beats/beat12/sea", "pad": 960, "drift": {"perSec": 150, "every": 960}},
+    {"svg": "beats/beat12/canoe", "pad": 160, "bob": {"dy": 26, "rot": 2.5, "period": 6.4, "phase": 2.4216, "rotPhase": 0.8508, "origin": [830, 740]}}
   ], "labels": [
-    {"id": "path", "text": "Star path", "x": 1250, "y": 250, "w": 270, "h": 76, "in": 17.0, "focal": true}
+    {"id": "path", "text": "Star path", "x": 1210, "y": 150, "w": 270, "h": 76, "in": 17.0, "focal": true}
   ] },
   { "id": "Beat13", "duration_sec": 9, "layers": [
-    {"svg": "beats/beat13/sky"},
-    {"svg": "beats/beat13/clouds_left", "pad": 1100, "slide": {"from": [-1080, 0], "to": [0, 0], "start": 0.6, "end": 2.8, "ease": true}},
+    {"svg": "beats/beat12/sky"},
+    {"svg": "beats/beat12/track", "out": 2.6, "fade": 0.5},
+    {"svg": "beats/beat12/star", "slide": {"from": [103.8, -387.2], "to": [122.6, -457.4], "start": 0, "end": 2.6}, "out": 2.6, "fade": 0.5},
+    {"svg": "beats/beat12/star", "slide": {"from": [76.9, -286.8], "to": [95.7, -357.0], "start": 0, "end": 2.6}, "out": 2.601, "fade": 0.5},
+    {"svg": "beats/beat12/star", "slide": {"from": [49.9, -186.0], "to": [68.7, -256.2], "start": 0, "end": 2.6}, "out": 2.602, "fade": 0.5},
+    {"svg": "beats/beat12/star_lit", "slide": {"from": [26.2, -97.6], "to": [45.1, -167.8], "start": 0, "end": 2.6}, "out": 2.603, "fade": 0.5},
+    {"svg": "beats/beat12/island", "out": 2.6, "fade": 0.5},
+    {"svg": "beats/beat13/clouds_left", "pad": 1100, "slide": {"from": [-1200, 0], "to": [0, 0], "start": 0.6, "end": 2.8, "ease": true}},
     {"svg": "beats/beat13/clouds_right", "pad": 1100, "slide": {"from": [1080, 0], "to": [0, 0], "start": 0.6, "end": 2.8, "ease": true}},
-    {"svg": "beats/beat13/sea", "pad": 960, "drift": {"perSec": 150, "every": 960}},
-    {"svg": "beats/beat13/swell", "in": 3.0, "pad": 960, "drift": {"perSec": 150, "every": 960}},
-    {"svg": "beats/beat13/canoe", "pad": 160, "bob": {"dy": 26, "rot": 2.5, "period": 6.4, "phase": 1.5708, "rotPhase": 0, "origin": [960, 740]}}
+    {"svg": "beats/beat12/sea", "pad": 960, "drift": {"perSec": 150, "every": 960, "from": 930}},
+    {"svg": "beats/beat13/swell", "in": 3.0, "pad": 960, "drift": {"perSec": 150, "every": 960, "from": 930}},
+    {"svg": "beats/beat12/canoe", "pad": 160, "bob": {"dy": 26, "rot": 2.5, "period": 6.4, "phase": 2.2253, "rotPhase": 0.6545, "origin": [830, 740]}}
   ], "labels": [
+    {"id": "path", "text": "Star path", "x": 1210, "y": 150, "w": 270, "h": 76, "focal": true, "out": 0.5},
     {"id": "swell", "text": "Steady swell", "x": 1340, "y": 930, "w": 370, "h": 76, "in": 3.4, "focal": true}
   ] },
   { "id": "Beat14", "duration_sec": 14, "layers": [

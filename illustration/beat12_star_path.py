@@ -4,14 +4,13 @@ import math
 from shapely import affinity
 from shapely.ops import substring, unary_union
 
-import crew
 from canoe import sailing_above, sailing_side
-from beat11_hulls import B1, B2, RIM, deck, hull
 from svgkit import (DETAIL, H, INDIGO, INDIGO_L, INK, INK_L, OCHRE, OCHRE_L, OUTLINE, PAPER, RED, SHELL, W,
-                    Part, blob, curve, ellipse, hatch, limb, line, place, poly, rect, write_layers)
+                    Part, blob, ellipse, hatch, line, poly, rect, write_layers)
 
 # ---------- beat 12 ----------
-HORIZON, RISE = 640, (1000, 640)      # where every star on this path comes up
+HORIZON, RISE = 430, (1510, 430)      # where every star on this path comes up, just beyond the bow
+CANOE = (830, 740)                    # beats 12 and 13 are one shot: same boat, sea and sky
 LEAN = math.tan(math.radians(15))     # near the equator stars rise steeply
 
 
@@ -25,48 +24,18 @@ def night(extra=()):
     return [Part("night_sky", rect(-20, -20, W + 40, H + 40), fill=INDIGO_L, stroke=0)] + few
 
 
-def star_rows():
-    return [(line(*[(x, y + (5 if (x // 90) % 2 else -5)) for x in range(-90, W + 180, 90)], smooth=True), DETAIL, INDIGO_L) for y in (720, 800, 890, 980)]
+STARS = ((120, 90), (330, 210), (520, 70), (250, 290), (1130, 90), (1300, 60), (1720, 120), (1790, 230))
 
 
-def star_sea():
-    sea = rect(-20, HORIZON, W + 40, H)
-    rows = star_rows()
+def far_island():
+    """Dashed: the island is still out of sight, the star says where it is."""
     isle = blob([(RISE[0] - 92, HORIZON + 4, 1), (RISE[0] - 50, HORIZON - 26), (RISE[0] - 14, HORIZON - 54), (RISE[0] + 18, HORIZON - 44), (RISE[0] + 60, HORIZON - 14), (RISE[0] + 96, HORIZON + 4, 1)])
-    # dashed: the island is still out of sight, the star says where it is
     edge = line(*list(isle.exterior.coords))
-    n = int(edge.length // 26)
-    gaps = unary_union([substring(edge, i * 26, i * 26 + 13) for i in range(n)])
-    return [Part("island", isle, stroke=0, details=[(gaps, DETAIL, SHELL, "free")]), Part("sea", sea, fill=INDIGO, details=rows)]
+    gaps = unary_union([substring(edge, i * 26, i * 26 + 13) for i in range(int(edge.length // 26))])
+    return [Part("island", isle, stroke=0, details=[(gaps, DETAIL, SHELL, "free")])]
 
 
-def canoe_from_behind():
-    """Looking forward over the stern: both hulls run away from us, toward the star."""
-    cx, near, tip = RISE[0], 832, 706
-    parts = []
-    for i, side in enumerate((-1, 1)):
-        x, far = cx + side * 250, cx + side * 74
-        top = poly([(x - 62, near), (x + 62, near), (far + 9, tip), (far - 9, tip)])
-        stern = blob([(x - 64, near, 1), (x + 64, near, 1), (x + 58, near + 70), (x + 24, near + 190), (x - 24, near + 190), (x - 58, near + 70)])
-        parts += [Part(f"hull_{i}", top, fill=OCHRE_L), Part(f"stern_{i}", stern, fill=OCHRE, details=[(line((x, near), (x, near + 190)), DETAIL, INK)])]
-    at = lambda y: (y - tip) / (near - tip)          # 0 at the bows, 1 at the stern
-    half = lambda y: 74 + (250 - 74) * at(y)
-    y0, y1 = 748, 812
-    planks = [(line((cx + k * half(y0), y0), (cx + k * half(y1), y1)), DETAIL, INK) for k in (-.75, -.5, -.25, 0, .25, .5, .75)]
-    parts.append(Part("deck", poly([(cx - half(y0) - 10, y0), (cx + half(y0) + 10, y0), (cx + half(y1) + 40, y1), (cx - half(y1) - 40, y1)]), fill=OCHRE_L, details=planks))
-    parts.append(Part("beam", limb([(cx - half(y1) - 70, y1 + 8), (cx + half(y1) + 70, y1 + 8)], 24), fill=OCHRE))
-    return parts + place([crew.back_silhouette()], cx - 150, 800, 300 / 400)
-
-
-def water_over(level, x0, x1):
-    """Sea in front of a hull, so it sits in the water."""
-    top = [(x, level + 7 * math.sin(x / 38)) for x in range(x0, x1 + 1, 8)]
-    region = poly(top + [(x1, H + 30), (x0, H + 30)])
-    rows = [(g.intersection(region), w, c) for g, w, c in star_rows()]
-    return [Part("water", region, fill=INDIGO, stroke=0, details=rows)]
-
-
-# ---------- beat 13 ----------
+# ---------- beats 12 and 13: the sea ----------
 LONG = 960
 
 
@@ -157,13 +126,11 @@ def affine(parts, k, at, turn):
 
 
 if __name__ == "__main__":
-    track = Part("track", rect(0, 0, 1, 1), stroke=0, details=[(unary_union([line((RISE[0] + 48 * i * LEAN, RISE[1] - 48 * i), (RISE[0] + (48 * i + 20) * LEAN, RISE[1] - 48 * i - 20)) for i in range(1, 13)]), DETAIL, SHELL, "free")])
-    write_layers("beats/beat12", {
-        "sky": night(((120, 90), (330, 210), (520, 80), (690, 300), (800, 130), (210, 420), (1700, 120), (1610, 480), (1420, 300))),
-        "track": [track], "star": [star(*RISE, 30, SHELL)], "star_lit": [star(*RISE, 44, RED)], "sea": star_sea(),
-        "canoe": canoe_from_behind(), "water": water_over(930, 620, 1380)}, pad={"star": 0})
-    write_layers("beats/beat13", {"sky": night(((140, 110), (330, 250), (520, 90), (690, 210), (860, 60), (960, 40), (1180, 100), (1340, 260), (1500, 80), (1660, 220), (1820, 120))), "clouds_left": cloud_bank()[0], "clouds_right": cloud_bank()[1], "canoe": sailing_above(960, 740), "sea": swell_sea()[0], "swell": swell_sea()[1]},
-                 pad={"clouds_left": 1100, "clouds_right": 1100, "canoe": 120, "sea": 960, "swell": 960})
+    track = Part("track", rect(0, 0, 1, 1), stroke=0, details=[(unary_union([line((RISE[0] + 48 * i * LEAN, RISE[1] - 48 * i), (RISE[0] + (48 * i + 20) * LEAN, RISE[1] - 48 * i - 20)) for i in range(1, 9)]), DETAIL, SHELL, "free")])
+    write_layers("beats/beat12", {"sky": night(STARS), "track": [track], "star": [star(*RISE, 30, SHELL)], "star_lit": [star(*RISE, 44, RED)],
+                                  "island": far_island(), "sea": swell_sea()[0], "canoe": sailing_above(*CANOE)}, pad={"sea": 960, "canoe": 160})
+    write_layers("beats/beat13", {"clouds_left": cloud_bank()[0], "clouds_right": cloud_bank()[1], "swell": swell_sea()[1]},
+                 pad={"clouds_left": 1100, "clouds_right": 1100, "swell": 960})
     # from the steersman's eye, over the curve of the sea, to the cloud
     end = (ISLE - 30, sight_line(ISLE) - 96)
     at = lambda x: (x, EYE[1] + (end[1] - EYE[1]) * (x - EYE[0]) / (end[0] - EYE[0]))
