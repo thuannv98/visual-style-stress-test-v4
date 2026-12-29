@@ -1,0 +1,206 @@
+[
+ {
+  "id": "Study11a",
+  "duration_sec": 1,
+  "layers": [
+   {
+    "svg": "studies/beat11_1/sea"
+   },
+   {
+    "svg": "studies/beat11_1/hull"
+   }
+  ],
+  "labels": []
+ },
+ {
+  "id": "Study11b",
+  "duration_sec": 1,
+  "layers": [
+   {
+    "svg": "studies/beat11_2/sea"
+   },
+   {
+    "svg": "studies/beat11_2/hull"
+   },
+   {
+    "svg": "studies/beat11_2/float"
+   }
+  ],
+  "labels": [
+   {
+    "id": "o",
+    "text": "Outrigger canoe",
+    "x": 1330,
+    "y": 850,
+    "w": 430,
+    "h": 76
+   }
+  ]
+ },
+ {
+  "id": "Study11c",
+  "duration_sec": 1,
+  "layers": [
+   {
+    "svg": "studies/beat11_3/sea"
+   },
+   {
+    "svg": "studies/beat11_3/outrigger"
+   },
+   {
+    "svg": "studies/beat11_3/hulls"
+   },
+   {
+    "svg": "studies/beat11_3/beams"
+   },
+   {
+    "svg": "studies/beat11_3/deck"
+   },
+   {
+    "svg": "studies/beat11_3/load"
+   }
+  ],
+  "labels": [
+   {
+    "id": "o",
+    "text": "Outrigger canoe",
+    "x": 255,
+    "y": 880,
+    "w": 430,
+    "h": 76
+   },
+   {
+    "id": "d",
+    "text": "Double canoe",
+    "x": 1235,
+    "y": 880,
+    "w": 370,
+    "h": 76
+   }
+  ]
+ },
+ {
+  "id": "Study13",
+  "duration_sec": 1,
+  "layers": [
+   {
+    "svg": "studies/beat13/sky"
+   },
+   {
+    "svg": "studies/beat13/clouds"
+   },
+   {
+    "svg": "studies/beat13/canoe",
+    "pad": 120
+   },
+   {
+    "svg": "studies/beat13/sea",
+    "pad": 960
+   },
+   {
+    "svg": "studies/beat13/swell",
+    "pad": 960,
+    "clip": [
+     640,
+     0,
+     640,
+     1080
+    ]
+   }
+  ],
+  "labels": [
+   {
+    "id": "swell",
+    "text": "Steady swell",
+    "x": 775,
+    "y": 900,
+    "w": 370,
+    "h": 76,
+    "focal": true
+   }
+  ]
+ },
+ {
+  "id": "Study14",
+  "duration_sec": 1,
+  "layers": [
+   {
+    "svg": "beats/beat14/island"
+   },
+   {
+    "svg": "studies/beat14/canoe"
+   },
+   {
+    "svg": "beats/beat14/sea"
+   },
+   {
+    "svg": "beats/beat14/birds_home",
+    "pad": 400
+   }
+  ],
+  "labels": [
+   {
+    "id": "pm",
+    "text": "Afternoon: homeward",
+    "x": 700,
+    "y": 880,
+    "w": 540,
+    "h": 76
+   }
+  ]
+ },
+ {
+  "id": "Study15",
+  "duration_sec": 1,
+  "layers": [
+   {
+    "svg": "beats/beat15/sea"
+   },
+   {
+    "svg": "studies/beat15/boat"
+   },
+   {
+    "svg": "beats/beat15/taro"
+   },
+   {
+    "svg": "beats/beat15/yams"
+   },
+   {
+    "svg": "beats/beat15/bananas"
+   },
+   {
+    "svg": "beats/beat15/pig"
+   },
+   {
+    "svg": "beats/beat15/dog"
+   },
+   {
+    "svg": "beats/beat15/chicken"
+   },
+   {
+    "svg": "beats/beat15/shoot"
+   },
+   {
+    "svg": "beats/beat15/shoots"
+   }
+  ],
+  "labels": [
+   {
+    "id": "plants",
+    "text": "Food plants",
+    "x": 790,
+    "y": 945,
+    "w": 360,
+    "h": 76
+   },
+   {
+    "id": "animals",
+    "text": "Animals",
+    "x": 540,
+    "y": 318,
+    "w": 260,
+    "h": 76
+   }
+  ]
+ }
+]

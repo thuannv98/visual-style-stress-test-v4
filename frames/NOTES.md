@@ -162,3 +162,11 @@ Nhãn thêm so với kịch bản: "Hawaii" và "Tahiti" ở cảnh 16b.
 | 26: lima, lima, dimy, rima | C35, C36, C41 | PAGE |
 
 Bờ biển: Natural Earth 1:50m.
+
+## Thuyền vẽ lại (bản tĩnh, chờ duyệt)
+
+Mã: `illustration/canoe.py`, `illustration/beat11_canoes.py`; dữ liệu `data/studies.json` (Study11a, 11b, 11c, 13, 14, 15). Chưa thay vào các beat.
+
+- Có nguồn (https://archive.hokulea.com/designing.html, https://archive.hokulea.com/buildparts.html): buồm tam giác nhọn xuống dưới; cạnh buồm buộc vào sào bằng dây; cần dưới cong; dây néo trước và hai bên giữ cột; dây lèo từ cần tới sau; thanh ngang buộc bằng dây; sàn ở giữa hai thân.
+- Phỏng đoán khi vẽ, chưa có nguồn: chiều dài phao so với thân, khoảng cách phao, số thanh ngang (2 và 5), số vòng buộc, độ cao cột so với sào, chỗ dây lèo bắt vào thân.
+- Người trên thuyền ở beat 13 vẽ lớn hơn thật để nhìn rõ.
