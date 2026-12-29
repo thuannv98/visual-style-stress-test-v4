@@ -90,30 +90,20 @@
     "svg": "studies/beat13/clouds"
    },
    {
-    "svg": "studies/beat13/canoe",
-    "pad": 120
-   },
-   {
     "svg": "studies/beat13/sea",
     "pad": 960
    },
    {
-    "svg": "studies/beat13/swell",
-    "pad": 960,
-    "clip": [
-     640,
-     0,
-     640,
-     1080
-    ]
+    "svg": "studies/beat13/canoe",
+    "pad": 120
    }
   ],
   "labels": [
    {
     "id": "swell",
     "text": "Steady swell",
-    "x": 775,
-    "y": 900,
+    "x": 1340,
+    "y": 930,
     "w": 370,
     "h": 76,
     "focal": true
@@ -145,60 +135,6 @@
     "x": 700,
     "y": 880,
     "w": 540,
-    "h": 76
-   }
-  ]
- },
- {
-  "id": "Study15",
-  "duration_sec": 1,
-  "layers": [
-   {
-    "svg": "beats/beat15/sea"
-   },
-   {
-    "svg": "studies/beat15/boat"
-   },
-   {
-    "svg": "beats/beat15/taro"
-   },
-   {
-    "svg": "beats/beat15/yams"
-   },
-   {
-    "svg": "beats/beat15/bananas"
-   },
-   {
-    "svg": "beats/beat15/pig"
-   },
-   {
-    "svg": "beats/beat15/dog"
-   },
-   {
-    "svg": "beats/beat15/chicken"
-   },
-   {
-    "svg": "beats/beat15/shoot"
-   },
-   {
-    "svg": "beats/beat15/shoots"
-   }
-  ],
-  "labels": [
-   {
-    "id": "plants",
-    "text": "Food plants",
-    "x": 790,
-    "y": 945,
-    "w": 360,
-    "h": 76
-   },
-   {
-    "id": "animals",
-    "text": "Animals",
-    "x": 540,
-    "y": 318,
-    "w": 260,
     "h": 76
    }
   ]

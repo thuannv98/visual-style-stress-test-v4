@@ -6,11 +6,12 @@ General shapes, not a particular vessel. What is sourced and what is a guess is 
 """
 import math
 
+from shapely import affinity
 from shapely.geometry import MultiPoint, Polygon
 from shapely.ops import unary_union
 
 import crew
-from svgkit import DETAIL, INK, INK_L, OCHRE, OCHRE_L, OUTLINE, SHELL, Part, curve, limb, line, place, poly
+from svgkit import DETAIL, INK, INK_L, OCHRE, OCHRE_L, OUTLINE, RED, SHELL, Part, curve, limb, line, place, poly, rect
 
 
 class View:
@@ -121,15 +122,7 @@ def standing(v, x, y, z, parts, tall, unit=400, flip=False, prefix=""):
 
 # ---------- the sailing canoe, from the side ----------
 
-def pair(v, y=1.35, length=9.4, floor=-.45):
-    """Two equal hulls with poles and a deck across them, seen from a little above, so both show."""
-    near, far = Hull(length, .8, -y, floor=floor), Hull(length, .8, y, floor=floor)
-    zb = near.rim(.3) + .07
-    beams = [tube(v, (x, -y - .55, zb), (x, y + .55, zb), .15, f"beam_{i}", OCHRE, DETAIL) for i, x in enumerate((-2.9, -1.45, 0, 1.45, 2.9))]
-    return far.parts(v, "far_hull", OCHRE_L) + beams + slab(v, -3.4, 3.3, -.95, .95, zb + .16, .1, "deck", OCHRE_L, .6), near.parts(v, "near_hull"), zb + .16
-
-
-def rig(v, z):
+def rig(v, z, sheet=(-4.2, -1.35, .9)):
     """Sail point down. A standing mast; the straight spar tied up along it; a curved boom on the other side.
 
     Forestay and shrouds hold the mast. One sheet runs from the boom to the stern.
@@ -155,17 +148,41 @@ def rig(v, z):
         a, b, r = sx - w * .75, mx + w * .85, .13 * v.s
         turns = [(line((a - 2, my - r + r * j * .5 + 5), (b + 2, my - r + r * j * .5 - 1)), DETAIL, INK) for j in (1, 2, 3)]
         ties.append(Part(f"tie_{i}", poly([(a, my - r), (b, my - r), (b, my + r), (a, my + r)]), fill=SHELL, stroke=DETAIL, details=turns))
-    stern = v(-4.2, -1.35, .9)
+    stern = v(*sheet)
     mid = boom[int(len(boom) * .66)]
     front = [free("sheet", line(mid, stern), line(head, v(1.95, -1.35, .6)), line(head, v(4.4, -1.35, 1.0))), Part("tack", limb([v(.5, 0, z + .16), v(1.1, 0, z + .16)], .2 * v.s), fill=SHELL, stroke=DETAIL)]
     return back + cloth + poles + ties + front
 
 
-def sailing_canoe(cx, water, scale=70):
-    """The voyaging canoe of beats 4, 9, 13, 14 and 27. The near hull floats at the given water line."""
-    v = View(cx, water, scale, turn=0, tilt=25)
+def sailing_above(cx, cy, scale=122):
+    """The voyaging canoe from the angle of beat 11: two hulls side by side, plainly one boat."""
+    v = View(cx, cy, scale)
+    near, far = Hull(9.4, .82, -1.35), Hull(9.4, .82, 1.35)
+    zb = near.rim(.3) + .07
+    z = zb + .16
+    at = (-2.9, -1.45, 0, 1.45, 2.9)
+    beams = [tube(v, (x, -2.0, zb), (x, 2.0, zb), .16, f"beam_{i}", OCHRE, DETAIL) for i, x in enumerate(at)]
+    ties = [lashing(v, x, h.y + q * .3, zb, f"beam_tie_{i}_{j}_{q}", .2) for i, x in enumerate(at) for j, h in enumerate((near, far)) for q in (-1, 1)]
+    deck = slab(v, -3.75, 3.3, -.82, .82, z, .1, "deck", OCHRE_L)
+    sweep = [tube(v, (-6.1, 0, -.1), (-2.85, 0, z + 1.12), .13, "sweep", OCHRE_L, DETAIL)]
+    man = standing(v, -3.35, 0, z, [crew.steering_silhouette()], 2.1)
+    # red: the water piled up along both hulls where the swell lifts them
+    lift = []
+    for h, pid in ((far, "lift_far"), (near, "lift_near")):
+        b = h.body(v)
+        lift.append(Part(pid, affinity.translate(affinity.scale(b, .86, .86), 0, 34).difference(b.buffer(3)), fill=RED, stroke=0))
+    return lift + far.parts(v, "far_hull") + near.parts(v, "near_hull") + beams + ties + deck + rig(v, z, (-3.0, -1.35, .62)) + sweep + man
+
+
+def sailing_side(cx, water, scale=70):
+    """The same canoe from the side. The far hull shows only as two tips, so it counts as one boat."""
+    v = View(cx, water, scale, turn=0, tilt=7)
     v.c = (cx, water - 1.35 * v.se * scale)
-    under, near, z = pair(v)
-    man = standing(v, -2.35, 0, z, [crew.steering_silhouette()], 2.4)
-    sweep = [tube(v, (-5.6, -.3, -.7), (-1.35, 0, z + 1.55), .17, "sweep", OCHRE_L, DETAIL)]
-    return under + rig(v, z) + sweep + man + near
+    near, far = Hull(9.4, .82, -1.35, rise=.8, floor=-.5), Hull(9.4, .82, 1.35, rise=.8, floor=-.5)
+    z = near.rim(.3) + .3
+    x0, y0 = v(-3.6, -.95, z)
+    x1, y1 = v(3.3, -.95, z - .24)
+    deck = [Part("deck", rect(x0, y0, x1 - x0, y1 - y0), fill=OCHRE_L, stroke=DETAIL)]
+    sweep = [tube(v, (-6.0, 0, -.6), (-2.85, 0, z + 1.35), .15, "sweep", OCHRE_L, DETAIL)]
+    man = standing(v, -3.3, 0, z, [crew.steering_silhouette()], 2.4)
+    return [Part("far_hull", far.body(v), fill=OCHRE_L)] + sweep + [Part("near_hull", near.body(v), fill=OCHRE)] + deck + rig(v, z, (-2.25, -.95, z)) + man

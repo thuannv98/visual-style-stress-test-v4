@@ -3,10 +3,12 @@
 Left, one narrow hull and its float. Right, two equal hulls under one deck. Neither is shown as
 coming first. The part being added is red.
 """
+import math
+
 import cargo as goods
 import crew
 from canoe import Hull, View, float_and_poles, lashing, slab, standing, tube
-from svgkit import DETAIL, H, INDIGO, OCHRE, OCHRE_L, OUTLINE, RED, W, Part, hatch, rect, write_layers
+from svgkit import DETAIL, H, INDIGO, INDIGO_L, OCHRE, OCHRE_L, RED, W, Part, hatch, line, poly, rect, write_layers
 
 LONE = Hull(8.4, .78)
 OUT = -2.35                                         # the float's distance from the hull's middle line
@@ -49,22 +51,17 @@ if __name__ == "__main__":
     hull, arm = outrigger(left)
     write_layers("studies/beat11_3", {"sea": sea(), "outrigger": hull + arm, "hulls": hulls, "beams": beams, "deck": double(right, RED)[2], "load": load(right)})
 
-    from beat12_star_path import cloud_bank, night, swell_focal, swell_sea
-    from canoe import sailing_canoe
-    banks = cloud_bank()
-    write_layers("studies/beat13", {"sky": night(()), "clouds": banks[0] + banks[1], "canoe": sailing_canoe(960, 660), "sea": swell_sea(), "swell": swell_focal()}, pad={"canoe": 120, "sea": 960, "swell": 960})
-
-    # the same canoe small, in beat 14, and the second hull raised into view in beat 15
-    import math
-
+    from beat12_star_path import cloud_bank, night, sea_level
+    from canoe import sailing_above, sailing_side
     from shapely import affinity
-
-    import beat15_cargo as b15
-    from beat12_star_path import affine, sea_level
-    x = 400
+    banks = cloud_bank()
+    crest = lambda y, a, x0=-960, x1=W + 960: [(x, y + a * math.sin((x - 960) / 960 * math.pi * 2 + math.pi / 2)) for x in range(x0, x1 + 1, 40)]
+    top = line(*crest(430, 8), smooth=True)
+    bands = [(line(*crest(y, a), smooth=True), DETAIL, INDIGO_L) for y, a in ((505, 14), (600, 20), (860, 32), (1000, 38))]
+    lift = line(*crest(720, 26), smooth=True)
+    night_sea = Part("sea", poly(list(top.coords) + [(W + 960, H + 400), (-960, H + 400)]), fill=INDIGO, details=bands + [(lift, DETAIL, INDIGO_L)])
+    write_layers("studies/beat13", {"sky": night(()), "clouds": banks[0] + banks[1], "sea": [night_sea], "canoe": sailing_above(960, 740)}, pad={"canoe": 120, "sea": 960})
+    x = 420
     slope = math.degrees(math.atan((sea_level(x + 5) - sea_level(x - 5)) / 10))
-    write_layers("studies/beat14", {"canoe": affine(sailing_canoe(x, sea_level(x)), .62, (x, sea_level(x)), slope)})
-    twin, *rest = b15.boat()
-    far = Part("far_hull", affinity.translate(rest[0].shape, 0, -104), fill=OCHRE_L)
-    poles = [Part(f"pole_{i}", rect(x, 520, 26, 96), fill=OCHRE, stroke=DETAIL) for i, x in enumerate((330, 640, 1000, 1610))]
-    write_layers("studies/beat15", {"boat": [far] + poles + rest + b15.hut()})
+    at = (x, sea_level(x))
+    write_layers("studies/beat14", {"canoe": [p.moved(lambda g: affinity.rotate(g, slope, origin=at)) for p in sailing_side(*at, 52)]})
