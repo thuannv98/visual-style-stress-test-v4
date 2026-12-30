@@ -18,7 +18,7 @@
 
 Đang dùng `Beat16b` và `Beat17b`. Bản đầu (`Beat16`, `Beat17`) chỉ giữ để so.
 
-1. **Chưa xem được ảnh chụp Hōkūleʻa** (cảnh 16, 17). Thuyền dựng từ bản vẽ và mô tả bằng chữ. Phải đối chiếu ảnh, kể cả màu buồm, trước khi đăng.
+1. **Hōkūleʻa (cảnh 16, 17) đã đối chiếu với hai ảnh chụp, nhưng chưa xác nhận được ảnh cũ chụp năm nào.** Màu buồm, màu thân và chòi lá theo ảnh cũ. Chưa coi là đã kiểm chứng; phần mô tả video nên nói hình được vẽ dựa trên bản vẽ và ảnh.
 2. **Cảnh 17:** cả ba người là bóng đen. Hai người đổi ca mặc mỗi người một áo màu để phân biệt; màu và dáng áo chưa có nguồn. Máy lùi 13% trong 6,9 giây để khớp khung cuối cảnh 16, vượt nhẹ giới hạn 8% mỗi 5 giây.
 3. **Tuyến ở cảnh 16b là phác họa.** Điểm đi, việc lấy thêm độ đông, nơi thấy đất liền và điểm đến có nguồn. Độ cong là ước lượng, nên vẽ nét đứt.
 4. **Cảnh 16b** đẩy máy chậm 13% trong 8,8 giây (giới hạn 8% mỗi 5 giây). Trung bình đúng luật; đoạn giữa nhanh hơn trung bình vì chuyển động mềm đầu và cuối.
@@ -47,4 +47,4 @@
 27. **Cảnh 12 và 13** là một cú máy liền: cùng thuyền, biển và trời. Thuyền nhấp nhô suốt cảnh 12, nên sóng có trước khi lời kể nhắc tới. Các sao mọc chậm và sát nhau hơn bản cũ vì chân trời cao hơn.
 28. **Khớp giọng đọc (`scripts/retime.py`):** giờ của từng từ ước lượng theo số chữ trong câu, sai số vài phần mười giây. Chưa có người nghe để xác nhận.
 29. **Cảnh 1** đẩy máy rất chậm (tối đa 6%) sau khi đếm xong, để hình không đứng yên 5 giây.
-30. **Cảnh 16b:** nhãn "Hawaii" cách viền đúng 24 px, và chạm dưới mức đó trong vài khung khi đang hiện ra. Script đo báo trượt ở một khung (giây 9,3).
+30. **Cảnh 16b:** đã sửa ở bản 6. Nhãn "Hawaii" hạ xuống 8 px, mọi khung đều đạt.

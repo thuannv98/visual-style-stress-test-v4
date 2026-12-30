@@ -62,15 +62,22 @@ Hoa văn con dấu và các dòng chữ là họa tiết trừu tượng, không
 
 ## Cảnh 16 và 17: Hōkūleʻa
 
-Chỉ đọc được bản vẽ và chữ. **Chưa xem được ảnh chụp nào.**
+Đã đối chiếu với hai ảnh chụp: một ảnh cũ (chưa rõ năm chụp và bản quyền) và một ảnh năm 2015 (© Polynesian Voyaging Society, Jason Patterson). Ảnh chỉ dùng để tham khảo cấu tạo thuyền: không đồ lại, không lấy bố cục, không để trong kho mã hay video.
+
+| Theo ảnh | Mức |
+|---|---|
+| Đuôi thuyền cao, gần thẳng đứng, có hai đuôi vì là hai thân; nửa trên thân màu kem, dưới màu nâu; đường buộc zíc zắc | Đã xem ảnh cũ; ảnh 2015 có cùng dáng đuôi |
+| Đầu thanh ngang vuông, buộc dây vào mạn; lan can cọc, bạt thấp phủ chỗ ngủ | Đã xem ảnh cũ |
+| Cột đứng riêng, sào của buồm buộc dọc cột; cần cong; buồm màu vàng nâu; chòi lá giữa hai cột | Đã xem ảnh cũ |
+| Chiều cao đuôi, số chỗ buộc, số thanh ngang, chỗ dây lèo bắt vào | Ước lượng bằng mắt |
 
 | Chi tiết | Cơ sở | Mức |
 |---|---|---|
 | Dài 64 ft 9 in, mớn nước 2 ft 6 in, mái chèo lái ở đuôi, bạt phủ chỗ ngủ, ghế hoa tiêu, lan can | [Bản vẽ](https://hokulea.com/wp-content/uploads/hokulea-diagram.pdf) | PAGE |
 | Chỗ ngủ dọc hai bên sàn, dưới bạt, khoảng 6 × 3 ft, hai người dùng chung; bệ hoa tiêu ở phía sau | [Đời sống trên thuyền](https://archive.hokulea.com/ike/canoe_living/daily_life.html) | PAGE |
 | Mái chèo lái dài khoảng 18 ft trên trục, luôn có người giữ; đồ dự trữ trong thân; buồm càng cua | [Smithsonian](https://www.smithsonianmag.com/smithsonian-institution/nine-days-sailor-scholars-life-aboard-canoe-circumnavigating-globe-180959369/) | PAGE |
-| Buồm đỏ | [Soundings 2016](https://soundingsonline.com/boats/hokulea-is-more-than-just-an-ocean-voyaging-canoe/). Ở đây cố ý vẽ vàng nhạt, vì đỏ chỉ dành cho điểm nhìn. Chưa rõ màu buồm năm 1976 | PAGE |
-| Dáng đuôi, vị trí cột buồm, đường khâu buồm, hình bệ hoa tiêu, đồ trong khoang, trang phục | Tái dựng | RECALL |
+| Buồm đỏ | [Soundings 2016](https://soundingsonline.com/boats/hokulea-is-more-than-just-an-ocean-voyaging-canoe/). Đó là màu sau này. Ở đây vẽ vàng nâu theo ảnh cũ; chưa có nguồn chữ nào xác nhận màu buồm năm 1976 | PAGE |
+| Vị trí chính xác của cột buồm, đường khâu buồm, hình bệ hoa tiêu, đồ trong khoang, trang phục | Tái dựng | RECALL |
 
 - Chỉ vẽ nửa đuôi của một thân; cột buồm thứ hai nằm ngoài khung.
 - Hoa tiêu là bóng người, không có nét mặt, không phải chân dung Mau Piailug.

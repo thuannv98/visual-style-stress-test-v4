@@ -25,7 +25,7 @@
     {"svg": "beats/beat16/sea_front", "pad": 240, "drift": {"perSec": 24, "every": 240}}
   ], "labels": [
     {"id": "canoe", "text": "Hōkūleʻa, 1976", "x": 90, "y": 90, "w": 420, "h": 76, "in": 4.0},
-    {"id": "mau", "text": "Mau Piailug", "x": 90, "y": 330, "w": 340, "h": 76, "in": 10.4, "focal": true}
+    {"id": "mau", "text": "Mau Piailug", "x": 90, "y": 226, "w": 340, "h": 76, "in": 10.4, "focal": true}
   ] },
   { "id": "Beat17", "duration_sec": 14, "layers": [
     {"svg": "beats/beat17/sun", "out": 7.0},
@@ -50,7 +50,7 @@
     {"svg": "beats/beat16/sea_front", "pad": 240, "drift": {"perSec": 24, "every": 240}}
   ], "labels": [
     {"id": "canoe", "text": "Hōkūleʻa, 1976", "x": 90, "y": 90, "w": 420, "h": 76, "in": 4.0},
-    {"id": "mau", "text": "Mau Piailug", "x": 90, "y": 330, "w": 340, "h": 76, "in": 10.4, "focal": true, "to": [612, 505], "dot": false}
+    {"id": "mau", "text": "Mau Piailug", "x": 90, "y": 226, "w": 340, "h": 76, "in": 10.4, "focal": true, "to": [612, 505], "dot": false}
   ] },
   { "id": "Beat17b", "duration_sec": 14, "camera": {"in": 0, "out": 6.9, "from": 1.13, "scale": 1, "focus": [655, 560]}, "layers": [
     {"svg": "beats/beat17/sun", "out": 7.0},
