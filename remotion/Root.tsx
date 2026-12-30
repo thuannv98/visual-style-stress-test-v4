@@ -1,3 +1,4 @@
+// data/timed is written by scripts/retime.py: the beats, moved onto the recorded narration.
 import React from "react";
 import { Composition } from "remotion";
 import type { MapData, StyleTokens } from "./MapScene";
@@ -6,17 +7,17 @@ import { Probe } from "./Probe";
 import tokens from "../config/style-tokens.json";
 import austronesiaMap from "../data/map_austronesia.json";
 import zhengHeMap from "../data/map_zheng_he.json";
-import beat02 from "../data/beat02.json";
-import beat05 from "../data/beat05.json";
-import beat16Route from "../data/beat16_route.json";
-import beat07 from "../data/beat07.json";
-import beat08 from "../data/beat08.json";
-import beat20 from "../data/beat20.json";
-import beat22 from "../data/beat22.json";
-import beat26 from "../data/beat26.json";
-import beat10 from "../data/beat10.json";
-import beat24 from "../data/beat24.json";
-import beats from "../data/beats.json";
+import beat02 from "../data/timed/beat02.json";
+import beat05 from "../data/timed/beat05.json";
+import beat16Route from "../data/timed/beat16_route.json";
+import beat07 from "../data/timed/beat07.json";
+import beat08 from "../data/timed/beat08.json";
+import beat20 from "../data/timed/beat20.json";
+import beat22 from "../data/timed/beat22.json";
+import beat26 from "../data/timed/beat26.json";
+import beat10 from "../data/timed/beat10.json";
+import beat24 from "../data/timed/beat24.json";
+import beats from "../data/timed/beats.json";
 import scenes from "../data/scenes.json";
 
 // Maps that an illustrated scene can show part-way through, by file name.
@@ -56,7 +57,7 @@ export const Root = () => {
       <Composition
         id="Beat02"
         component={ProbedScene}
-        durationInFrames={beat02.camera.duration_sec * fps}
+        durationInFrames={Math.round(beat02.camera.duration_sec * fps)}
         fps={fps}
         width={tokens.canvas.viewportWidth}
         height={tokens.canvas.viewportHeight}
@@ -65,7 +66,7 @@ export const Root = () => {
       <Composition
         id="Beat05"
         component={ProbedScene}
-        durationInFrames={beat05.camera.duration_sec * fps}
+        durationInFrames={Math.round(beat05.camera.duration_sec * fps)}
         fps={fps}
         width={tokens.canvas.viewportWidth}
         height={tokens.canvas.viewportHeight}
@@ -74,7 +75,7 @@ export const Root = () => {
       <Composition
         id="Beat24"
         component={ProbedScene}
-        durationInFrames={beat24.camera.duration_sec * fps}
+        durationInFrames={Math.round(beat24.camera.duration_sec * fps)}
         fps={fps}
         width={tokens.canvas.viewportWidth}
         height={tokens.canvas.viewportHeight}
@@ -83,7 +84,7 @@ export const Root = () => {
       <Composition
         id="Beat10"
         component={ProbedScene}
-        durationInFrames={beat10.camera.duration_sec * fps}
+        durationInFrames={Math.round(beat10.camera.duration_sec * fps)}
         fps={fps}
         width={tokens.canvas.viewportWidth}
         height={tokens.canvas.viewportHeight}
@@ -94,7 +95,7 @@ export const Root = () => {
           key={scene.id}
           id={scene.id}
           component={ProbedScene}
-          durationInFrames={(scene.duration_sec ?? 5) * fps}
+          durationInFrames={Math.round((scene.duration_sec ?? 5) * fps)}
           fps={fps}
           width={tokens.canvas.viewportWidth}
           height={tokens.canvas.viewportHeight}

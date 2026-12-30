@@ -43,7 +43,7 @@ def load(v):
 
 
 # ---------- the rocking hull ----------
-POLES, FLOAT, STEADY = 2.2, 3.2, 4.6             # seconds: poles reach out, float is tied on, canoe is steady
+POLES, FLOAT, STEADY = 2.4, 3.2, 4.6             # seconds: poles reach out, float is tied on, canoe is steady
 
 
 def lean(t):
@@ -56,7 +56,7 @@ if __name__ == "__main__":
     big = lambda roll: View(960, 560, 190, roll=roll)
     left, right = View(455, 480, 98), View(1400, 480, 102)
     name = lambda a: f"m{-a}" if a < 0 else f"p{a}"
-    turns = {k: [lean(i / 10) for i in range(a, b)] for k, (a, b) in {"hull": (0, 47), "poles": (22, 33), "float": (32, 47)}.items()}
+    turns = {k: [lean(i / 10) for i in range(a, b)] for k, (a, b) in {"hull": (0, 47), "poles": (24, 33), "float": (32, 47)}.items()}
     layers = {"sea": sea()}
     for a in set(turns["hull"]):
         layers["hull_" + name(a)] = LONE.parts(big(a), "hull")

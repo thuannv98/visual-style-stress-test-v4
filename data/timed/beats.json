@@ -1,0 +1,2405 @@
+[
+ {
+  "id": "Beat11",
+  "duration_sec": 14.1,
+  "layers": [
+   {
+    "svg": "beats/beat11/sea"
+   },
+   {
+    "svg": "beats/beat11/hull_p0",
+    "cels": {
+     "order": [
+      "beats/beat11/hull_p0",
+      "beats/beat11/hull_p4",
+      "beats/beat11/hull_p7",
+      "beats/beat11/hull_p9",
+      "beats/beat11/hull_p10",
+      "beats/beat11/hull_p10",
+      "beats/beat11/hull_p8",
+      "beats/beat11/hull_p5",
+      "beats/beat11/hull_p2",
+      "beats/beat11/hull_m2",
+      "beats/beat11/hull_m5",
+      "beats/beat11/hull_m8",
+      "beats/beat11/hull_m10",
+      "beats/beat11/hull_m10",
+      "beats/beat11/hull_m9",
+      "beats/beat11/hull_m7",
+      "beats/beat11/hull_m4",
+      "beats/beat11/hull_p0",
+      "beats/beat11/hull_p4",
+      "beats/beat11/hull_p7",
+      "beats/beat11/hull_p9",
+      "beats/beat11/hull_p10",
+      "beats/beat11/hull_p10",
+      "beats/beat11/hull_p8",
+      "beats/beat11/hull_p5",
+      "beats/beat11/hull_p2",
+      "beats/beat11/hull_m2",
+      "beats/beat11/hull_m4",
+      "beats/beat11/hull_m6",
+      "beats/beat11/hull_m7",
+      "beats/beat11/hull_m7",
+      "beats/beat11/hull_m6",
+      "beats/beat11/hull_m3",
+      "beats/beat11/hull_m2",
+      "beats/beat11/hull_p0",
+      "beats/beat11/hull_p1",
+      "beats/beat11/hull_p2",
+      "beats/beat11/hull_p3",
+      "beats/beat11/hull_p3",
+      "beats/beat11/hull_p2",
+      "beats/beat11/hull_p2",
+      "beats/beat11/hull_p1",
+      "beats/beat11/hull_p0",
+      "beats/beat11/hull_p0",
+      "beats/beat11/hull_p0",
+      "beats/beat11/hull_p0",
+      "beats/beat11/hull_p0"
+     ],
+     "start": 0
+    },
+    "pad": 40,
+    "bob": {
+     "dy": 5,
+     "period": 5,
+     "phase": 0
+    },
+    "out": 7.244
+   },
+   {
+    "svg": "beats/beat11/poles_p5",
+    "cels": {
+     "order": [
+      "beats/beat11/poles_p5",
+      "beats/beat11/poles_p2",
+      "beats/beat11/poles_m2",
+      "beats/beat11/poles_m4",
+      "beats/beat11/poles_m6",
+      "beats/beat11/poles_m7",
+      "beats/beat11/poles_m7",
+      "beats/beat11/poles_m6",
+      "beats/beat11/poles_m3"
+     ],
+     "start": 2.4
+    },
+    "pad": 40,
+    "bob": {
+     "dy": 5,
+     "period": 5,
+     "phase": 0
+    },
+    "in": 2.4,
+    "out": 3.3
+   },
+   {
+    "svg": "beats/beat11/float_m3",
+    "cels": {
+     "order": [
+      "beats/beat11/float_m3",
+      "beats/beat11/float_m2",
+      "beats/beat11/float_p0",
+      "beats/beat11/float_p1",
+      "beats/beat11/float_p2",
+      "beats/beat11/float_p3",
+      "beats/beat11/float_p3",
+      "beats/beat11/float_p2",
+      "beats/beat11/float_p2",
+      "beats/beat11/float_p1",
+      "beats/beat11/float_p0",
+      "beats/beat11/float_p0",
+      "beats/beat11/float_p0",
+      "beats/beat11/float_p0",
+      "beats/beat11/float_p0"
+     ],
+     "start": 3.2
+    },
+    "pad": 40,
+    "bob": {
+     "dy": 5,
+     "period": 5,
+     "phase": 0
+    },
+    "in": 3.2,
+    "out": 7.244
+   },
+   {
+    "svg": "beats/beat11/outrigger",
+    "pad": 40,
+    "bob": {
+     "dy": 4,
+     "period": 5,
+     "phase": 0
+    },
+    "in": 7.18
+   },
+   {
+    "svg": "beats/beat11/far",
+    "pad": 40,
+    "bob": {
+     "dy": 4,
+     "period": 5.6,
+     "phase": 1.2
+    },
+    "in": 8.57
+   },
+   {
+    "svg": "beats/beat11/far_new",
+    "pad": 40,
+    "bob": {
+     "dy": 4,
+     "period": 5.6,
+     "phase": 1.2
+    },
+    "in": 7.692,
+    "out": 8.78
+   },
+   {
+    "svg": "beats/beat11/near",
+    "pad": 40,
+    "bob": {
+     "dy": 4,
+     "period": 5.6,
+     "phase": 1.2
+    },
+    "in": 7.18
+   },
+   {
+    "svg": "beats/beat11/beams",
+    "pad": 40,
+    "bob": {
+     "dy": 4,
+     "period": 5.6,
+     "phase": 1.2
+    },
+    "in": 8.5
+   },
+   {
+    "svg": "beats/beat11/deck",
+    "pad": 40,
+    "bob": {
+     "dy": 4,
+     "period": 5.6,
+     "phase": 1.2
+    },
+    "in": 8.78
+   },
+   {
+    "svg": "beats/beat11/person",
+    "pad": 40,
+    "bob": {
+     "dy": 4,
+     "period": 5.6,
+     "phase": 1.2
+    },
+    "in": 11.054
+   },
+   {
+    "svg": "beats/beat11/food",
+    "pad": 40,
+    "bob": {
+     "dy": 4,
+     "period": 5.6,
+     "phase": 1.2
+    },
+    "in": 11.896
+   },
+   {
+    "svg": "beats/beat11/pig",
+    "pad": 40,
+    "bob": {
+     "dy": 4,
+     "period": 5.6,
+     "phase": 1.2
+    },
+    "in": 12.257
+   },
+   {
+    "svg": "beats/beat11/plant",
+    "pad": 40,
+    "bob": {
+     "dy": 4,
+     "period": 5.6,
+     "phase": 1.2
+    },
+    "in": 12.978
+   }
+  ],
+  "labels": [
+   {
+    "id": "outrigger_near",
+    "text": "Outrigger canoe",
+    "x": 1330,
+    "y": 850,
+    "w": 430,
+    "h": 76,
+    "in": 5.706,
+    "out": 7.18
+   },
+   {
+    "id": "outrigger",
+    "text": "Outrigger canoe",
+    "x": 255,
+    "y": 880,
+    "w": 430,
+    "h": 76,
+    "in": 7.244
+   },
+   {
+    "id": "double",
+    "text": "Double canoe",
+    "x": 1235,
+    "y": 880,
+    "w": 370,
+    "h": 76,
+    "in": 10.212
+   }
+  ]
+ },
+ {
+  "id": "Beat16b",
+  "duration_sec": 19.8,
+  "map": {
+   "file": "beat16_route",
+   "in": 8.475,
+   "out": 12.2
+  },
+  "camera": {
+   "in": 12.3,
+   "out": 19.8,
+   "scale": 1.13,
+   "focus": [
+    655,
+    560
+   ]
+  },
+  "layers": [
+   {
+    "svg": "beats/beat16/sea_back"
+   },
+   {
+    "svg": "beats/beat16/canoe",
+    "pad": 120,
+    "bob": {
+     "dy": 7,
+     "rot": 0.7,
+     "period": 6,
+     "origin": [
+      960,
+      830
+     ]
+    }
+   },
+   {
+    "svg": "beats/beat16/sea_front",
+    "pad": 240,
+    "drift": {
+     "perSec": 24,
+     "every": 240
+    }
+   }
+  ],
+  "labels": [
+   {
+    "id": "canoe",
+    "text": "Hōkūleʻa, 1976",
+    "x": 90,
+    "y": 90,
+    "w": 420,
+    "h": 76,
+    "in": 5.186
+   },
+   {
+    "id": "mau",
+    "text": "Mau Piailug",
+    "x": 90,
+    "y": 330,
+    "w": 340,
+    "h": 76,
+    "in": 13.121,
+    "focal": true,
+    "to": [
+     612,
+     505
+    ],
+    "dot": false
+   }
+  ]
+ },
+ {
+  "id": "Beat17b",
+  "duration_sec": 12.966666666666667,
+  "camera": {
+   "in": 0,
+   "out": 7.2,
+   "from": 1.13,
+   "scale": 1,
+   "focus": [
+    655,
+    560
+   ]
+  },
+  "layers": [
+   {
+    "svg": "beats/beat17/sun",
+    "out": 7.28
+   },
+   {
+    "svg": "beats/beat17/night",
+    "in": 7.28
+   },
+   {
+    "svg": "beats/beat17/sea_back"
+   },
+   {
+    "svg": "beats/beat17/sea_night",
+    "in": 7.28
+   },
+   {
+    "svg": "beats/beat17/rig"
+   },
+   {
+    "svg": "beats/beat17/helm_a",
+    "out": 7.28
+   },
+   {
+    "svg": "beats/beat17/helm_b",
+    "in": 7.28
+   },
+   {
+    "svg": "beats/beat17/deck_navigator"
+   },
+   {
+    "svg": "beats/beat17/canoe"
+   },
+   {
+    "svg": "beats/beat17/sea_front",
+    "pad": 240,
+    "drift": {
+     "perSec": 24,
+     "every": 240,
+     "from": 216
+    }
+   },
+   {
+    "svg": "beats/beat17/cut",
+    "in": 0.9
+   },
+   {
+    "svg": "beats/beat17/bed_a",
+    "out": 7.28,
+    "in": 0.9
+   },
+   {
+    "svg": "beats/beat17/bed_b",
+    "in": 7.28
+   }
+  ],
+  "labels": [
+   {
+    "id": "on",
+    "text": "4 hours on",
+    "x": 690,
+    "y": 186,
+    "w": 310,
+    "h": 76,
+    "in": 2.463
+   },
+   {
+    "id": "off",
+    "text": "8 hours off",
+    "x": 1530,
+    "y": 576,
+    "w": 320,
+    "h": 76,
+    "in": 3.964,
+    "focal": true
+   }
+  ]
+ },
+ {
+  "id": "Beat01",
+  "duration_sec": 8.533333333333333,
+  "layers": [
+   {
+    "svg": "beats/beat01/hand"
+   },
+   {
+    "svg": "beats/beat01/finger_0_new",
+    "in": 2.0,
+    "out": 2.5
+   },
+   {
+    "svg": "beats/beat01/finger_0",
+    "in": 2.229
+   },
+   {
+    "svg": "beats/beat01/finger_1_new",
+    "in": 2.268,
+    "out": 2.768
+   },
+   {
+    "svg": "beats/beat01/finger_1",
+    "in": 2.497
+   },
+   {
+    "svg": "beats/beat01/finger_2_new",
+    "in": 2.535,
+    "out": 3.035
+   },
+   {
+    "svg": "beats/beat01/finger_2",
+    "in": 2.765
+   },
+   {
+    "svg": "beats/beat01/finger_3_new",
+    "in": 2.803,
+    "out": 3.303
+   },
+   {
+    "svg": "beats/beat01/finger_3",
+    "in": 3.032
+   },
+   {
+    "svg": "beats/beat01/finger_4_new",
+    "in": 3.071,
+    "out": 3.571
+   },
+   {
+    "svg": "beats/beat01/finger_4",
+    "in": 3.3
+   },
+   {
+    "svg": "beats/beat01/hand_lines"
+   }
+  ],
+  "labels": [
+   {
+    "id": "five",
+    "text": "Five",
+    "x": 1420,
+    "y": 480,
+    "w": 170,
+    "h": 76,
+    "in": 3.41,
+    "focal": true
+   }
+  ],
+  "camera": {
+   "in": 3.6,
+   "out": 10.533333333333333,
+   "scale": 1.06,
+   "focus": [
+    970,
+    640
+   ]
+  }
+ },
+ {
+  "id": "Beat03",
+  "duration_sec": 8.233333333333333,
+  "layers": [
+   {
+    "svg": "beats/beat03/sea"
+   },
+   {
+    "svg": "beats/beat03/islands",
+    "in": 2.33
+   },
+   {
+    "svg": "beats/beat03/north_america",
+    "in": 5.142,
+    "pad": 300,
+    "slide": {
+     "from": [
+      640,
+      -300
+     ],
+     "to": [
+      30,
+      0
+     ],
+     "start": 5.277,
+     "end": 7.034,
+     "ease": true
+    },
+    "clip": [
+     60,
+     60,
+     1800,
+     960
+    ]
+   }
+  ],
+  "labels": [
+   {
+    "id": "east",
+    "text": "East Polynesia",
+    "x": 765,
+    "y": 810,
+    "w": 390,
+    "h": 76,
+    "in": 2.535,
+    "out": 5.21
+   },
+   {
+    "id": "n",
+    "text": "More than\n500 islands",
+    "x": 90,
+    "y": 90,
+    "w": 320,
+    "h": 130,
+    "in": 3.506
+   },
+   {
+    "id": "note",
+    "text": "Not every\nisland shown",
+    "x": 90,
+    "y": 236,
+    "w": 320,
+    "h": 130,
+    "in": 4.682
+   }
+  ]
+ },
+ {
+  "id": "Beat12",
+  "duration_sec": 18.5,
+  "layers": [
+   {
+    "svg": "beats/beat12/sky"
+   },
+   {
+    "svg": "beats/beat12/track",
+    "in": 16.21
+   },
+   {
+    "svg": "beats/beat12/star",
+    "in": 9.551,
+    "slide": {
+     "from": [
+      0.4,
+      24.0
+     ],
+     "to": [
+      97.2,
+      -337.1
+     ],
+     "start": 6.05,
+     "end": 18.5
+    }
+   },
+   {
+    "svg": "beats/beat12/star_lit",
+    "in": 6.05,
+    "slide": {
+     "from": [
+      0.4,
+      24.0
+     ],
+     "to": [
+      97.2,
+      -337.1
+     ],
+     "start": 6.05,
+     "end": 18.5
+    },
+    "out": 9.701
+   },
+   {
+    "svg": "beats/beat12/star",
+    "in": 12.172,
+    "slide": {
+     "from": [
+      0.4,
+      24.0
+     ],
+     "to": [
+      73.5,
+      -248.6
+     ],
+     "start": 9.101,
+     "end": 18.5
+    }
+   },
+   {
+    "svg": "beats/beat12/star_lit",
+    "in": 9.101,
+    "slide": {
+     "from": [
+      0.4,
+      24.0
+     ],
+     "to": [
+      73.5,
+      -248.6
+     ],
+     "start": 9.101,
+     "end": 18.5
+    },
+    "out": 12.322
+   },
+   {
+    "svg": "beats/beat12/star",
+    "in": 14.659,
+    "slide": {
+     "from": [
+      0.4,
+      24.0
+     ],
+     "to": [
+      53.1,
+      -172.6
+     ],
+     "start": 11.722,
+     "end": 18.5
+    }
+   },
+   {
+    "svg": "beats/beat12/star_lit",
+    "in": 11.722,
+    "slide": {
+     "from": [
+      0.4,
+      24.0
+     ],
+     "to": [
+      53.1,
+      -172.6
+     ],
+     "start": 11.722,
+     "end": 18.5
+    },
+    "out": 14.809
+   },
+   {
+    "svg": "beats/beat12/star_lit",
+    "in": 14.209,
+    "slide": {
+     "from": [
+      0.4,
+      24.0
+     ],
+     "to": [
+      33.8,
+      -100.4
+     ],
+     "start": 14.209,
+     "end": 18.5
+    }
+   },
+   {
+    "svg": "beats/beat12/island"
+   },
+   {
+    "svg": "beats/beat12/sea",
+    "pad": 960,
+    "drift": {
+     "perSec": 150,
+     "every": 960,
+     "from": 0
+    }
+   },
+   {
+    "svg": "beats/beat12/canoe",
+    "pad": 160,
+    "bob": {
+     "dy": 26,
+     "rot": 2.5,
+     "period": 6.4,
+     "phase": 2.4216,
+     "rotPhase": 0.8508,
+     "origin": [
+      830,
+      740
+     ]
+    }
+   }
+  ],
+  "labels": [
+   {
+    "id": "path",
+    "text": "Star path",
+    "x": 1210,
+    "y": 150,
+    "w": 270,
+    "h": 76,
+    "focal": true,
+    "in": 17.054
+   }
+  ]
+ },
+ {
+  "id": "Beat13",
+  "duration_sec": 8.633333333333333,
+  "layers": [
+   {
+    "svg": "beats/beat12/sky"
+   },
+   {
+    "svg": "beats/beat12/track",
+    "out": 2.2,
+    "fade": 0.5
+   },
+   {
+    "svg": "beats/beat12/star",
+    "slide": {
+     "from": [
+      97.2,
+      -337.1
+     ],
+     "to": [
+      114.3,
+      -400.9
+     ],
+     "start": 0,
+     "end": 2.2
+    },
+    "out": 2.2,
+    "fade": 0.5
+   },
+   {
+    "svg": "beats/beat12/star",
+    "slide": {
+     "from": [
+      73.5,
+      -248.6
+     ],
+     "to": [
+      90.6,
+      -312.4
+     ],
+     "start": 0,
+     "end": 2.2
+    },
+    "out": 2.201,
+    "fade": 0.5
+   },
+   {
+    "svg": "beats/beat12/star",
+    "slide": {
+     "from": [
+      53.1,
+      -172.6
+     ],
+     "to": [
+      70.2,
+      -236.4
+     ],
+     "start": 0,
+     "end": 2.2
+    },
+    "out": 2.202,
+    "fade": 0.5
+   },
+   {
+    "svg": "beats/beat12/star_lit",
+    "slide": {
+     "from": [
+      33.8,
+      -100.4
+     ],
+     "to": [
+      50.9,
+      -164.2
+     ],
+     "start": 0,
+     "end": 2.2
+    },
+    "out": 2.2030000000000003,
+    "fade": 0.5
+   },
+   {
+    "svg": "beats/beat12/island",
+    "out": 2.2,
+    "fade": 0.5
+   },
+   {
+    "svg": "beats/beat13/clouds_left",
+    "pad": 1100,
+    "slide": {
+     "from": [
+      -1200,
+      0
+     ],
+     "to": [
+      0,
+      0
+     ],
+     "start": 0.3,
+     "end": 2.4,
+     "ease": true
+    }
+   },
+   {
+    "svg": "beats/beat13/clouds_right",
+    "pad": 1100,
+    "slide": {
+     "from": [
+      1080,
+      0
+     ],
+     "to": [
+      0,
+      0
+     ],
+     "start": 0.3,
+     "end": 2.4,
+     "ease": true
+    }
+   },
+   {
+    "svg": "beats/beat12/sea",
+    "pad": 960,
+    "drift": {
+     "perSec": 150,
+     "every": 960,
+     "from": 855.0
+    }
+   },
+   {
+    "svg": "beats/beat13/swell",
+    "in": 3.078,
+    "pad": 960,
+    "drift": {
+     "perSec": 150,
+     "every": 960,
+     "from": 855.0
+    }
+   },
+   {
+    "svg": "beats/beat12/canoe",
+    "pad": 160,
+    "bob": {
+     "dy": 26,
+     "rot": 2.5,
+     "period": 6.4,
+     "phase": 1.7344,
+     "rotPhase": 0.1636,
+     "origin": [
+      830,
+      740
+     ]
+    }
+   }
+  ],
+  "labels": [
+   {
+    "id": "path",
+    "text": "Star path",
+    "x": 1210,
+    "y": 150,
+    "w": 270,
+    "h": 76,
+    "focal": true,
+    "out": 0.4
+   },
+   {
+    "id": "swell",
+    "text": "Steady swell",
+    "x": 1340,
+    "y": 930,
+    "w": 370,
+    "h": 76,
+    "in": 3.404,
+    "focal": true
+   }
+  ]
+ },
+ {
+  "id": "Beat14",
+  "duration_sec": 12.966666666666667,
+  "layers": [
+   {
+    "svg": "beats/beat14/sun",
+    "in": 0.4,
+    "pad": 400,
+    "slide": {
+     "from": [
+      700,
+      60
+     ],
+     "to": [
+      -560,
+      10
+     ],
+     "start": 2.9,
+     "end": 8.805
+    }
+   },
+   {
+    "svg": "beats/beat14/island"
+   },
+   {
+    "svg": "beats/beat14/canoe"
+   },
+   {
+    "svg": "beats/beat14/sea"
+   },
+   {
+    "svg": "beats/beat14/birds_out",
+    "in": 3.05,
+    "out": 6.7,
+    "pad": 400,
+    "slide": {
+     "from": [
+      0,
+      60
+     ],
+     "to": [
+      -760,
+      -20
+     ],
+     "start": 3.15,
+     "end": 6.6
+    }
+   },
+   {
+    "svg": "beats/beat14/birds_home",
+    "in": 6.7,
+    "out": 9.105,
+    "pad": 400,
+    "slide": {
+     "from": [
+      -760,
+      -20
+     ],
+     "to": [
+      0,
+      60
+     ],
+     "start": 6.81,
+     "end": 9.1
+    }
+   },
+   {
+    "svg": "beats/beat14/cloud",
+    "in": 9.11
+   },
+   {
+    "svg": "beats/beat14/sight",
+    "in": 11.083
+   }
+  ],
+  "labels": [
+   {
+    "id": "am",
+    "text": "Morning: outward",
+    "x": 700,
+    "y": 880,
+    "w": 460,
+    "h": 76,
+    "in": 3.25,
+    "out": 6.6
+   },
+   {
+    "id": "pm",
+    "text": "Afternoon: homeward",
+    "x": 700,
+    "y": 880,
+    "w": 540,
+    "h": 76,
+    "in": 6.81,
+    "out": 9.107
+   }
+  ]
+ },
+ {
+  "id": "Beat15",
+  "duration_sec": 12.933333333333334,
+  "layers": [
+   {
+    "svg": "beats/beat15/sea"
+   },
+   {
+    "svg": "beats/beat15/boat"
+   },
+   {
+    "svg": "beats/beat15/taro",
+    "in": 2.82,
+    "slide": {
+     "from": [
+      0,
+      -46
+     ],
+     "to": [
+      0,
+      0
+     ],
+     "start": 2.82,
+     "end": 3.22
+    }
+   },
+   {
+    "svg": "beats/beat15/yams",
+    "in": 3.8,
+    "slide": {
+     "from": [
+      0,
+      -46
+     ],
+     "to": [
+      0,
+      0
+     ],
+     "start": 3.8,
+     "end": 4.2
+    }
+   },
+   {
+    "svg": "beats/beat15/bananas",
+    "in": 4.68,
+    "slide": {
+     "from": [
+      0,
+      -46
+     ],
+     "to": [
+      0,
+      0
+     ],
+     "start": 4.68,
+     "end": 5.08
+    }
+   },
+   {
+    "svg": "beats/beat15/pig",
+    "in": 5.7,
+    "slide": {
+     "from": [
+      0,
+      -46
+     ],
+     "to": [
+      0,
+      0
+     ],
+     "start": 5.7,
+     "end": 6.1
+    }
+   },
+   {
+    "svg": "beats/beat15/dog",
+    "in": 6.137,
+    "slide": {
+     "from": [
+      0,
+      -46
+     ],
+     "to": [
+      0,
+      0
+     ],
+     "start": 6.137,
+     "end": 6.537
+    }
+   },
+   {
+    "svg": "beats/beat15/chicken",
+    "in": 6.794,
+    "slide": {
+     "from": [
+      0,
+      -46
+     ],
+     "to": [
+      0,
+      0
+     ],
+     "start": 6.794,
+     "end": 7.194
+    }
+   },
+   {
+    "svg": "beats/beat15/shoot",
+    "in": 8.02,
+    "slide": {
+     "from": [
+      0,
+      -46
+     ],
+     "to": [
+      0,
+      0
+     ],
+     "start": 8.02,
+     "end": 8.42
+    }
+   },
+   {
+    "svg": "beats/beat15/shoots",
+    "in": 10.644,
+    "slide": {
+     "from": [
+      0,
+      -46
+     ],
+     "to": [
+      0,
+      0
+     ],
+     "start": 10.644,
+     "end": 11.044
+    }
+   }
+  ],
+  "labels": [
+   {
+    "id": "plants",
+    "text": "Food plants",
+    "x": 790,
+    "y": 945,
+    "w": 360,
+    "h": 76,
+    "in": 5.1
+   },
+   {
+    "id": "animals",
+    "text": "Animals",
+    "x": 540,
+    "y": 318,
+    "w": 260,
+    "h": 76,
+    "in": 7.2
+   }
+  ]
+ },
+ {
+  "id": "Beat04",
+  "duration_sec": 14.133333333333333,
+  "layers": [
+   {
+    "svg": "beats/beat04/disc"
+   },
+   {
+    "svg": "beats/beat04/onward",
+    "in": 11.39
+   },
+   {
+    "svg": "beats/beat04/course",
+    "in": 7.671,
+    "out": 11.481
+   },
+   {
+    "svg": "beats/beat04/stop",
+    "in": 10.142,
+    "out": 11.481
+   },
+   {
+    "svg": "beats/beat04/canoe",
+    "in": 0.882,
+    "pad": 60,
+    "bob": {
+     "dy": 5,
+     "rot": 1.2,
+     "period": 5,
+     "origin": [
+      960,
+      680
+     ]
+    }
+   },
+   {
+    "svg": "beats/beat04/front"
+   }
+  ],
+  "labels": [
+   {
+    "id": "none",
+    "text": "No landmarks",
+    "x": 770,
+    "y": 120,
+    "w": 380,
+    "h": 76,
+    "in": 2.904
+   }
+  ]
+ },
+ {
+  "id": "Beat06",
+  "duration_sec": 10.233333333333333,
+  "layers": [
+   {
+    "svg": "beats/beat06/leaves"
+   },
+   {
+    "svg": "beats/beat06/band_1",
+    "in": 4.6
+   },
+   {
+    "svg": "beats/beat06/band_2",
+    "in": 4.98
+   },
+   {
+    "svg": "beats/beat06/band_3",
+    "in": 5.36
+   },
+   {
+    "svg": "beats/beat06/band_4",
+    "in": 5.74
+   },
+   {
+    "svg": "beats/beat06/band_5",
+    "in": 6.12
+   },
+   {
+    "svg": "beats/beat06/band_6",
+    "in": 6.5
+   },
+   {
+    "svg": "beats/beat06/root",
+    "in": 7.129
+   }
+  ],
+  "labels": [
+   {
+    "id": "n",
+    "text": "400 languages",
+    "x": 765,
+    "y": 110,
+    "w": 390,
+    "h": 76,
+    "in": 4.554
+   },
+   {
+    "id": "root",
+    "text": "Taiwan, about\n5,000 years ago",
+    "x": 1060,
+    "y": 850,
+    "w": 440,
+    "h": 130,
+    "in": 7.697,
+    "focal": true,
+    "to": [
+     996,
+     868
+    ],
+    "dot": false
+   },
+   {
+    "id": "s",
+    "text": "Simplified tree",
+    "x": 170,
+    "y": 880,
+    "w": 400,
+    "h": 76,
+    "in": 4.676
+   }
+  ]
+ },
+ {
+  "id": "Beat09",
+  "duration_sec": 16.566666666666666,
+  "layers": [
+   {
+    "svg": "beats/beat09/ground"
+   },
+   {
+    "svg": "beats/beat09/village_left",
+    "in": 3.27
+   },
+   {
+    "svg": "beats/beat09/village_right",
+    "in": 3.27
+   },
+   {
+    "svg": "beats/beat09/fleet_0",
+    "in": 6.46
+   },
+   {
+    "svg": "beats/beat09/fleet_1",
+    "in": 6.904
+   },
+   {
+    "svg": "beats/beat09/fleet_2",
+    "in": 7.349
+   },
+   {
+    "svg": "beats/beat09/fleet_3",
+    "in": 7.639
+   },
+   {
+    "svg": "beats/beat09/fleet_4",
+    "in": 7.826
+   },
+   {
+    "svg": "beats/beat09/fleet_5",
+    "in": 8.013
+   },
+   {
+    "svg": "beats/beat09/fleet_6",
+    "in": 8.2
+   },
+   {
+    "svg": "beats/beat09/one",
+    "in": 8.78
+   },
+   {
+    "svg": "beats/beat09/word_0",
+    "in": 10.241
+   },
+   {
+    "svg": "beats/beat09/word_1",
+    "in": 10.791
+   },
+   {
+    "svg": "beats/beat09/word_2",
+    "in": 11.341
+   },
+   {
+    "svg": "beats/beat09/word_3",
+    "in": 11.891
+   }
+  ],
+  "labels": [
+   {
+    "id": "q",
+    "text": "?",
+    "x": 905,
+    "y": 130,
+    "w": 110,
+    "h": 130,
+    "in": 0.7,
+    "focal": true,
+    "size": 96
+   },
+   {
+    "id": "big",
+    "text": "Large migration?",
+    "x": 270,
+    "y": 300,
+    "w": 450,
+    "h": 76,
+    "in": 7.527
+   },
+   {
+    "id": "small",
+    "text": "Small groups,\nshared language?",
+    "x": 1170,
+    "y": 274,
+    "w": 460,
+    "h": 130,
+    "in": 9.299
+   }
+  ]
+ },
+ {
+  "id": "Beat18",
+  "duration_sec": 15.3,
+  "layers": [
+   {
+    "svg": "beats/beat18/rain",
+    "in": 9.69,
+    "out": 12.5,
+    "pad": 240,
+    "drift": {
+     "perSec": 900,
+     "every": 240,
+     "axis": "y"
+    }
+   },
+   {
+    "svg": "beats/beat18/sail"
+   },
+   {
+    "svg": "beats/beat18/boat"
+   },
+   {
+    "svg": "beats/beat18/sea"
+   },
+   {
+    "svg": "beats/beat18/runoff",
+    "in": 10.288,
+    "out": 12.663
+   },
+   {
+    "svg": "beats/beat18/gourd",
+    "in": 9.4
+   },
+   {
+    "svg": "beats/beat18/fresh",
+    "in": 1.975
+   },
+   {
+    "svg": "beats/beat18/dried",
+    "in": 4.95
+   },
+   {
+    "svg": "beats/beat18/fermented",
+    "in": 5.514
+   },
+   {
+    "svg": "beats/beat18/fishing",
+    "in": 12.989
+   }
+  ],
+  "labels": [
+   {
+    "id": "a",
+    "text": "Fresh",
+    "x": 1118,
+    "y": 388,
+    "w": 190,
+    "h": 76,
+    "in": 3.45
+   },
+   {
+    "id": "b",
+    "text": "Dried",
+    "x": 1381,
+    "y": 388,
+    "w": 190,
+    "h": 76,
+    "in": 5.063
+   },
+   {
+    "id": "c",
+    "text": "Fermented",
+    "x": 1588,
+    "y": 388,
+    "w": 300,
+    "h": 76,
+    "in": 5.773
+   }
+  ]
+ },
+ {
+  "id": "Beat19",
+  "duration_sec": 11.666666666666666,
+  "layers": [
+   {
+    "svg": "beats/beat19/sea_back"
+   },
+   {
+    "svg": "beats/beat19/sun",
+    "pad": 200,
+    "slide": {
+     "from": [
+      -40,
+      -150
+     ],
+     "to": [
+      20,
+      150
+     ],
+     "start": 0,
+     "end": 11.667
+    }
+   },
+   {
+    "svg": "beats/beat19/deck"
+   },
+   {
+    "svg": "beats/beat19/mending"
+   },
+   {
+    "svg": "beats/beat19/singing"
+   },
+   {
+    "svg": "beats/beat19/looking"
+   },
+   {
+    "svg": "beats/beat19/sea_front"
+   }
+  ],
+  "labels": [
+   {
+    "id": "w",
+    "text": "The waiting",
+    "x": 800,
+    "y": 150,
+    "w": 320,
+    "h": 76,
+    "in": 1.493
+   }
+  ]
+ },
+ {
+  "id": "Beat25",
+  "duration_sec": 11.966666666666667,
+  "layers": [
+   {
+    "svg": "beats/beat25/ground"
+   },
+   {
+    "svg": "beats/beat25/left",
+    "pad": 300,
+    "slide": {
+     "from": [
+      -90,
+      0
+     ],
+     "to": [
+      0,
+      0
+     ],
+     "start": 4.6,
+     "end": 8.2
+    }
+   },
+   {
+    "svg": "beats/beat25/right",
+    "pad": 300,
+    "slide": {
+     "from": [
+      90,
+      0
+     ],
+     "to": [
+      0,
+      0
+     ],
+     "start": 4.6,
+     "end": 8.2
+    }
+   },
+   {
+    "svg": "beats/beat25/space",
+    "in": 8.947
+   }
+  ],
+  "labels": [
+   {
+    "id": "c",
+    "text": "Contact before\nEuropeans",
+    "x": 760,
+    "y": 170,
+    "w": 400,
+    "h": 130,
+    "in": 9.701
+   }
+  ]
+ },
+ {
+  "id": "Beat27",
+  "duration_sec": 15.266666666666667,
+  "layers": [
+   {
+    "svg": "beats/beat27/sea",
+    "out": 3.2
+   },
+   {
+    "svg": "beats/beat27/wake",
+    "out": 3.5
+   },
+   {
+    "svg": "beats/beat27/canoe",
+    "out": 1.9,
+    "pad": 900,
+    "slide": {
+     "from": [
+      0,
+      0
+     ],
+     "to": [
+      260,
+      20
+     ],
+     "start": 0,
+     "end": 1.9
+    }
+   },
+   {
+    "svg": "beats/beat27/hand",
+    "in": 3.2
+   },
+   {
+    "svg": "beats/beat27/finger_0",
+    "in": 9.13
+   },
+   {
+    "svg": "beats/beat27/finger_1",
+    "in": 9.423
+   },
+   {
+    "svg": "beats/beat27/finger_2",
+    "in": 9.715
+   },
+   {
+    "svg": "beats/beat27/finger_3",
+    "in": 10.008
+   },
+   {
+    "svg": "beats/beat27/finger_4",
+    "in": 10.3
+   },
+   {
+    "svg": "beats/beat27/hand_lines",
+    "in": 3.2
+   },
+   {
+    "svg": "beats/beat27/crease_red",
+    "in": 3.7,
+    "wipe": {
+     "from": 800,
+     "to": 1145,
+     "start": 3.7,
+     "end": 7.051
+    }
+   }
+  ],
+  "labels": []
+ },
+ {
+  "id": "Beat07",
+  "duration_sec": 9.2,
+  "map": {
+   "file": "beat07",
+   "in": 0,
+   "out": 9.2,
+   "behind": true
+  },
+  "layers": [
+   {
+    "svg": "beats/beat07/icon_0_new",
+    "in": 2.73,
+    "out": 3.425
+   },
+   {
+    "svg": "beats/beat07/icon_0",
+    "in": 3.34
+   },
+   {
+    "svg": "beats/beat07/icon_1_new",
+    "in": 3.34,
+    "out": 4.319
+   },
+   {
+    "svg": "beats/beat07/icon_1",
+    "in": 4.225
+   },
+   {
+    "svg": "beats/beat07/icon_2_new",
+    "in": 4.225,
+    "out": 5.25
+   },
+   {
+    "svg": "beats/beat07/icon_2",
+    "in": 5.169
+   },
+   {
+    "svg": "beats/beat07/icon_3_new",
+    "in": 5.169,
+    "out": 6.062
+   },
+   {
+    "svg": "beats/beat07/icon_3",
+    "in": 5.981
+   },
+   {
+    "svg": "beats/beat07/icon_4_new",
+    "in": 5.981,
+    "out": 6.875
+   },
+   {
+    "svg": "beats/beat07/icon_4",
+    "in": 6.794
+   },
+   {
+    "svg": "beats/beat07/icon_5_new",
+    "in": 6.794,
+    "out": 7.688
+   },
+   {
+    "svg": "beats/beat07/icon_5",
+    "in": 7.606
+   },
+   {
+    "svg": "beats/beat07/icon_6_new",
+    "in": 7.606,
+    "out": 8.5
+   },
+   {
+    "svg": "beats/beat07/icon_6",
+    "in": 8.419
+   },
+   {
+    "svg": "beats/beat07/icon_7_new",
+    "in": 8.419
+   }
+  ],
+  "labels": [
+   {
+    "id": "p",
+    "text": "Pottery",
+    "x": 670,
+    "y": 112,
+    "w": 240,
+    "h": 76,
+    "in": 3.0
+   },
+   {
+    "id": "s",
+    "text": "Stone tools",
+    "x": 730,
+    "y": 280,
+    "w": 320,
+    "h": 76,
+    "in": 3.849
+   },
+   {
+    "id": "n",
+    "text": "Not exact find sites",
+    "x": 1250,
+    "y": 110,
+    "w": 500,
+    "h": 76,
+    "in": 4.6
+   }
+  ]
+ },
+ {
+  "id": "Beat08",
+  "duration_sec": 15.0,
+  "map": {
+   "file": "beat08",
+   "in": 0,
+   "out": 15.0,
+   "behind": true
+  },
+  "layers": [
+   {
+    "svg": "beats/beat07/icon_0",
+    "out": 1.6,
+    "fade": 1.4
+   },
+   {
+    "svg": "beats/beat07/icon_1",
+    "out": 1.6,
+    "fade": 1.4
+   },
+   {
+    "svg": "beats/beat07/icon_2",
+    "out": 1.6,
+    "fade": 1.4
+   },
+   {
+    "svg": "beats/beat07/icon_3",
+    "out": 1.6,
+    "fade": 1.4
+   },
+   {
+    "svg": "beats/beat07/icon_4",
+    "out": 1.6,
+    "fade": 1.4
+   },
+   {
+    "svg": "beats/beat07/icon_5",
+    "out": 1.6,
+    "fade": 1.4
+   },
+   {
+    "svg": "beats/beat07/icon_6",
+    "out": 1.6,
+    "fade": 1.4
+   },
+   {
+    "svg": "beats/beat07/icon_7_new",
+    "out": 1.6,
+    "fade": 1.4
+   },
+   {
+    "svg": "beats/beat08/threads_taiwan",
+    "in": 9.521,
+    "wipe": {
+     "from": 1700,
+     "to": 440,
+     "start": 9.521,
+     "end": 11.936
+    }
+   },
+   {
+    "svg": "beats/beat08/end_taiwan",
+    "in": 11.741
+   },
+   {
+    "svg": "beats/beat08/threads_luzon",
+    "in": 12.801,
+    "wipe": {
+     "from": 1700,
+     "to": 440,
+     "start": 12.801,
+     "end": 13.797
+    }
+   },
+   {
+    "svg": "beats/beat08/end_luzon",
+    "in": 13.735
+   },
+   {
+    "svg": "beats/beat08/glow",
+    "in": 6.1
+   },
+   {
+    "svg": "beats/beat08/light_0",
+    "in": 4.246
+   },
+   {
+    "svg": "beats/beat08/light_1",
+    "in": 4.843
+   },
+   {
+    "svg": "beats/beat08/light_2",
+    "in": 5.441
+   },
+   {
+    "svg": "beats/beat08/light_3",
+    "in": 6.038
+   }
+  ],
+  "labels": [
+   {
+    "id": "old_p",
+    "text": "Pottery",
+    "x": 670,
+    "y": 112,
+    "w": 240,
+    "h": 76,
+    "out": 1.6,
+    "fade": 1.4
+   },
+   {
+    "id": "old_s",
+    "text": "Stone tools",
+    "x": 730,
+    "y": 280,
+    "w": 320,
+    "h": 76,
+    "out": 1.6,
+    "fade": 1.4
+   },
+   {
+    "id": "old_n",
+    "text": "Not exact find sites",
+    "x": 1250,
+    "y": 110,
+    "w": 500,
+    "h": 76,
+    "out": 1.6,
+    "fade": 1.4
+   },
+   {
+    "id": "v",
+    "text": "Vanuatu\nand Tonga",
+    "x": 1520,
+    "y": 560,
+    "w": 270,
+    "h": 130,
+    "in": 6.2
+   },
+   {
+    "id": "t",
+    "text": "Taiwan",
+    "x": 520,
+    "y": 96,
+    "w": 230,
+    "h": 76,
+    "in": 11.864
+   },
+   {
+    "id": "p",
+    "text": "Philippines",
+    "x": 584,
+    "y": 420,
+    "w": 290,
+    "h": 76,
+    "in": 13.797
+   }
+  ]
+ },
+ {
+  "id": "Beat20",
+  "duration_sec": 13.5,
+  "map": {
+   "file": "beat20",
+   "in": 0,
+   "out": 13.5,
+   "behind": true
+  },
+  "layers": [
+   {
+    "svg": "beats/beat20/end_west",
+    "in": 3.33
+   },
+   {
+    "svg": "beats/beat20/end_east",
+    "in": 5.66
+   },
+   {
+    "svg": "beats/beat20/thread",
+    "in": 9.739,
+    "wipe": {
+     "from": 340,
+     "to": 1470,
+     "start": 9.739,
+     "end": 12.039
+    }
+   }
+  ],
+  "labels": [
+   {
+    "id": "m",
+    "text": "Madagascar",
+    "x": 450,
+    "y": 760,
+    "w": 330,
+    "h": 76,
+    "in": 3.4
+   },
+   {
+    "id": "b",
+    "text": "Southern Borneo",
+    "x": 990,
+    "y": 660,
+    "w": 440,
+    "h": 76,
+    "in": 5.66,
+    "to": [
+     1445,
+     474
+    ],
+    "dot": false
+   },
+   {
+    "id": "k",
+    "text": "More than 7,000 km",
+    "x": 600,
+    "y": 372,
+    "w": 500,
+    "h": 76,
+    "in": 6.705
+   }
+  ]
+ },
+ {
+  "id": "Beat21",
+  "duration_sec": 13.366666666666667,
+  "layers": [
+   {
+    "svg": "beats/beat21/madagascar"
+   },
+   {
+    "svg": "beats/beat21/window"
+   },
+   {
+    "svg": "beats/beat21/start",
+    "in": 0.4
+   },
+   {
+    "svg": "beats/beat21/thread_language",
+    "in": 4.655,
+    "wipe": {
+     "from": 420,
+     "to": 1480,
+     "start": 4.655,
+     "end": 6.0
+    }
+   },
+   {
+    "svg": "beats/beat21/speech",
+    "in": 6.0
+   },
+   {
+    "svg": "beats/beat21/thread_dna",
+    "in": 7.886,
+    "wipe": {
+     "from": 420,
+     "to": 1480,
+     "start": 7.886,
+     "end": 10.0
+    }
+   },
+   {
+    "svg": "beats/beat21/helix",
+    "in": 10.0
+   },
+   {
+    "svg": "beats/beat21/gap",
+    "in": 12.062
+   }
+  ],
+  "labels": [
+   {
+    "id": "l",
+    "text": "Language:\nSoutheast Barito",
+    "x": 1350,
+    "y": 262,
+    "w": 420,
+    "h": 130,
+    "in": 6.701
+   },
+   {
+    "id": "d",
+    "text": "DNA:\nBanjar",
+    "x": 1500,
+    "y": 770,
+    "w": 210,
+    "h": 130,
+    "in": 10.465
+   }
+  ]
+ },
+ {
+  "id": "Beat22",
+  "duration_sec": 16.2,
+  "map": {
+   "file": "beat22",
+   "in": 0,
+   "out": 16.2,
+   "behind": true
+  },
+  "layers": [
+   {
+    "svg": "beats/beat22/line",
+    "in": 3.2,
+    "wipe": {
+     "from": 1450,
+     "to": 520,
+     "start": 3.2,
+     "end": 13.522
+    }
+   },
+   {
+    "svg": "beats/beat22/ship",
+    "in": 0.8,
+    "out": 6.533,
+    "pad": 700,
+    "slide": {
+     "from": [
+      486,
+      -68
+     ],
+     "to": [
+      351,
+      -60
+     ],
+     "start": 3.2,
+     "end": 6.426
+    }
+   },
+   {
+    "svg": "beats/beat22/ship",
+    "in": 6.426,
+    "pad": 700,
+    "slide": {
+     "from": [
+      351,
+      -60
+     ],
+     "to": [
+      50,
+      66
+     ],
+     "start": 6.426,
+     "end": 14.597
+    }
+   }
+  ],
+  "labels": [
+   {
+    "id": "o",
+    "text": "One suggestion",
+    "x": 740,
+    "y": 376,
+    "w": 400,
+    "h": 76,
+    "in": 11.045
+   },
+   {
+    "id": "r",
+    "text": "Route unknown",
+    "x": 560,
+    "y": 820,
+    "w": 390,
+    "h": 76,
+    "in": 14.597
+   }
+  ]
+ },
+ {
+  "id": "Beat23",
+  "duration_sec": 20.333333333333332,
+  "layers": [
+   {
+    "svg": "beats/beat23/soil_3",
+    "out": 15.49
+   },
+   {
+    "svg": "beats/beat23/soil_2",
+    "in": 1.2,
+    "out": 15.49
+   },
+   {
+    "svg": "beats/beat23/soil_1",
+    "in": 2.5,
+    "out": 15.49
+   },
+   {
+    "svg": "beats/beat23/soil_0",
+    "in": 3.8,
+    "out": 15.49
+   },
+   {
+    "svg": "beats/beat23/rice_old",
+    "in": 4.769,
+    "out": 15.49
+   },
+   {
+    "svg": "beats/beat23/mung_old",
+    "in": 5.218,
+    "out": 15.49
+   },
+   {
+    "svg": "beats/beat23/focus",
+    "in": 6.813,
+    "out": 15.49
+   },
+   {
+    "svg": "beats/beat23/rice_new",
+    "in": 10.25,
+    "out": 15.49
+   },
+   {
+    "svg": "beats/beat23/island",
+    "in": 15.49
+   },
+   {
+    "svg": "beats/beat23/from_asia",
+    "in": 16.567,
+    "wipe": {
+     "from": 1610,
+     "to": 950,
+     "start": 16.567,
+     "end": 18.385
+    }
+   },
+   {
+    "svg": "beats/beat23/from_africa",
+    "in": 16.567,
+    "wipe": {
+     "from": 310,
+     "to": 970,
+     "start": 16.567,
+     "end": 18.385
+    }
+   },
+   {
+    "svg": "beats/beat23/meeting",
+    "in": 18.385
+   }
+  ],
+  "labels": [
+   {
+    "id": "c0",
+    "text": "Comoros",
+    "x": 385,
+    "y": 194,
+    "w": 240,
+    "h": 76,
+    "out": 6.813
+   },
+   {
+    "id": "m0",
+    "text": "Madagascar",
+    "x": 1255,
+    "y": 194,
+    "w": 320,
+    "h": 76,
+    "out": 11.09
+   },
+   {
+    "id": "c",
+    "text": "Comoros:\nrice, mung beans",
+    "x": 285,
+    "y": 140,
+    "w": 440,
+    "h": 130,
+    "in": 7.212,
+    "out": 15.49
+   },
+   {
+    "id": "m",
+    "text": "Madagascar:\nrice, later",
+    "x": 1240,
+    "y": 140,
+    "w": 350,
+    "h": 130,
+    "in": 11.09,
+    "out": 15.49
+   },
+   {
+    "id": "q",
+    "text": "?",
+    "x": 1360,
+    "y": 760,
+    "w": 110,
+    "h": 110,
+    "in": 13.476,
+    "size": 110,
+    "faint": true,
+    "out": 15.49
+   },
+   {
+    "id": "e",
+    "text": "Earlier arrivals: debated",
+    "x": 1105,
+    "y": 940,
+    "w": 620,
+    "h": 76,
+    "in": 14.515,
+    "out": 15.49
+   },
+   {
+    "id": "af",
+    "text": "Africa",
+    "x": 210,
+    "y": 372,
+    "w": 200,
+    "h": 76,
+    "in": 16.298
+   },
+   {
+    "id": "as",
+    "text": "Asia",
+    "x": 1510,
+    "y": 372,
+    "w": 200,
+    "h": 76,
+    "in": 16.298
+   }
+  ]
+ },
+ {
+  "id": "Beat26",
+  "duration_sec": 21.766666666666666,
+  "map": {
+   "file": "beat26",
+   "in": 0,
+   "out": 21.767,
+   "behind": true
+  },
+  "layers": [
+   {
+    "svg": "beats/beat26/place_taiwan",
+    "in": 2.917
+   },
+   {
+    "svg": "beats/beat26/place_malay",
+    "in": 6.796
+   },
+   {
+    "svg": "beats/beat26/place_madagascar",
+    "in": 8.675
+   },
+   {
+    "svg": "beats/beat26/place_rapa_nui",
+    "in": 10.836
+   },
+   {
+    "svg": "beats/beat26/hand"
+   },
+   {
+    "svg": "beats/beat26/finger_0_new",
+    "in": 5.642,
+    "out": 6.142
+   },
+   {
+    "svg": "beats/beat26/finger_0",
+    "in": 5.961
+   },
+   {
+    "svg": "beats/beat26/finger_1_new",
+    "in": 7.417,
+    "out": 7.917
+   },
+   {
+    "svg": "beats/beat26/finger_1",
+    "in": 7.852
+   },
+   {
+    "svg": "beats/beat26/finger_2_new",
+    "in": 9.592,
+    "out": 10.092
+   },
+   {
+    "svg": "beats/beat26/finger_2",
+    "in": 9.93
+   },
+   {
+    "svg": "beats/beat26/finger_3_new",
+    "in": 11.657,
+    "out": 12.157
+   },
+   {
+    "svg": "beats/beat26/finger_3",
+    "in": 11.974
+   },
+   {
+    "svg": "beats/beat26/finger_4_new",
+    "in": 16.772
+   },
+   {
+    "svg": "beats/beat26/hand_lines"
+   }
+  ],
+  "labels": [
+   {
+    "id": "a",
+    "text": "lima",
+    "x": 812,
+    "y": 330,
+    "w": 150,
+    "h": 76,
+    "in": 5.819,
+    "to": [
+     774,
+     318
+    ],
+    "dot": false
+   },
+   {
+    "id": "b",
+    "text": "lima",
+    "x": 376,
+    "y": 604,
+    "w": 160,
+    "h": 76,
+    "in": 7.658,
+    "to": [
+     600,
+     492
+    ],
+    "dot": false
+   },
+   {
+    "id": "c",
+    "text": "dimy",
+    "x": 210,
+    "y": 760,
+    "w": 180,
+    "h": 76,
+    "in": 9.779,
+    "to": [
+     188,
+     688
+    ],
+    "dot": false
+   },
+   {
+    "id": "d",
+    "text": "rima",
+    "x": 1660,
+    "y": 840,
+    "w": 160,
+    "h": 76,
+    "in": 11.833,
+    "to": [
+     1768,
+     758
+    ],
+    "dot": false
+   }
+  ]
+ }
+]

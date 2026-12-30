@@ -45,3 +45,6 @@
 25. **Cảnh 13:** thuyền nhìn từ trên xuống nhưng chân trời nhìn ngang, nên phối cảnh không thật. Chấp nhận để thấy rõ hai thân là một thuyền. Mây che gần hết trời mà mặt biển không tối đi.
 26. **Buồm và dây (cảnh 4, 9, 13, 14, 18, 27):** cột đứng, sào thẳng buộc dọc cột, cần cong, dây néo và một dây lèo có nguồn (hokulea.com). Chưa có nguồn: độ cao cột so với sào, số chỗ buộc, chỗ dây lèo bắt vào thuyền. Cảnh 9 và 27 bỏ dây vì hình quá nhỏ. Cảnh 18 không vẽ dây néo trước vì mũi thuyền ngoài khung.
 27. **Cảnh 12 và 13** là một cú máy liền: cùng thuyền, biển và trời. Thuyền nhấp nhô suốt cảnh 12, nên sóng có trước khi lời kể nhắc tới. Các sao mọc chậm và sát nhau hơn bản cũ vì chân trời cao hơn.
+28. **Khớp giọng đọc (`scripts/retime.py`):** giờ của từng từ ước lượng theo số chữ trong câu, sai số vài phần mười giây. Chưa có người nghe để xác nhận.
+29. **Cảnh 1** đẩy máy rất chậm (tối đa 6%) sau khi đếm xong, để hình không đứng yên 5 giây.
+30. **Cảnh 16b:** nhãn "Hawaii" cách viền đúng 24 px, và chạm dưới mức đó trong vài khung khi đang hiện ra. Script đo báo trượt ở một khung (giây 9,3).

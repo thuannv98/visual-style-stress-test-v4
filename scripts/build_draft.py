@@ -1,10 +1,11 @@
-"""Joins the clips in order into one silent draft, and a review copy with the narration underneath.
+"""Joins the clips in order, lays the recorded narration under them, and writes two review copies.
 
-    python3 scripts/build_draft.py <script.md> <output folder>
+    python3 scripts/build_draft.py <recording folder> <output folder> <draft number>
 
-The script's beat table gives the order, the seconds and the words. A clip whose length differs
-from the table stops the build. Subtitle timing is shared out by word count: it is not a voice recording.
+The recording folder holds timing.json, voice-track.wav and voice-track.srt. A clip whose length
+differs from data/timed/frames.json (written by scripts/retime.py) stops the build.
 """
+import json
 import re
 import subprocess
 import sys
@@ -14,27 +15,15 @@ VERSION = {16: "16b", 17: "17b"}                   # which drawing of a beat is 
 STRIP = 200                                        # review copy: height of the band under the picture
 
 
-def beats(path):
-    for row in Path(path).read_text(encoding="utf-8").splitlines():
-        c = [x.strip() for x in row.split("|")]
-        if len(c) > 6 and c[1].isdigit() and c[2].isdigit():
-            yield int(c[1]), int(c[2]), c[4]
-
-
-def chunks(text, most=14):
-    """Short pieces that break at sentences, then at commas, then between words."""
-    for s in re.findall(r"[^.?!]+[.?!]+", text):
-        words = s.split()
-        while len(words) > most:
-            half = range(4, min(most, len(words) - 3) + 1)
-            cut = min(half, key=lambda k: (not words[k - 1].endswith(","), abs(k - len(words) / 2)))
-            yield " ".join(words[:cut])
-            words = words[cut:]
-        yield " ".join(words)
+def subtitles(path):
+    sec = lambda x: sum(float(v) * k for v, k in zip(x.replace(",", ".").split(":"), (3600, 60, 1)))
+    for block in re.split(r"\n\s*\n", Path(path).read_text(encoding="utf-8").strip()):
+        rows = block.splitlines()
+        a, b = rows[1].split(" --> ")
+        yield sec(a), sec(b.split()[0]), " ".join(rows[2:])
 
 
 stamp = lambda t: f"{int(t // 3600)}:{int(t // 60 % 60):02d}:{t % 60:05.2f}"
-srt = lambda t: f"{int(t // 3600):02d}:{int(t // 60 % 60):02d}:{int(t % 60):02d},{round(t % 1 * 1000) % 1000:03d}"
 
 
 def ass(events, height):
@@ -45,38 +34,35 @@ def ass(events, height):
                       "[Events]", "Format: Layer,Start,End,Style,Text"] + [f"Dialogue: 0,{stamp(a)},{stamp(b)},{s},{t}" for a, b, s, t in events])
 
 
-def main(script, out):
-    out = Path(out)
+def main(rec, out, number):
+    rec, out = Path(rec), Path(out)
     out.mkdir(parents=True, exist_ok=True)
-    t, clips, words, tags = 0, [], [], []
-    for n, sec, text in beats(script):
+    plan = json.loads(Path("data/timed/frames.json").read_text())
+    at, clips, tags = 0, [], []
+    for n, want in ((int(k), v) for k, v in plan["frames"].items()):
         f = Path(f"out/beat{VERSION.get(n, f'{n:02d}')}.mp4").resolve()
         frames = int(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "stream=nb_frames", "-of", "csv=p=0", f]).decode().strip(",\n "))
-        assert frames == sec * 30, f"beat {n}: {frames} frames, the script says {sec} s"
+        assert frames == want, f"beat {n}: {frames} frames, the narration needs {want}"
         clips.append(f)
-        tags.append((t, t + sec, "Beat", f"Beat {n}   from {t // 60}:{t % 60:02d}"))
-        parts = list(chunks(text))
-        total, at = sum(len(p.split()) for p in parts), t + .3
-        for p in parts:
-            d = (sec - .6) * len(p.split()) / total
-            words.append((at, at + d, "Words", p))
-            at += d
-        t += sec
-    print(len(clips), "clips", f"{t // 60}:{t % 60:02d}")
+        a, b = at / plan["fps"], (at + want) / plan["fps"]
+        tags.append((a, b, "Beat", f"Beat {n}   from {int(a // 60)}:{int(a % 60):02d}"))
+        at += want
+    t = at / plan["fps"]
+    words = [(a, b, "Words", x) for a, b, x in subtitles(rec / "voice-track.srt")]
+    print(len(clips), "clips", at, "frames", f"{t:.2f} s")
     work = Path("/tmp/draft")
     work.mkdir(exist_ok=True)
     (work / "list.txt").write_text("".join(f"file '{f}'\n" for f in clips))
     mark = lambda s: [(0, t, "Draft", s)]
-    (work / "silent.ass").write_text(ass(mark("DRAFT 4"), 1080), encoding="utf-8")
-    (work / "review.ass").write_text(ass(mark("DRAFT 4 for review. Subtitle timing is estimated.") + tags + words, 1080 + STRIP), encoding="utf-8")
-    (out / "narration-estimated.srt").write_text("\n".join(f"{i}\n{srt(a)} --> {srt(b)}\n{x}\n" for i, (a, b, _, x) in enumerate(words, 1)), encoding="utf-8")
-    src = ["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", str(work / "list.txt")]
-    enc = ["-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p", "-movflags", "+faststart"]
+    (work / "plain.ass").write_text(ass(mark(f"DRAFT {number}"), 1080), encoding="utf-8")
+    (work / "review.ass").write_text(ass(mark(f"DRAFT {number} for review") + tags + words, 1080 + STRIP), encoding="utf-8")
+    src = ["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", str(work / "list.txt"), "-i", str(rec / "voice-track.wav"), "-map", "0:v", "-map", "1:a"]
+    enc = ["-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-t", f"{t:.3f}", "-movflags", "+faststart"]
     rng = "scale=in_range=full:out_range=tv"
-    jobs = [subprocess.Popen(src + ["-vf", f"{rng},ass={work}/silent.ass", *enc, str(out / "DRAFT4-video-silent.mp4")]),
-            subprocess.Popen(src + ["-vf", f"{rng},pad=1920:{1080 + STRIP}:0:0:color=0xEFE6D2,ass={work}/review.ass", *enc, str(out / "DRAFT4-video-review-subtitles.mp4")])]
+    jobs = [subprocess.Popen(src + ["-vf", f"{rng},ass={work}/plain.ass", *enc, str(out / f"DRAFT{number}-video-voice.mp4")]),
+            subprocess.Popen(src + ["-vf", f"{rng},pad=1920:{1080 + STRIP}:0:0:color=0xEFE6D2,ass={work}/review.ass", *enc, str(out / f"DRAFT{number}-video-voice-subtitles.mp4")])]
     sys.exit(max(j.wait() for j in jobs))
 
 
 if __name__ == "__main__":
-    main(*sys.argv[1:3])
+    main(*sys.argv[1:4])
