@@ -200,6 +200,8 @@ def compile_scene(parts, amp=1.3, occlude=True):
     front, out, geo = GeometryCollection(), [], []
     for p in reversed(parts):
         shape = wobble(p.shape, amp)
+        if p.shape.area > 0 and not shape.is_valid:  # the wobble can fold a very fine coastline over itself
+            shape = shape.buffer(0)
         cut = (lambda g: g.difference(front)) if occlude else (lambda g: g)
         fills, lines = [], []
         vis = cut(shape)

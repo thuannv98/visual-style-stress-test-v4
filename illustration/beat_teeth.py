@@ -187,7 +187,8 @@ def big_tooth(x, y, fill, pid, details=()):
 
 
 def betel_or_dye():
-    stain = [(blob([(-140, -260), (140, -260), (124, -60), (84, -20), (52, -84), (10, -40), (-34, 36), (-66, -30), (-130, 40)]), 0, INK_L), (blob([(40, 120), (90, 96), (130, 130), (120, 210), (60, 212)]), 0, INK_L)]
+    # darkest at the gum and along the sides, where stain gathers
+    stain = [(blob([(-150, -260), (150, -260), (150, 90), (112, 130), (92, 30), (62, -84), (12, -116), (-40, -96), (-78, -10), (-100, 100), (-150, 130)]), 0, INK_L)]
     gloss = [(limb([(-66, -60), (-82, 40), (-80, 110)], 22, 13), 0, SHELL), (ellipse(-74, 150, 8, 12), 0, SHELL)]
     x1, x2, y = 1276, 1548, 500
     arch = lambda x: [(x - 132, 372), (x - 110, 330), (x - 60, 302), (x, 292), (x + 60, 302), (x + 110, 330), (x + 132, 372)]
@@ -223,7 +224,13 @@ def black_mix():
     ps += [stream([(722, 330), (800, 400), (838, 520), (846, 632)], INDIGO_L, "pour_iron"), stream([(1198, 330), (1120, 400), (1082, 520), (1074, 632)], OCHRE_L, "pour_tannin")]
     ps += cup(640, 290, 48, INDIGO_L, "cup_iron") + cup(1280, 290, -48, OCHRE_L, "cup_tannin")
     ps += crystal(200, 560, 1.35, -6) + crystal(350, 600, 1.1, 14) + crystal(250, 690, 1.5, 4) + crystal(420, 710, 1.0, -12)
-    return ps + gall(1560, 600, 1.15) + gall(1740, 670, 1.0, True) + gall(1580, 740, 1.05, True)
+    # a sumac spray: paired toothless leaflets on a winged stem, one gall growing on it
+    stem = [Part("sumac_stem", limb([(1500, 700), (1590, 560), (1720, 440)], 12, 8), fill=INK, stroke=0)]
+    for i, (x, y, rot) in enumerate(((1535, 545, -8), (1610, 460, -10), (1650, 590, 70), (1740, 510, 72), (1790, 380, 32))):
+        g = blob([(-74, 0, 1), (-30, -30), (24, -28), (76, 0, 1), (24, 28), (-30, 30)])
+        f = lambda q: affinity.translate(affinity.rotate(q, -rot if i == 4 else rot, origin=(0, 0)), x, y)
+        stem.append(Part(f"leaflet{i}", f(g), fill=INDIGO_L, stroke=DETAIL, details=[(f(line((-70, 0), (70, 0))), DETAIL, INK)]))
+    return ps + stem + gall(1560, 690, 1.0) + gall(1745, 715, 1.05, True)
 
 
 # ---------- 14: coconut shell, then the smile ----------
@@ -232,10 +239,12 @@ def coconut_finish():
     flame = lambda x, h, w: blob([(x, 850 - h, 1), (x - w * .3, 850 - h * .6), (x - w * .5, 850 - h * .25), (x - w * .3, 850), (x + w * .3, 850), (x + w * .5, 850 - h * .3), (x + w * .22, 850 - h * .55)])
     logs = [Part(f"log{i}", limb(p, 40), fill=INK_L, stroke=OUTLINE) for i, p in enumerate((((250, 880), (690, 850)), ((260, 846), (700, 890))))]
     fire = [Part("flame_l", flame(370, 290, 130), fill=OCHRE, stroke=OUTLINE), Part("flame_r", flame(590, 280, 130), fill=OCHRE, stroke=OUTLINE), Part("flame", flame(480, 240, 150), fill=OCHRE, stroke=OUTLINE), Part("flame_in", flame(480, 120, 70), fill=SHELL, stroke=DETAIL)]
-    # half a dry shell lying hollow side up on a knife blade
-    shell = Part("shell", blob([(290, 330, 1), (670, 330, 1), (646, 450), (560, 526), (480, 540), (400, 526), (320, 450)]), fill=INK_L, stroke=OUTLINE,
-                 details=[(line((x, 372 + abs(x - 480) * .1), (480 + (x - 480) * .72, 506), smooth=False), DETAIL, INK) for x in range(330, 650, 40)])
-    hollow = Part("hollow", ellipse(480, 330, 190, 46), fill=OCHRE_L, stroke=OUTLINE, details=[(ellipse(480, 336, 164, 32).boundary, DETAIL, INK)])
+    # half a dry shell on a knife blade: hairy outside, broken rim
+    rim = [(290, 326), (316, 318), (338, 330), (372, 322), (398, 296), (436, 290), (452, 308), (496, 312), (520, 326), (566, 320), (584, 300), (622, 306), (646, 324), (670, 330)]
+    shell = Part("shell", poly(rim + curve([(670, 330, 1), (652, 440), (570, 526), (480, 540), (390, 526), (308, 440), (290, 330, 1)])), fill=INK_L, stroke=OUTLINE,
+                 details=[(line((x, y), (x + 8 * (1 if (x + y) % 3 else -1), y + 26)), DETAIL, INK) for x in range(330, 650, 34) for y in range(384 + (x % 4) * 6, 520, 44)])
+    hairs = Part("hairs", rect(0, 0, .1, .1), stroke=0, details=[(line((480 + 188 * c, 350 + 180 * q), (480 + 216 * c, 356 + 196 * q)), DETAIL, INK, "free") for c, q in ((-1, .1), (-.97, .35), (-.86, .6), (-.66, .84), (1, .1), (.97, .35), (.86, .6), (.66, .84))])
+    hollow = Part("hollow", poly(rim + curve([(670, 330), (600, 366), (480, 376), (360, 366), (290, 330)])), fill=OCHRE_L, stroke=OUTLINE)
     blade = Part("blade", blob([(200, 540, 1), (640, 540, 1), (770, 556, 1), (690, 584), (200, 588, 1)]), fill=SHELL, stroke=OUTLINE)
     handle = Part("handle", rect(50, 538, 156, 50).buffer(-8).buffer(8), fill=OCHRE, stroke=OUTLINE)
     drop = lambda x, y, r: blob([(x, y - r * 1.9, 1), (x - r * .8, y - r * .3), (x - r * .7, y + r * .6), (x, y + r), (x + r * .7, y + r * .6), (x + r * .8, y - r * .3)])
@@ -243,7 +252,7 @@ def coconut_finish():
     dish = [Part("dish", blob([(700, 836, 1), (850, 836, 1), (820, 884), (790, 896, 1), (760, 896, 1), (730, 884)]), fill=SHELL, stroke=OUTLINE), Part("dish_oil", ellipse(775, 836, 75, 13), fill=INK, stroke=DETAIL)]
     ground = Part("ground", rect(-20, 896, W + 40, H), fill=OCHRE_L, stroke=OUTLINE)
     girl = place(bust() + head(BLACK, wrap=INK, eye="smile", tail=True, lip=PAPER), 1420, 500, 1.45)
-    return [ground] + logs + fire + [shell, hollow, blade, handle] + drops + dish + girl
+    return [ground] + logs + fire + [hairs, shell, hollow, blade, handle] + drops + dish + girl
 
 
 # ---------- 16: soldiers ----------

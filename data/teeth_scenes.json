@@ -5,79 +5,16 @@
   "labels": []
  },
  {
-  "id": "Teeth05",
-  "svg": "teeth/beat05",
+  "id": "Teeth02",
+  "svg": "teeth/beat02",
   "labels": [
    {
-    "id": "belief",
-    "text": "An old belief",
-    "x": 1480,
-    "y": 930,
-    "w": 370,
-    "h": 76
-   }
-  ]
- },
- {
-  "id": "Teeth09",
-  "svg": "teeth/beat09",
-  "labels": [
-   {
-    "id": "girl",
-    "text": "An imagined girl",
-    "x": 40,
-    "y": 440,
-    "w": 444,
-    "h": 76,
-    "to": [
-     786,
-     420
-    ],
-    "dot": false,
-    "focal": true
-   }
-  ]
- },
- {
-  "id": "Teeth11",
-  "svg": "teeth/beat11",
-  "labels": [
-   {
-    "id": "red",
-    "text": "First, red",
-    "x": 1570,
-    "y": 330,
-    "w": 300,
-    "h": 76,
-    "focal": true
-   }
-  ]
- },
- {
-  "id": "Teeth16",
-  "svg": "teeth/beat16",
-  "labels": [
-   {
-    "id": "army",
-    "text": "Quang Trung’s army",
+    "id": "when",
+    "text": "Vietnam, about 1900",
     "x": 60,
-    "y": 972,
-    "w": 520,
+    "y": 960,
+    "w": 540,
     "h": 76
-   },
-   {
-    "id": "hair",
-    "text": "Long hair,\nblack teeth",
-    "x": 1130,
-    "y": 330,
-    "w": 304,
-    "h": 130,
-    "to": [
-     1560,
-     404
-    ],
-    "dot": false,
-    "focal": true
    }
   ]
  },
@@ -105,6 +42,69 @@
      866
     ],
     "dot": false
+   }
+  ]
+ },
+ {
+  "id": "Teeth04",
+  "svg": "teeth/beat04",
+  "labels": [
+   {
+    "id": "seven",
+    "text": "About 7 in 10",
+    "x": 760,
+    "y": 972,
+    "w": 400,
+    "h": 76,
+    "focal": true
+   }
+  ]
+ },
+ {
+  "id": "Teeth05",
+  "svg": "teeth/beat05",
+  "labels": [
+   {
+    "id": "belief",
+    "text": "An old belief",
+    "x": 1480,
+    "y": 930,
+    "w": 370,
+    "h": 76
+   }
+  ]
+ },
+ {
+  "id": "Teeth06",
+  "svg": "teeth/beat06",
+  "labels": [
+   {
+    "id": "dog",
+    "text": "As white as a dog’s",
+    "x": 1380,
+    "y": 560,
+    "w": 480,
+    "h": 76
+   }
+  ]
+ },
+ {
+  "id": "Teeth07",
+  "svg": "teeth/beat07",
+  "labels": [
+   {
+    "id": "can",
+    "text": "Canines",
+    "x": 156,
+    "y": 230,
+    "w": 250,
+    "h": 76,
+    "to": [
+     281,
+     450
+    ],
+    "dot": false,
+    "focal": true
    }
   ]
  },
@@ -140,23 +140,86 @@
   ]
  },
  {
+  "id": "Teeth09",
+  "svg": "teeth/beat09",
+  "labels": [
+   {
+    "id": "girl",
+    "text": "An imagined girl",
+    "x": 40,
+    "y": 440,
+    "w": 444,
+    "h": 76,
+    "to": [
+     786,
+     420
+    ],
+    "dot": false,
+    "focal": true
+   }
+  ]
+ },
+ {
+  "id": "Teeth10",
+  "svg": "teeth/beat10",
+  "labels": [
+   {
+    "id": "husk",
+    "text": "Areca husk",
+    "x": 1044,
+    "y": 392,
+    "w": 330,
+    "h": 76,
+    "to": [
+     868,
+     512
+    ],
+    "focal": true,
+    "dot": false
+   },
+   {
+    "id": "sour",
+    "text": "Lemon or vinegar",
+    "x": 1400,
+    "y": 900,
+    "w": 460,
+    "h": 76
+   }
+  ]
+ },
+ {
+  "id": "Teeth11",
+  "svg": "teeth/beat11",
+  "labels": [
+   {
+    "id": "red",
+    "text": "First, red",
+    "x": 1570,
+    "y": 330,
+    "w": 300,
+    "h": 76,
+    "focal": true
+   }
+  ]
+ },
+ {
   "id": "Teeth12",
   "svg": "teeth/beat12",
   "labels": [
    {
     "id": "iron",
-    "text": "Iron",
-    "x": 215,
+    "text": "Iron salt",
+    "x": 170,
     "y": 830,
-    "w": 170,
+    "w": 270,
     "h": 76
    },
    {
     "id": "tannins",
-    "text": "Tannins",
-    "x": 1530,
+    "text": "Gall nuts: tannins",
+    "x": 1410,
     "y": 830,
-    "w": 240,
+    "w": 470,
     "h": 76
    },
    {
@@ -171,6 +234,28 @@
   ]
  },
  {
+  "id": "Teeth13",
+  "svg": "teeth/beat13",
+  "labels": [
+   {
+    "id": "hot",
+    "text": "Nothing hot",
+    "x": 290,
+    "y": 30,
+    "w": 340,
+    "h": 76
+   },
+   {
+    "id": "hard",
+    "text": "Nothing hard",
+    "x": 290,
+    "y": 122,
+    "w": 340,
+    "h": 76
+   }
+  ]
+ },
+ {
   "id": "Teeth14",
   "svg": "teeth/beat14",
   "labels": [
@@ -181,7 +266,258 @@
     "y": 60,
     "w": 390,
     "h": 76
+   },
+   {
+    "id": "shell",
+    "text": "Coconut shell",
+    "x": 60,
+    "y": 190,
+    "w": 370,
+    "h": 76,
+    "to": [
+     330,
+     330
+    ],
+    "dot": false
    }
   ]
+ },
+ {
+  "id": "Teeth15",
+  "svg": "teeth/beat15",
+  "labels": [
+   {
+    "id": "child",
+    "text": "Child",
+    "x": 345,
+    "y": 60,
+    "w": 190,
+    "h": 76
+   },
+   {
+    "id": "adult",
+    "text": "Adult",
+    "x": 1690,
+    "y": 60,
+    "w": 190,
+    "h": 76,
+    "focal": true
+   }
+  ]
+ },
+ {
+  "id": "Teeth16",
+  "svg": "teeth/beat16",
+  "labels": [
+   {
+    "id": "army",
+    "text": "Quang Trung’s army",
+    "x": 60,
+    "y": 972,
+    "w": 520,
+    "h": 76
+   },
+   {
+    "id": "hair",
+    "text": "Long hair,\nblack teeth",
+    "x": 1130,
+    "y": 330,
+    "w": 304,
+    "h": 130,
+    "to": [
+     1560,
+     404
+    ],
+    "dot": false,
+    "focal": true
+   }
+  ]
+ },
+ {
+  "id": "Teeth17",
+  "svg": "teeth/beat17",
+  "labels": [
+   {
+    "id": "gum",
+    "text": "All pulled for\ngum disease",
+    "x": 1080,
+    "y": 440,
+    "w": 400,
+    "h": 130,
+    "focal": true
+   },
+   {
+    "id": "adv",
+    "text": "Not dental advice",
+    "x": 720,
+    "y": 930,
+    "w": 480,
+    "h": 76
+   }
+  ]
+ },
+ {
+  "id": "Teeth18",
+  "svg": "teeth/beat18",
+  "labels": [
+   {
+    "id": "site",
+    "text": "Động Xá",
+    "x": 110,
+    "y": 690,
+    "w": 250,
+    "h": 76,
+    "to": [
+     472,
+     590
+    ],
+    "dot": false,
+    "focal": true
+   },
+   {
+    "id": "hn",
+    "text": "Hanoi",
+    "x": 130,
+    "y": 400,
+    "w": 180,
+    "h": 76,
+    "to": [
+     438,
+     512
+    ],
+    "dot": false
+   },
+   {
+    "id": "old",
+    "text": "About 2,000\nyears ago",
+    "x": 1370,
+    "y": 110,
+    "w": 370,
+    "h": 130
+   },
+   {
+    "id": "mid",
+    "text": "About 400\nyears ago",
+    "x": 1250,
+    "y": 740,
+    "w": 330,
+    "h": 130
+   },
+   {
+    "id": "now",
+    "text": "Today",
+    "x": 1080,
+    "y": 922,
+    "w": 180,
+    "h": 76
+   }
+  ]
+ },
+ {
+  "id": "Teeth19",
+  "svg": "teeth/beat19",
+  "labels": [
+   {
+    "id": "lao",
+    "text": "Lao: soot",
+    "x": 60,
+    "y": 590,
+    "w": 280,
+    "h": 76,
+    "to": [
+     374,
+     532
+    ],
+    "dot": false
+   },
+   {
+    "id": "cham",
+    "text": "Cham:\nreported not to",
+    "x": 400,
+    "y": 920,
+    "w": 390,
+    "h": 130,
+    "to": [
+     566,
+     854
+    ],
+    "dot": false
+   },
+   {
+    "id": "jp",
+    "text": "Japan: iron and vinegar",
+    "x": 1260,
+    "y": 300,
+    "w": 620,
+    "h": 76,
+    "to": [
+     1310,
+     146
+    ],
+    "dot": false,
+    "focal": true
+   }
+  ]
+ },
+ {
+  "id": "Teeth20",
+  "svg": "teeth/beat20",
+  "labels": [
+   {
+    "id": "a",
+    "text": "Hanoi, 1920s",
+    "x": 130,
+    "y": 60,
+    "w": 370,
+    "h": 76
+   },
+   {
+    "id": "b",
+    "text": "Hanoi, 1933",
+    "x": 1450,
+    "y": 60,
+    "w": 340,
+    "h": 76,
+    "focal": true
+   }
+  ]
+ },
+ {
+  "id": "Teeth21",
+  "svg": "teeth/beat21",
+  "labels": [
+   {
+    "id": "when",
+    "text": "1930s to 1940s",
+    "x": 745,
+    "y": 60,
+    "w": 430,
+    "h": 76
+   }
+  ]
+ },
+ {
+  "id": "Teeth22",
+  "svg": "teeth/beat22",
+  "labels": [
+   {
+    "id": "where",
+    "text": "Lai Châu, 2020",
+    "x": 60,
+    "y": 60,
+    "w": 410,
+    "h": 76
+   }
+  ]
+ },
+ {
+  "id": "Teeth23",
+  "svg": "teeth/beat01",
+  "labels": []
+ },
+ {
+  "id": "Teeth24",
+  "svg": "teeth/beat24",
+  "labels": []
  }
 ]

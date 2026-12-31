@@ -26,6 +26,8 @@ def mouth(teeth=None, prefix="mouth", drop=0, small=False, lip=LIP):
     drop opens the lips further. small: for figures, no lips. Black and white use exactly the same shapes."""
     if teeth is None:
         return [Part(f"{prefix}_line", rect(0, 0, .1, .1), stroke=0, details=[(arc(0, -8, 150, 26), DETAIL if small else OUTLINE, INK, "free")])]
+    if teeth == "flat":
+        return [Part(f"{prefix}_line", rect(0, 0, .1, .1), stroke=0, details=[(line((-48, 4), (48, 4)), DETAIL if small else OUTLINE, INK, "free")])]
     d = drop
     outer = blob([(-134, -46, 1), (-84, -40), (-32, -36), (0, -27), (32, -36), (84, -40), (134, -46, 1),
                   (116, 4 + d * .5), (70, 46 + d * .9), (0, 67 + d), (-70, 46 + d * .9), (-116, 4 + d * .5)])
@@ -61,9 +63,10 @@ def eyes(kind="open"):
     return [(arc(s * 72, 0, 62, 15 if kind == "down" else -15), "eye", INK) for s in (-1, 1)]
 
 
-def head(teeth, wrap=INDIGO, eye="open", smile=.8, small=False, drop=0, tail=False, kerchief=False, older=False, lip=LIP):
+def head(teeth, wrap=INDIGO, eye="open", smile=.8, small=False, drop=0, tail=False, kerchief=False, older=False, lip=LIP, style="wrap", hair_colour=INK):
     """Front view. The wrap is a cloth tube with the hair inside, wound once round the crown (khan van).
-    kerchief: a stiff black square folded to a triangle and tied at the nape (khan mo qua)."""
+    kerchief: a stiff black square folded to a triangle and tied at the nape (khan mo qua).
+    style: "wrap", "bob" (a child, or short hair with a fringe), "bun" (side parting, low bun), "short" (a man's cropped hair)."""
     fine = DETAIL if small else OUTLINE
     marks = [(g, fine if w == "eye" else w, c) for g, w, c in eyes(eye)]
     marks.append((arc(0, 62, 28, 9), DETAIL, INK))
@@ -73,7 +76,23 @@ def head(teeth, wrap=INDIGO, eye="open", smile=.8, small=False, drop=0, tail=Fal
     brow = blob([(0, -158, 1), (-60, -122), (-128, -70), (-170, 4, 1), (-150, 240), (150, 240), (170, 4, 1), (128, -70), (60, -122)])
     cap = unary_union([blob([(-168, 6, 1), (-184, -90), (-124, -196), (0, -228), (124, -196), (184, -90), (168, 6, 1), (0, -60)]), FACE.intersection(rect(-200, -230, 400, 236))])
     cap = max(getattr(cap.difference(brow).buffer(-1.5), "geoms", [cap.difference(brow).buffer(-1.5)]), key=lambda g: g.area)
-    hair = Part("head_hair", cap, fill=INK, stroke=DETAIL, details=[] if small else [(line((s * 14, -170), (s * 88, -138), (s * 146, -76), smooth=True), DETAIL, INK_L) for s in (-1, 1)])
+    hair = Part("head_hair", cap, fill=hair_colour, stroke=DETAIL, details=[] if small else [(line((s * 14, -170), (s * 88, -138), (s * 146, -76), smooth=True), DETAIL, INK_L) for s in (-1, 1)])
+    if style in ("bob", "bun", "short"):
+        crown = blob([(-172, 8, 1), (-188, -90), (-136, -190), (0, -232), (136, -190), (188, -90), (172, 8, 1), (0, -20)])
+        if style == "bob":
+            bell = blob([(-178, 128, 1), (-204, 60), (-200, -60), (-150, -186), (0, -234), (150, -186), (200, -60), (204, 60), (178, 128, 1), (0, 200)])
+            opening = blob([(-134, 260, 1), (-134, 120, 1), (-152, 30), (-146, -62, 1), (-70, -76), (0, -72), (70, -76), (146, -62, 1), (152, 30), (134, 120, 1), (134, 260, 1)])
+            shape, back = bell.difference(opening).difference(FACE.intersection(rect(-200, 60, 400, 300))), None
+        elif style == "bun":
+            cut = blob([(-150, 240, 1), (-166, 0, 1), (-140, -70), (-60, -160, 1), (30, -112), (138, -70), (166, 0, 1), (150, 240, 1)])
+            shape, back = crown.difference(cut), Part("head_bun", ellipse(168, 128, 62, 56), fill=hair_colour, stroke=DETAIL)
+        else:
+            cut = blob([(-150, 240, 1), (-164, -30, 1), (-140, -96), (0, -124), (140, -96), (164, -30, 1), (150, 240, 1)])
+            shape, back = crown.difference(cut).difference(rect(-300, -22, 600, 300)), None
+        shape = max(getattr(shape, "geoms", [shape]), key=lambda g: g.area)
+        cut_hair = [Part("head_ears", ears, stroke=DETAIL), Part("head_face", FACE, stroke=OUTLINE, details=marks), Part("head_hair", shape, fill=hair_colour, stroke=DETAIL)]
+        k = smile
+        return ([back] if back else []) + cut_hair + [p.moved(lambda g: affinity.translate(affinity.scale(g, k, k, origin=(0, 0)), 0, 128)) for p in mouth(teeth, drop=drop, small=small, lip=lip)]
     ps = [Part("head_ears", ears, stroke=DETAIL), Part("head_face", FACE, stroke=OUTLINE, details=marks), hair]
     if kerchief:
         outer = blob([(0, -290, 1), (-60, -236), (-140, -192), (-206, -96), (-206, 30), (-168, 130), (-112, 206, 1), (112, 206, 1), (168, 130), (206, 30), (206, -96), (140, -192), (60, -236)])
@@ -137,3 +156,32 @@ def seated(jacket, skirt, head_parts, tilt=0, arms="lap", prefix=""):
 def bowl(x, y):
     b = blob([(x - 44, y - 20, 1), (x - 32, y + 14), (x - 14, y + 26, 1), (x + 14, y + 26, 1), (x + 32, y + 14), (x + 44, y - 20, 1)])
     return [Part("bowl", b, fill=SHELL, stroke=OUTLINE), Part("bowl_rim", ellipse(x, y - 20, 44, 8), fill=INK_L, stroke=DETAIL)]
+
+
+def standing(parts_head, tunic, lower, trousers=False, heels=False, prefix=""):
+    """Front view, 400 high, origin between the feet. lower: skirt or wide trousers under a long tunic slit at the sides."""
+    from characters import arm
+    if heels:
+        shoes = [Part(f"shoe_{i}", blob([(x - 15, 0, 1), (x - 13, -24), (x + 13, -24), (x + 15, 0, 1), (x, 6)]), fill=INK, stroke=DETAIL) for i, x in enumerate((-26, 26))]
+    else:
+        shoes = [Part(f"foot_{i}", blob([(x - 17, 0, 1), (x - 14, -22), (x + 14, -22), (x + 17, 0, 1), (x, 6)]), stroke=DETAIL) for i, x in enumerate((-26, 26))]
+    if trousers:
+        legs = [Part(f"leg_{i}", poly([(x - 24, -150), (x + 24, -150), (x + 31, -14), (x - 31, -14)]), fill=lower, stroke=OUTLINE) for i, x in enumerate((-29, 29))]
+    else:
+        legs = [Part("skirt", poly([(-52, -150), (52, -150), (64, -20), (-64, -20)]), fill=lower, stroke=OUTLINE)]
+    waist = 44 if trousers else 56
+    body = blob([(-24, -302, 1), (-56, -288), (-54, -240), (-waist, -204), (-60, -140), (-66, -72, 1), (66, -72, 1), (60, -140), (waist, -204), (54, -240), (56, -288), (24, -302, 1), (0, -292)])
+    neck = blob([(-15, -326, 1), (15, -326, 1), (17, -302), (0, -286), (-17, -302)])
+    arms = arm(-1, (-48, -274), (-74, -220), (-78, -164), tunic, w=(34, 30, 34)) + arm(1, (48, -274), (74, -220), (78, -164), tunic, w=(34, 30, 34))
+    hd = [p.moved(lambda g: affinity.translate(affinity.scale(g, .25, .25, origin=(0, 0)), 0, -370)) for p in parts_head]
+    front = Part("body", body, fill=tunic)
+    if trousers:  # closed on one side to a small standing collar
+        front.details = [(line((0, -292), (-24, -272), (-50, -250), smooth=True), DETAIL, INK)]
+        top = [Part("neck", neck, stroke=DETAIL), Part("collar", rect(-18, -306, 36, 13), fill=tunic, stroke=DETAIL)]
+    else:  # open over a white bodice
+        top = [Part("bodice", blob([(-22, -302, 1), (0, -280), (22, -302, 1), (24, -210, 1), (-24, -210, 1)]), fill=SHELL, stroke=DETAIL), Part("sash", poly([(-waist, -214), (waist, -214), (waist, -196), (-waist, -196)]), fill=INDIGO, stroke=DETAIL), Part("neck", neck, stroke=DETAIL)]
+        front.details = [(line((0, -196), (0, -74)), DETAIL, INK)]
+    out = shoes + legs + arms + [front] + top + hd
+    for p in out:
+        p.id = prefix + p.id
+    return out
