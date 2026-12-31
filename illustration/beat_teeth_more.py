@@ -174,10 +174,8 @@ def dish_of(x, y, fill, pid, k=1.0):
 
 def three_ways():
     ps = [Part(f"panel{i}", rect(x, 130, 560, 640), fill=OCHRE_L, stroke=OUTLINE) for i, x in enumerate((60, 680, 1300))]
-    # one: a bowl of black dye, crossed out
-    ps += dish_of(340, 400, INK, "dye", 1.1)
-    cross = [limb([(130, 620), (550, 270)], 24), limb([(130, 270), (550, 620)], 24)]
-    ps += [Part("cross_edge", unary_union(cross).buffer(13), fill=OCHRE_L, stroke=0), Part("cross", unary_union(cross), fill=INK, stroke=0)]
+    # one: an empty bowl
+    ps += dish_of(340, 400, PAPER, "empty", 1.1)
     # two: resinous wood burning under a knife blade, which catches the soot
     flame = lambda x, h, w: blob([(x, 470 - h, 1), (x - w * .3, 470 - h * .6), (x - w * .5, 470 - h * .25), (x - w * .3, 470), (x + w * .3, 470), (x + w * .5, 470 - h * .3), (x + w * .22, 470 - h * .55)])
     for i, pts in enumerate((((800, 510), (1120, 450)), ((800, 450), (1120, 510)))):
