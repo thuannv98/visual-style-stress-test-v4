@@ -77,12 +77,16 @@ def head(teeth, wrap=INDIGO, eye="open", smile=.8, small=False, drop=0, tail=Fal
     cap = unary_union([blob([(-168, 6, 1), (-184, -90), (-124, -196), (0, -228), (124, -196), (184, -90), (168, 6, 1), (0, -60)]), FACE.intersection(rect(-200, -230, 400, 236))])
     cap = max(getattr(cap.difference(brow).buffer(-1.5), "geoms", [cap.difference(brow).buffer(-1.5)]), key=lambda g: g.area)
     hair = Part("head_hair", cap, fill=hair_colour, stroke=DETAIL, details=[] if small else [(line((s * 14, -170), (s * 88, -138), (s * 146, -76), smooth=True), DETAIL, INK_L) for s in (-1, 1)])
-    if style in ("bob", "bun", "short"):
+    if style in ("bob", "bun", "short", "waves"):
         crown = blob([(-172, 8, 1), (-188, -90), (-136, -190), (0, -232), (136, -190), (188, -90), (172, 8, 1), (0, -20)])
         if style == "bob":
             bell = blob([(-178, 128, 1), (-204, 60), (-200, -60), (-150, -186), (0, -234), (150, -186), (200, -60), (204, 60), (178, 128, 1), (0, 200)])
             opening = blob([(-134, 260, 1), (-134, 120, 1), (-152, 30), (-146, -62, 1), (-70, -76), (0, -72), (70, -76), (146, -62, 1), (152, 30), (134, 120, 1), (134, 260, 1)])
             shape, back = bell.difference(opening).difference(FACE.intersection(rect(-200, 60, 400, 300))), None
+        elif style == "waves":  # a grown woman: side parting, hair waved to the shoulders behind the neck
+            cut = blob([(-150, 240, 1), (-158, 20, 1), (-140, -60), (70, -158, 1), (112, -110), (146, -50), (158, 20, 1), (150, 240, 1)])
+            shape = crown.difference(cut)
+            back = Part("head_long", blob([(-150, -120), (-196, -40), (-186, 40), (-214, 110), (-196, 180), (-216, 250), (-150, 284), (0, 270), (150, 284), (216, 250), (196, 180), (214, 110), (186, 40), (196, -40), (150, -120)]).difference(rect(-68, 120, 136, 220)), fill=hair_colour, stroke=DETAIL)
         elif style == "bun":
             cut = blob([(-150, 240, 1), (-166, 0, 1), (-140, -70), (-60, -160, 1), (30, -112), (138, -70), (166, 0, 1), (150, 240, 1)])
             shape, back = crown.difference(cut), Part("head_bun", ellipse(168, 128, 62, 56), fill=hair_colour, stroke=DETAIL)
@@ -162,15 +166,20 @@ def standing(parts_head, tunic, lower, trousers=False, heels=False, prefix=""):
     """Front view, 400 high, origin between the feet. lower: skirt or wide trousers under a long tunic slit at the sides."""
     from characters import arm
     if heels:
-        shoes = [Part(f"shoe_{i}", blob([(x - 15, 0, 1), (x - 13, -24), (x + 13, -24), (x + 15, 0, 1), (x, 6)]), fill=INK, stroke=DETAIL) for i, x in enumerate((-26, 26))]
+        # feet turned out, so the raised heel shows from the side
+        turn = lambda g, s: affinity.translate(affinity.scale(g, s, 1, origin=(0, 0)), s * 26, 0)
+        ankle = unary_union([limb([(-3, -70), (-2, -38)], 18, 17), limb([(-2, -38), (24, -12)], 17, 12)])
+        pump = poly([(-14, -44), (-6, -34), (10, -22), (26, -18), (42, -8), (45, 1), (22, 1), (4, -16), (-5, -20), (-7, 1), (-13, 1)])
+        shoes = [p for s in (-1, 1) for p in (Part(f"foot_{s}", turn(ankle, s), stroke=DETAIL), Part(f"shoe_{s}", turn(pump, s), fill=INK, stroke=DETAIL))]
     else:
         shoes = [Part(f"foot_{i}", blob([(x - 17, 0, 1), (x - 14, -22), (x + 14, -22), (x + 17, 0, 1), (x, 6)]), stroke=DETAIL) for i, x in enumerate((-26, 26))]
+    hem = -48 if heels else -14
     if trousers:
-        legs = [Part(f"leg_{i}", poly([(x - 24, -150), (x + 24, -150), (x + 31, -14), (x - 31, -14)]), fill=lower, stroke=OUTLINE) for i, x in enumerate((-29, 29))]
+        legs = [Part(f"leg_{i}", poly([(x - 24, -150), (x + 24, -150), (x + 29, hem), (x - 29, hem)]), fill=lower, stroke=OUTLINE) for i, x in enumerate((-29, 29))]
     else:
         legs = [Part("skirt", poly([(-52, -150), (52, -150), (64, -20), (-64, -20)]), fill=lower, stroke=OUTLINE)]
-    waist = 44 if trousers else 56
-    body = blob([(-24, -302, 1), (-56, -288), (-54, -240), (-waist, -204), (-60, -140), (-66, -72, 1), (66, -72, 1), (60, -140), (waist, -204), (54, -240), (56, -288), (24, -302, 1), (0, -292)])
+    waist, foot = (44, -96) if trousers else (56, -72)
+    body = blob([(-24, -302, 1), (-56, -288), (-54, -240), (-waist, -204), (-60, -140), (-66, foot, 1), (66, foot, 1), (60, -140), (waist, -204), (54, -240), (56, -288), (24, -302, 1), (0, -292)])
     neck = blob([(-15, -326, 1), (15, -326, 1), (17, -302), (0, -286), (-17, -302)])
     arms = arm(-1, (-48, -274), (-74, -220), (-78, -164), tunic, w=(34, 30, 34)) + arm(1, (48, -274), (74, -220), (78, -164), tunic, w=(34, 30, 34))
     hd = [p.moved(lambda g: affinity.translate(affinity.scale(g, .25, .25, origin=(0, 0)), 0, -370)) for p in parts_head]

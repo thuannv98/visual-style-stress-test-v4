@@ -41,7 +41,7 @@ def child_and_adult():
 
 def five_women():
     who = ((dict(teeth=BLACK, kerchief=True, older=True, eye="smile"), INK_L, .86), (dict(teeth=BLACK, wrap=INK, older=True, hair_colour=INK_L), INK_L, .88),
-           (dict(teeth=BLACK, wrap=INDIGO), OCHRE, .92), (dict(teeth=WHITE, style="bun"), INDIGO_L, .9), (dict(teeth=WHITE, style="bob"), OCHRE_L, .82))
+           (dict(teeth=BLACK, wrap=INDIGO), OCHRE, .92), (dict(teeth=WHITE, style="bun"), INDIGO_L, .9), (dict(teeth=WHITE, style="waves"), OCHRE_L, .92))
     out = []
     for i, (kw, jacket, k) in enumerate(who):
         teeth = kw.pop("teeth")
@@ -86,8 +86,8 @@ def bared(white, pid):
     ws, x = (56, 60, 62, 74, 74, 62, 60, 56), -252
     for i, w in enumerate(ws):
         top, canine = -90, i in (1, 6)
-        low = (16, 64, 38, 50, 50, 38, 64, 16)[i]
-        g = blob([(x + 2, top, 1), (x + w - 2, top, 1), (x + w - 4, low - 60), (x + w / 2 + 3, low, 1), (x + w / 2 - 3, low, 1), (x + 4, low - 60)]) if canine else rect(x + 2, top, w - 4, low - top).buffer(-9).buffer(9)
+        low = (16, 46, 36, 50, 50, 36, 46, 16)[i]
+        g = blob([(x + 2, top, 1), (x + w - 2, top, 1), (x + w - 4, low - 44), (x + w / 2 + 14, low - 4), (x + w / 2, low), (x + w / 2 - 14, low - 4), (x + 4, low - 44)]) if canine else rect(x + 2, top, w - 4, low - top).buffer(-9).buffer(9)
         g = g.intersection(inside.buffer(-4))
         ps.append(Part(f"{pid}_t{i}", g, fill=SHELL if white else INK, stroke=(OUTLINE if canine and white else DETAIL) if white else 0, color=RED if canine and white else INK))
         if not white and i < 7:
@@ -156,56 +156,48 @@ def tray():
     return ps + [Part("note", note, fill=SHELL, stroke=OUTLINE)]
 
 
-# ---------- 18, 19: maps (coast only, no borders) ----------
-
-def coast(lon0, lat1, kx, ky, x0, y0, frame, res="50m", simplify=2.0, smallest=60):
-    sys.path.insert(0, os.path.join(ROOT, "scripts"))
-    from build_land import natural_earth
-    cwd = os.getcwd()
-    os.chdir(ROOT)
-    to_px = lambda g: affinity.affine_transform(g, [kx, 0, 0, -ky, x0 - lon0 * kx, y0 + lat1 * ky])
-    view = affinity.affine_transform(frame, [1 / kx, 0, 0, -1 / ky, lon0 - x0 / kx, lat1 + y0 / ky])
-    rings = [affinity.translate(g, dx, 0) for g in natural_earth(res) for dx in (0, 360, -360)]  # Eurasia is stored unrolled past 180 degrees
-    land = unary_union([to_px(g.intersection(view)) for g in rings if g.intersects(view)])
-    os.chdir(cwd)
-    keep = [g.buffer(3).buffer(-5).buffer(2).simplify(simplify) for g in getattr(land, "geoms", [land])]
-    return unary_union([g for g in keep if g.area > smallest]).intersection(frame), lambda lon, lat: (x0 + (lon - lon0) * kx, y0 + (lat1 - lat) * ky)
-
-
-def land_parts(land, frame, gap=30):
-    sea = frame.difference(land)
-    ps = [Part("sea", sea, stroke=0, details=[(hatch(sea, gap), DETAIL, INDIGO)])]
-    for i, g in enumerate(getattr(land, "geoms", [land])):
-        ps.append(Part(f"land{i}", g, fill=SHELL, stroke=OUTLINE if g.area > 5000 else DETAIL))
-    return ps
-
-
-def dot(x, y, pid, fill=INK, r=15):
-    return Part(pid, ellipse(x, y, r, r), fill=fill, stroke=DETAIL)
-
+# ---------- 18: three teeth on a long time line ----------
 
 def three_teeth():
-    frame = rect(60, 60, 780, 960)
-    land, at = coast(103.75, 23.35, 184, 197, 60, 60, frame, "10m", 2.0, 40)
-    ps = land_parts(land, frame) + [Part("frame", frame.boundary.buffer(.1), stroke=0, details=[(frame.boundary, OUTLINE, INK, "free")])]
-    ps += [dot(*at(105.85, 21.03), "hanoi", r=11), dot(*at(106.05, 20.73), "site", RED, 17)]
-    y = lambda years: 960 - years * .4
-    axis = free("axis", (line((1030, y(2000) - 60), (1030, y(0))), OUTLINE, INK), *[(line((1010, y(t)), (1050, y(t))), DETAIL, INK) for t in range(0, 2001, 200)])
-    ps.append(axis)
-    for i, (x, t) in enumerate(((1130, 2000), (1240, 2000), (1130, 400))):
-        ps += place(pulled_tooth(0, 0, f"tooth{i}", 0), x, y(t), 1.15)
+    base, at = 730, lambda years: 1740 - years * .655
+    ps = [free("axis", (line((at(2000) - 230, base), (at(0), base)), OUTLINE, INK), *[(line((at(t), base - 16), (at(t), base + 16)), OUTLINE if t in (0, 400, 2000) else DETAIL, INK) for t in range(0, 2001, 200)])]
+    for i, x in enumerate((at(2000) - 132, at(2000) + 132, at(400))):
+        ps += place(pulled_tooth(0, 0, f"tooth{i}", 0), x, 440, 2.8)
     return ps
 
 
-def three_places():
-    frame = rect(-20, -20, W + 40, H + 40)
-    k = 29.0
-    land, at = coast(88, 40.0, k * .9, k, 0, 0, frame, "50m", 2.0, 90)
-    ps = land_parts(land, frame, 34)
-    for name, lon, lat in (("cham", 108.95, 11.6), ("lao", 103.3, 22.3), ("japan", 138.2, 36.2)):
-        x, y = at(lon, lat)
-        ps += [Part(f"{name}_ring", ellipse(x, y, 34, 34).difference(ellipse(x, y, 33, 33)), stroke=0, details=[(ellipse(x, y, 34, 34).boundary, OUTLINE, RED if name == "japan" else INK, "free")]), dot(x, y, name, RED if name == "japan" else INK, 13)]
-        print(name, round(x), round(y))
+# ---------- 19: three ways, told with objects only ----------
+
+def dish_of(x, y, fill, pid, k=1.0):
+    return place([Part(pid, blob([(-170, 0, 1), (170, 0, 1), (132, 96), (70, 140, 1), (-70, 140, 1), (-132, 96)]), fill=SHELL, stroke=OUTLINE), Part(pid + "_in", ellipse(0, 0, 170, 36), fill=fill, stroke=OUTLINE)], x, y, k)
+
+
+def three_ways():
+    ps = [Part(f"panel{i}", rect(x, 130, 560, 640), fill=OCHRE_L, stroke=OUTLINE) for i, x in enumerate((60, 680, 1300))]
+    # one: a bowl of black dye, crossed out
+    ps += dish_of(340, 400, INK, "dye", 1.1)
+    cross = [limb([(130, 620), (550, 270)], 24), limb([(130, 270), (550, 620)], 24)]
+    ps += [Part("cross_edge", unary_union(cross).buffer(13), fill=OCHRE_L, stroke=0), Part("cross", unary_union(cross), fill=INK, stroke=0)]
+    # two: resinous wood burning under a knife blade, which catches the soot
+    flame = lambda x, h, w: blob([(x, 470 - h, 1), (x - w * .3, 470 - h * .6), (x - w * .5, 470 - h * .25), (x - w * .3, 470), (x + w * .3, 470), (x + w * .5, 470 - h * .3), (x + w * .22, 470 - h * .55)])
+    for i, pts in enumerate((((800, 510), (1120, 450)), ((800, 450), (1120, 510)))):
+        wood = limb(pts, 46)
+        ps.append(Part(f"wood{i}", wood, fill=OCHRE, stroke=OUTLINE))
+        ps.append(Part(f"char{i}", wood.intersection(rect(890, 380, 140, 200)), fill=INK, stroke=0))
+    ps += [Part("fl", flame(915, 170, 100), fill=OCHRE, stroke=OUTLINE), Part("fr", flame(1010, 150, 100), fill=OCHRE, stroke=OUTLINE), Part("fm", flame(962, 260, 130), fill=OCHRE, stroke=OUTLINE), Part("fi", flame(962, 120, 58), fill=SHELL, stroke=DETAIL)]
+    ps = [p.moved(lambda g: affinity.translate(g, 0, 150)) if p.id in ("wood0", "wood1", "char0", "char1", "fl", "fr", "fm", "fi") else p for p in ps]
+    blade = blob([(880, 286, 1), (1130, 286, 1), (1206, 304), (1190, 330, 1), (880, 336, 1)])
+    soot = blob([(896, 322, 1), (1150, 318, 1), (1120, 344), (1060, 354), (1010, 372), (960, 380), (920, 360)])
+    ps += [Part("blade", blade, fill=SHELL, stroke=OUTLINE), Part("soot", soot, fill=INK, stroke=0), Part("blade_handle", rect(730, 282, 156, 58).buffer(-8).buffer(8), fill=OCHRE, stroke=OUTLINE),
+           free("smoke", *[(line((x, 262), (x + 14, 236), (x - 8, 210), (x + 8, 182), smooth=True), DETAIL, INK) for x in (930, 990, 1050)])]
+    # three: old iron nails, and vinegar poured over them
+    ps += dish_of(1580, 560, OCHRE, "vinegar", 1.0)
+    for i, (x, y, rot) in enumerate(((1474, 552, -18), (1524, 542, -2), (1572, 552, 13))):
+        f = lambda g: affinity.translate(affinity.rotate(g, rot, origin=(0, 0)), x, y)
+        ps.append(Part(f"nail{i}", f(unary_union([poly([(-9, -150), (9, -150), (6, 12), (-6, 12)]), ellipse(0, -154, 25, 9)])), fill=INK, stroke=0))
+    jug = blob([(-70, -96, 1), (70, -96, 1), (58, -60), (96, 10), (84, 84), (50, 104, 1), (-50, 104, 1), (-84, 84), (-96, 10), (-58, -60)])
+    g = lambda q: affinity.translate(affinity.rotate(q, -68, origin=(0, 0)), 1722, 260)
+    ps += [Part("pour", limb([(1640, 236), (1648, 290), (1650, 562)], 20, 16), fill=OCHRE, stroke=DETAIL), Part("jug", g(jug), fill=SHELL, stroke=OUTLINE), Part("jug_mouth", g(ellipse(0, -96, 70, 16)), fill=OCHRE, stroke=OUTLINE)]
     return ps
 
 
@@ -237,16 +229,18 @@ def dusk():
     ridge = lambda pts, f, pid: Part(pid, blob([(-40, 1100, 1)] + pts + [(1960, 1100, 1)]), fill=f, stroke=0)
     ps = [Part("sky", rect(-10, -10, W + 20, H + 20), fill=INDIGO_L, stroke=0), ridge([(-40, 420, 1), (240, 300), (520, 450), (860, 280), (1200, 470), (1540, 330), (1960, 460, 1)], INDIGO, "hills")]
     ps.append(Part("ground", rect(-20, 860, W + 40, H), fill=OCHRE_L, stroke=OUTLINE))
-    skull = blob([(-36, -372), (-38, -340), (-24, -312), (6, -300), (27, -303), (31, -312), (38, -319), (33, -327), (52, -340), (37, -354), (34, -374), (0, -392)])
-    scarf = blob([(-46, -340), (-56, -386), (-30, -424), (16, -430), (46, -404), (42, -374), (4, -366), (-20, -340)])
-    up = lambda g: affinity.translate(affinity.rotate(g, 6, origin=(0, -304)), 6, 142)
-    body = blob([(-12, -166, 1), (-44, -148), (-54, -70), (-50, 0, 1), (44, 0, 1), (44, -70), (36, -146), (18, -166, 1)])
+    # hair drawn back to a low bun, shoulders rounded, leaning a little to the fire
+    skull = blob([(-36, -372), (-38, -340), (-24, -312), (6, -300), (27, -303), (31, -312), (38, -319), (33, -327), (52, -340), (37, -354), (34, -374), (0, -394)])
+    hair, bun = blob([(-42, -344), (-46, -378), (-16, -402), (18, -400), (38, -380), (10, -372), (-14, -352), (-22, -322)]), ellipse(-56, -330, 24, 21)
+    up = lambda g: affinity.translate(affinity.rotate(g, 4, origin=(0, -304)), 14, 146)
+    lean = lambda g: affinity.rotate(g, 13, origin=(0, -20))
+    body = blob([(-6, -164, 1), (-46, -158), (-66, -116), (-62, -50), (-50, 0, 1), (44, 0, 1), (46, -70), (38, -140), (26, -164, 1)])
     skirt = blob([(-52, -36, 1), (34, -46), (110, -44), (128, -20), (122, 92, 1), (70, 92, 1), (58, 20), (-52, 6, 1)])
-    foot = ellipse(118, 88, 32, 9)
-    arm = unary_union([limb([(0, -132), (60, -86), (92, -104)], 34, 26), limb([(92, -104), (88, -132), (72, -158)], 26, 20), ellipse(70, -160, 15, 13), limb([(66, -164), (50, -174)], 12, 9)])
-    far = limb([(16, -126), (70, -70), (112, -58)], 28, 20)
-    figure = unary_union([up(skull), up(scarf), body, skirt, foot, arm, far, rect(-8, -176, 28, 24)]).buffer(3).buffer(-3)
-    woman = [Part("stool", unary_union([rect(-74, -2, 124, 18).buffer(3)] + [limb([(x, 8), (x + d, 92)], 15, 12) for x, d in ((-58, -12), (30, 8))]), fill=INK, stroke=0), Part("woman", figure, fill=INK, stroke=0, details=[(line((-2, -116), (56, -74), (80, -94), smooth=True), DETAIL, PAPER), (up(line((40, -376), (0, -366), (-22, -344), smooth=True)), DETAIL, PAPER)])]
+    arm = unary_union([limb([(4, -130), (60, -86), (92, -104)], 34, 26), limb([(92, -104), (92, -130), (80, -152)], 26, 20), ellipse(78, -155, 15, 13), limb([(74, -159), (58, -170)], 12, 9)])
+    far = limb([(40, -120), (86, -76), (116, -56)], 28, 20)
+    figure = unary_union([lean(unary_union([up(skull), up(hair), up(bun), body, arm, rect(0, -176, 28, 24)])), skirt, rect(-50, -30, 80, 40), ellipse(118, 88, 32, 9), far]).buffer(3).buffer(-3)
+    marks = [(lean(line((2, -114), (56, -74), (80, -94), smooth=True)), DETAIL, PAPER), (lean(up(line((36, -376), (6, -368), (-18, -346), (-26, -322), smooth=True))), DETAIL, PAPER), (lean(up(line((-70, -334), (-58, -342), (-44, -336), smooth=True))), DETAIL, PAPER)]
+    woman = [Part("stool", unary_union([rect(-74, -2, 124, 18).buffer(3)] + [limb([(x, 8), (x + d, 92)], 15, 12) for x, d in ((-58, -12), (30, 8))]), fill=INK, stroke=0), Part("woman", figure, fill=INK, stroke=0, details=marks)]
     ps += place(woman, 740, 770, 1.75)
     flame = lambda x, h, w: blob([(x, 905 - h, 1), (x - w * .3, 905 - h * .6), (x - w * .5, 905 - h * .25), (x - w * .3, 905), (x + w * .3, 905), (x + w * .5, 905 - h * .3), (x + w * .22, 905 - h * .55)])
     return ps + [Part("log_a", limb([(1150, 926), (1410, 896)], 34), fill=INK, stroke=0), Part("log_b", limb([(1150, 896), (1410, 926)], 34), fill=INK, stroke=0),
@@ -273,7 +267,7 @@ def mirror():
 
 
 SCENES = {"beat02": big_black_smile, "beat04": ten_men, "beat06": dog, "beat07": canines, "beat10": husk_and_rinse, "beat13": soft_food, "beat15": child_and_adult,
-          "beat17": tray, "beat18": three_teeth, "beat19": three_places, "beat20": hanoi_street, "beat21": five_women, "beat22": dusk, "beat24": mirror}
+          "beat17": tray, "beat18": three_teeth, "beat19": three_ways, "beat20": hanoi_street, "beat21": five_women, "beat22": dusk, "beat24": mirror}
 
 if __name__ == "__main__":
     for name in sys.argv[1:] or SCENES:

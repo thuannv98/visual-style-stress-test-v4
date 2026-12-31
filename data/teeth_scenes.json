@@ -362,52 +362,34 @@
   "labels": [
    {
     "id": "site",
-    "text": "Động Xá",
-    "x": 110,
-    "y": 690,
-    "w": 250,
+    "text": "Động Xá, northern Vietnam",
+    "x": 60,
+    "y": 60,
+    "w": 700,
     "h": 76,
-    "to": [
-     472,
-     590
-    ],
-    "dot": false,
     "focal": true
-   },
-   {
-    "id": "hn",
-    "text": "Hanoi",
-    "x": 130,
-    "y": 400,
-    "w": 180,
-    "h": 76,
-    "to": [
-     438,
-     512
-    ],
-    "dot": false
    },
    {
     "id": "old",
     "text": "About 2,000\nyears ago",
-    "x": 1370,
-    "y": 110,
+    "x": 245,
+    "y": 780,
     "w": 370,
     "h": 130
    },
    {
     "id": "mid",
     "text": "About 400\nyears ago",
-    "x": 1250,
-    "y": 740,
+    "x": 1313,
+    "y": 780,
     "w": 330,
     "h": 130
    },
    {
     "id": "now",
     "text": "Today",
-    "x": 1080,
-    "y": 922,
+    "x": 1660,
+    "y": 780,
     "w": 180,
     "h": 76
    }
@@ -418,43 +400,28 @@
   "svg": "teeth/beat19",
   "labels": [
    {
-    "id": "lao",
-    "text": "Lao: soot",
-    "x": 60,
-    "y": 590,
-    "w": 280,
-    "h": 76,
-    "to": [
-     374,
-     532
-    ],
-    "dot": false
-   },
-   {
     "id": "cham",
     "text": "Cham:\nreported not to",
-    "x": 400,
-    "y": 920,
+    "x": 145,
+    "y": 820,
     "w": 390,
-    "h": 130,
-    "to": [
-     566,
-     854
-    ],
-    "dot": false
+    "h": 130
+   },
+   {
+    "id": "lao",
+    "text": "Lao: soot",
+    "x": 820,
+    "y": 820,
+    "w": 280,
+    "h": 76
    },
    {
     "id": "jp",
-    "text": "Japan: iron and vinegar",
-    "x": 1260,
-    "y": 300,
-    "w": 620,
-    "h": 76,
-    "to": [
-     1310,
-     146
-    ],
-    "dot": false,
+    "text": "Japan: iron\nand vinegar",
+    "x": 1410,
+    "y": 820,
+    "w": 340,
+    "h": 130,
     "focal": true
    }
   ]
