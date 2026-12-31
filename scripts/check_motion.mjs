@@ -67,7 +67,9 @@ for (const f of frames) {
     for (const c of f.land) if (c.pts.some((p) => toBox(l.box, p) === 0)) fail(`NHÃN ĐÈ BỜ BIỂN: '${l.text}' và ${c.id}`, f.frame);
     if (f.border) {
       const [x1, y1, x2, y2] = f.border;
-      const d = Math.min(l.box[0] - x1, l.box[1] - y1, x2 - l.box[2], y2 - l.box[3]);
+      const inside = Math.min(l.box[0] - x1, l.box[1] - y1, x2 - l.box[2], y2 - l.box[3]);
+      // a label may sit wholly above or below a strip map, but must keep the same distance from its border
+      const d = Math.max(inside, y1 - l.box[3], l.box[1] - y2);
       if (d < EDGE) fail(`VIỀN KHUNG: '${l.text}' cách viền dưới ${EDGE} px`, f.frame, d);
     }
   });

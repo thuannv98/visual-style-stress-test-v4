@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
 <style>path{vector-effect:non-scaling-stroke}</style>
 <g id="line" fill="none" stroke-linecap="round" stroke-linejoin="round">
-<g id="handle_line"><path d="M1281.0 677.9L1312.5 760.5L1313.5 762.1L1315.7 763.9L1318.5 764.7L1321.5 764.5L1324.1 763.2L1326.1 761.1L1327.1 758.4L1326.9 755.7L1310.8 710.2L1298.8 674.0" stroke="#231F20" stroke-width="8"/></g>
-<g id="blade_line"><path d="M1251.3 678.5L1254.7 655.4" stroke="#231F20" stroke-width="3"/><path d="M1278.5 650.8L1240.2 658.1L1233.7 680.8L1278.4 674.3M1298.8 671.2L1319.9 668.3L1318.8 642.6L1299.5 646.5" stroke="#231F20" stroke-width="8"/></g>
-<g id="lashing_line"><path d="M1278.5 652.2L1299.5 647.8" stroke="#231F20" stroke-width="3"/><path d="M1278.3 660.7L1299.2 656.3" stroke="#231F20" stroke-width="3"/><path d="M1278.3 669.2L1298.9 664.8" stroke="#231F20" stroke-width="3"/><path d="M1299.7 641.6L1298.7 677.4L1278.5 678.0L1278.3 666.1L1278.8 642.1Z" stroke="#231F20" stroke-width="3"/></g>
+<g id="handle_line"><path d="M983.9 692.2L1001.2 742.3L1013.9 775.3L1015.5 777.6L1018.0 779.1L1020.8 779.6L1022.7 779.4L1025.3 778.0L1027.2 775.8L1028.2 773.1L1028.0 770.2L1001.7 688.7" stroke="#231F20" stroke-width="8"/></g>
+<g id="blade_line"><path d="M952.8 692.5L957.5 669.8" stroke="#231F20" stroke-width="3"/><path d="M981.0 665.0L942.2 672.9L934.4 695.4L981.3 688.5M1001.6 685.9L1021.7 683.7L1019.7 657.6L1000.9 661.0" stroke="#231F20" stroke-width="8"/></g>
+<g id="lashing_line"><path d="M981.0 666.4L1000.9 662.3" stroke="#231F20" stroke-width="3"/><path d="M981.2 674.8L1001.1 670.8" stroke="#231F20" stroke-width="3"/><path d="M981.3 683.3L1001.4 679.4" stroke="#231F20" stroke-width="3"/><path d="M1000.8 656.1L1001.8 692.2L981.3 692.2L980.7 656.6Z" stroke="#231F20" stroke-width="3"/></g>
 </g>
 </svg>

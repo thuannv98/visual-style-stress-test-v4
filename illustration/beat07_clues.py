@@ -19,7 +19,7 @@ def adze(fill):
 
 
 # icon centres in canvas pixels, beside the path; spaced for reading, not at find sites
-SPOTS = [(580, 190), (626, 352), (730, 486), (964, 536), (1140, 590), (1290, 700), (1450, 800), (1680, 730)]
+SPOTS = [(234, 170), (284, 344), (394, 487), (644, 540), (832, 598), (992, 716), (1162, 823), (1408, 748)]
 
 
 def light(x, y, pid):

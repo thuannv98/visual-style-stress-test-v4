@@ -17,6 +17,9 @@ export interface ProjectionConfig {
   lat_max: number;
   canvas_width: number;
   canvas_height: number;
+  /** Gap above and below the map frame, when the map is a strip. Left out: the frame margin. */
+  frame_top?: number;
+  frame_bottom?: number;
 }
 
 export interface CameraConfig {
@@ -159,9 +162,10 @@ function projectCoord(
 ): [number, number] {
   const normLon = lon < 0 && proj.lon_max > 180 ? lon + 360 : lon;
   const usableW = proj.canvas_width - margin * 2;
-  const usableH = proj.canvas_height - margin * 2;
+  const top = proj.frame_top ?? margin;
+  const usableH = proj.canvas_height - top - (proj.frame_bottom ?? margin);
   const x = margin + ((normLon - proj.lon_min) / (proj.lon_max - proj.lon_min)) * usableW;
-  const y = margin + ((proj.lat_max - lat) / (proj.lat_max - proj.lat_min)) * usableH;
+  const y = top + ((proj.lat_max - lat) / (proj.lat_max - proj.lat_min)) * usableH;
   return [Number(x.toFixed(1)), Number(y.toFixed(1))];
 }
 
@@ -220,6 +224,8 @@ export const MapScene: React.FC<MapSceneProps> = ({ mapData, tokens }) => {
   const proj = mapData.projection;
   const canvasW = proj.canvas_width;
   const canvasH = proj.canvas_height;
+  const frameTop = proj.frame_top ?? margin;
+  const frameH = canvasH - frameTop - (proj.frame_bottom ?? margin);
   const cam = mapData.camera ?? {};
 
   const panStartFrame = (cam.pan_start_sec ?? 3.4) * fps;
@@ -269,7 +275,7 @@ export const MapScene: React.FC<MapSceneProps> = ({ mapData, tokens }) => {
   // Hatch, grain and dashes keep their screen size, like the strokes, so nothing gets denser on pull-back.
   // Drawn as whole lines: a repeating tile left a small break in every line.
   const hatchTile = tokens.sea_pattern.tile_size / zoomScale;
-  const [hx1, hy1, hx2, hy2] = [margin, margin, canvasW - margin, canvasH - margin];
+  const [hx1, hy1, hx2, hy2] = [margin, frameTop, canvasW - margin, frameTop + frameH];
   let hatchPath = "";
   for (let c = Math.ceil((hx1 + hy1) / hatchTile) * hatchTile; c < hx2 + hy2; c += hatchTile) {
     const xa = Math.max(hx1, c - hy2);
@@ -393,9 +399,9 @@ export const MapScene: React.FC<MapSceneProps> = ({ mapData, tokens }) => {
           <rect x={0} y={0} width={canvasW} height={canvasH} fill={pal.paper} />
           <rect
             x={margin}
-            y={margin}
+            y={frameTop}
             width={canvasW - margin * 2}
-            height={canvasH - margin * 2}
+            height={frameH}
             fill="none"
             stroke={pal.ink_black}
             strokeWidth={compPrimaryStroke}
@@ -478,7 +484,7 @@ export const MapScene: React.FC<MapSceneProps> = ({ mapData, tokens }) => {
               );
             })}
 
-          <rect x={margin} y={margin} width={canvasW - margin * 2} height={canvasH - margin * 2} fill={`url(#paper_grain_${mapData.id})`} pointerEvents="none" />
+          <rect x={margin} y={frameTop} width={canvasW - margin * 2} height={frameH} fill={`url(#paper_grain_${mapData.id})`} pointerEvents="none" />
         </svg>
       </div>
 

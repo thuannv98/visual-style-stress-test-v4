@@ -14,7 +14,6 @@ import beat07 from "../data/timed/beat07.json";
 import beat08 from "../data/timed/beat08.json";
 import beat20 from "../data/timed/beat20.json";
 import beat22 from "../data/timed/beat22.json";
-import beat26 from "../data/timed/beat26.json";
 import beat10 from "../data/timed/beat10.json";
 import beat24 from "../data/timed/beat24.json";
 import beats from "../data/timed/beats.json";
@@ -22,7 +21,7 @@ import scenes from "../data/scenes.json";
 
 // Maps that an illustrated scene can show part-way through, by file name.
 const sceneMaps: Record<string, MapData> = Object.fromEntries(
-  Object.entries({ beat16_route: beat16Route, beat07, beat08, beat20, beat22, beat26 }).map(([k, v]) => [k, v as unknown as MapData]),
+  Object.entries({ beat16_route: beat16Route, beat07, beat08, beat20, beat22 }).map(([k, v]) => [k, v as unknown as MapData]),
 );
 const withMap = (s: SceneData): SceneData => (s.map ? { ...s, map: { ...s.map, data: sceneMaps[s.map.file] } } : s);
 

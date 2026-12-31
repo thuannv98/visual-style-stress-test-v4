@@ -248,9 +248,7 @@
     {"svg": "beats/beat27/finger_4", "in": 10.8},
     {"svg": "beats/beat27/hand_lines", "in": 3.2},
     {"svg": "beats/beat27/crease_red", "in": 3.7, "wipe": {"from": 800, "to": 1145, "start": 3.7, "end": 8.9}}
-  ], "labels": [
-
-  ] },
+  ], "labels": [] },
   { "id": "Beat07", "duration_sec": 10, "map": {"file": "beat07", "in": 0, "out": 10, "behind": true}, "layers": [
     {"svg": "beats/beat07/icon_0_new", "in": 1.4, "out": 2.5},
     {"svg": "beats/beat07/icon_0", "in": 2.4},
@@ -268,9 +266,9 @@
     {"svg": "beats/beat07/icon_6", "in": 8.5},
     {"svg": "beats/beat07/icon_7_new", "in": 8.5}
   ], "labels": [
-    {"id": "p", "text": "Pottery", "x": 670, "y": 112, "w": 240, "h": 76, "in": 2.0},
-    {"id": "s", "text": "Stone tools", "x": 730, "y": 280, "w": 320, "h": 76, "in": 3.0},
-    {"id": "n", "text": "Not exact find sites", "x": 1250, "y": 110, "w": 500, "h": 76, "in": 3.8}
+    {"id": "p", "text": "Pottery", "x": 324, "y": 92, "w": 240, "h": 76, "in": 2.0},
+    {"id": "s", "text": "Stone tools", "x": 388, "y": 272, "w": 320, "h": 76, "in": 3.0},
+    {"id": "n", "text": "Not exact find sites", "x": 1130, "y": 110, "w": 500, "h": 76, "in": 3.8}
   ] },
   { "id": "Beat08", "duration_sec": 16, "map": {"file": "beat08", "in": 0, "out": 16, "behind": true}, "layers": [
     {"svg": "beats/beat07/icon_0", "out": 1.6, "fade": 1.4},
@@ -281,9 +279,9 @@
     {"svg": "beats/beat07/icon_5", "out": 1.6, "fade": 1.4},
     {"svg": "beats/beat07/icon_6", "out": 1.6, "fade": 1.4},
     {"svg": "beats/beat07/icon_7_new", "out": 1.6, "fade": 1.4},
-    {"svg": "beats/beat08/threads_taiwan", "in": 9.2, "wipe": {"from": 1700, "to": 440, "start": 9.2, "end": 11.2}},
+    {"svg": "beats/beat08/threads_taiwan", "in": 9.2, "wipe": {"from": 1400, "to": 90, "start": 9.2, "end": 11.2}},
     {"svg": "beats/beat08/end_taiwan", "in": 11.0},
-    {"svg": "beats/beat08/threads_luzon", "in": 12.4, "wipe": {"from": 1700, "to": 440, "start": 12.4, "end": 14.0}},
+    {"svg": "beats/beat08/threads_luzon", "in": 12.4, "wipe": {"from": 1400, "to": 90, "start": 12.4, "end": 14.0}},
     {"svg": "beats/beat08/end_luzon", "in": 13.9},
     {"svg": "beats/beat08/glow", "in": 5.0},
     {"svg": "beats/beat08/light_0", "in": 1.3},
@@ -291,21 +289,21 @@
     {"svg": "beats/beat08/light_2", "in": 3.3},
     {"svg": "beats/beat08/light_3", "in": 4.3}
   ], "labels": [
-    {"id": "old_p", "text": "Pottery", "x": 670, "y": 112, "w": 240, "h": 76, "out": 1.6, "fade": 1.4},
-    {"id": "old_s", "text": "Stone tools", "x": 730, "y": 280, "w": 320, "h": 76, "out": 1.6, "fade": 1.4},
-    {"id": "old_n", "text": "Not exact find sites", "x": 1250, "y": 110, "w": 500, "h": 76, "out": 1.6, "fade": 1.4},
-    {"id": "v", "text": "Vanuatu\nand Tonga", "x": 1520, "y": 560, "w": 270, "h": 130, "in": 5.4},
-    {"id": "t", "text": "Taiwan", "x": 520, "y": 96, "w": 230, "h": 76, "in": 11.1},
-    {"id": "p", "text": "Philippines", "x": 584, "y": 420, "w": 290, "h": 76, "in": 14.0}
+    {"id": "old_p", "text": "Pottery", "x": 324, "y": 92, "w": 240, "h": 76, "out": 1.6, "fade": 1.4},
+    {"id": "old_s", "text": "Stone tools", "x": 388, "y": 272, "w": 320, "h": 76, "out": 1.6, "fade": 1.4},
+    {"id": "old_n", "text": "Not exact find sites", "x": 1130, "y": 110, "w": 500, "h": 76, "out": 1.6, "fade": 1.4},
+    {"id": "v", "text": "Vanuatu\nand Tonga", "x": 1480, "y": 760, "w": 270, "h": 130, "in": 5.4},
+    {"id": "t", "text": "Taiwan", "x": 167, "y": 90, "w": 230, "h": 76, "in": 11.1},
+    {"id": "p", "text": "Philippines", "x": 231, "y": 405, "w": 290, "h": 76, "in": 14.0}
   ] },
   { "id": "Beat20", "duration_sec": 13, "map": {"file": "beat20", "in": 0, "out": 13, "behind": true}, "layers": [
     {"svg": "beats/beat20/end_west", "in": 2.4},
     {"svg": "beats/beat20/end_east", "in": 5.0},
-    {"svg": "beats/beat20/thread", "in": 8.6, "wipe": {"from": 340, "to": 1470, "start": 8.6, "end": 11.0}}
+    {"svg": "beats/beat20/thread", "in": 8.6, "wipe": {"from": 248, "to": 1655, "start": 8.6, "end": 11.0}}
   ], "labels": [
-    {"id": "m", "text": "Madagascar", "x": 450, "y": 760, "w": 330, "h": 76, "in": 2.6},
-    {"id": "b", "text": "Southern Borneo", "x": 990, "y": 660, "w": 440, "h": 76, "in": 5.0, "to": [1445, 474], "dot": false},
-    {"id": "k", "text": "More than 7,000 km", "x": 600, "y": 372, "w": 500, "h": 76, "in": 6.4}
+    {"id": "m", "text": "Madagascar", "x": 380, "y": 660, "w": 330, "h": 76, "in": 2.6},
+    {"id": "b", "text": "Southern Borneo", "x": 1130, "y": 470, "w": 440, "h": 76, "in": 5.0, "to": [1624, 278], "dot": false},
+    {"id": "k", "text": "More than 7,000 km", "x": 700, "y": 130, "w": 500, "h": 76, "in": 6.4}
   ] },
   { "id": "Beat21", "duration_sec": 14, "layers": [
     {"svg": "beats/beat21/madagascar"},
@@ -321,12 +319,12 @@
     {"id": "d", "text": "DNA:\nBanjar", "x": 1500, "y": 770, "w": 210, "h": 130, "in": 9.4}
   ] },
   { "id": "Beat22", "duration_sec": 16, "map": {"file": "beat22", "in": 0, "out": 16, "behind": true}, "layers": [
-    {"svg": "beats/beat22/line", "in": 2.4, "wipe": {"from": 1450, "to": 520, "start": 2.4, "end": 12.0}},
-    {"svg": "beats/beat22/ship", "in": 0.8, "out": 5.5, "pad": 700, "slide": {"from": [486, -68], "to": [351, -60], "start": 2.4, "end": 5.4}},
-    {"svg": "beats/beat22/ship", "in": 5.4, "pad": 700, "slide": {"from": [351, -60], "to": [50, 66], "start": 5.4, "end": 13.0}}
+    {"svg": "beats/beat22/line", "in": 2.4, "wipe": {"from": 1630, "to": 472, "start": 2.4, "end": 12.0}},
+    {"svg": "beats/beat22/ship", "in": 0.8, "out": 5.5, "pad": 700, "slide": {"from": [665, -260], "to": [497, -250], "start": 2.4, "end": 5.4}},
+    {"svg": "beats/beat22/ship", "in": 5.4, "pad": 700, "slide": {"from": [497, -250], "to": [122, -92], "start": 5.4, "end": 13.0}}
   ], "labels": [
-    {"id": "o", "text": "One suggestion", "x": 740, "y": 376, "w": 400, "h": 76, "in": 8.6},
-    {"id": "r", "text": "Route unknown", "x": 560, "y": 820, "w": 390, "h": 76, "in": 13.0}
+    {"id": "o", "text": "One suggestion", "x": 800, "y": 300, "w": 400, "h": 76, "in": 8.6},
+    {"id": "r", "text": "Route unknown", "x": 700, "y": 820, "w": 390, "h": 76, "in": 13.0}
   ] },
   { "id": "Beat23", "duration_sec": 20, "layers": [
     {"svg": "beats/beat23/soil_3", "out": 16.1},
@@ -351,7 +349,8 @@
     {"id": "af", "text": "Africa", "x": 210, "y": 372, "w": 200, "h": 76, "in": 16.4},
     {"id": "as", "text": "Asia", "x": 1510, "y": 372, "w": 200, "h": 76, "in": 16.4}
   ] },
-  { "id": "Beat26", "duration_sec": 20, "map": {"file": "beat26", "in": 0, "out": 20, "behind": true}, "layers": [
+  { "id": "Beat26", "duration_sec": 20, "layers": [
+    {"svg": "beats/beat26/cards"},
     {"svg": "beats/beat26/place_taiwan", "in": 4.6},
     {"svg": "beats/beat26/place_malay", "in": 6.6},
     {"svg": "beats/beat26/place_madagascar", "in": 8.4},
@@ -368,9 +367,9 @@
     {"svg": "beats/beat26/finger_4_new", "in": 16.4},
     {"svg": "beats/beat26/hand_lines"}
   ], "labels": [
-    {"id": "a", "text": "lima", "x": 812, "y": 330, "w": 150, "h": 76, "in": 4.8, "to": [774, 318], "dot": false},
-    {"id": "b", "text": "lima", "x": 376, "y": 604, "w": 160, "h": 76, "in": 6.8, "to": [600, 492], "dot": false},
-    {"id": "c", "text": "dimy", "x": 210, "y": 760, "w": 180, "h": 76, "in": 8.6, "to": [188, 688], "dot": false},
-    {"id": "d", "text": "rima", "x": 1660, "y": 840, "w": 160, "h": 76, "in": 10.8, "to": [1768, 758], "dot": false}
+    {"id": "a", "text": "lima", "x": 615, "y": 410, "w": 150, "h": 76, "in": 4.8},
+    {"id": "b", "text": "lima", "x": 255, "y": 410, "w": 160, "h": 76, "in": 6.8},
+    {"id": "c", "text": "dimy", "x": 130, "y": 880, "w": 180, "h": 76, "in": 8.6},
+    {"id": "d", "text": "rima", "x": 1640, "y": 860, "w": 160, "h": 76, "in": 10.8}
   ] }
 ]
