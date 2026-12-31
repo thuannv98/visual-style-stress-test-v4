@@ -19,6 +19,7 @@ import beat10 from "../data/timed/beat10.json";
 import beat24 from "../data/timed/beat24.json";
 import beats from "../data/timed/beats.json";
 import scenes from "../data/scenes.json";
+import teethScenes from "../data/teeth_scenes.json";
 
 // Maps that an illustrated scene can show part-way through, by file name.
 const sceneMaps: Record<string, MapData> = Object.fromEntries(
@@ -90,7 +91,7 @@ export const Root = () => {
         height={tokens.canvas.viewportHeight}
         defaultProps={{ mapData: beat10 as unknown as MapData, tokens: tokens as unknown as StyleTokens, probe: false }}
       />
-      {([...scenes, ...beats] as unknown as SceneData[]).map(withMap).map((scene) => (
+      {([...scenes, ...teethScenes, ...beats] as unknown as SceneData[]).map(withMap).map((scene) => (
         <Composition
           key={scene.id}
           id={scene.id}
