@@ -367,9 +367,9 @@
     {"svg": "beats/beat26/finger_4_new", "in": 16.4},
     {"svg": "beats/beat26/hand_lines"}
   ], "labels": [
-    {"id": "a", "text": "lima", "x": 615, "y": 410, "w": 150, "h": 76, "in": 4.8},
-    {"id": "b", "text": "lima", "x": 255, "y": 410, "w": 160, "h": 76, "in": 6.8},
-    {"id": "c", "text": "dimy", "x": 130, "y": 880, "w": 180, "h": 76, "in": 8.6},
-    {"id": "d", "text": "rima", "x": 1640, "y": 860, "w": 160, "h": 76, "in": 10.8}
+    {"id": "a", "text": "Taiwan: lima", "x": 78, "y": 440, "w": 354, "h": 76, "in": 4.8},
+    {"id": "b", "text": "Malay: lima", "x": 484, "y": 440, "w": 322, "h": 76, "in": 6.8},
+    {"id": "c", "text": "Malagasy: dimy", "x": 76, "y": 920, "w": 418, "h": 76, "in": 8.6},
+    {"id": "d", "text": "Rapa Nui: rima", "x": 1460, "y": 860, "w": 400, "h": 76, "in": 10.8}
   ] }
 ]

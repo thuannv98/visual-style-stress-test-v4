@@ -1,6 +1,6 @@
 """Beat 26: the hand of beat 1 beside four small map cards. Each finger fills as a place says its word for five.
 
-The cards sit roughly west to east, each at its own scale. There is no map joining them.
+The cards follow the order of the narration, each at its own scale. There is no map joining them.
 """
 import os
 import sys
@@ -16,10 +16,10 @@ from build_land import natural_earth  # noqa: E402
 
 SHIFT = 300
 # name: card x, y, width, height; west edge, north edge, pixels per degree; the place; whether only the main island is drawn
-CARDS = {"taiwan": ((560, 90, 260, 300), (119.0, 26.0, 66), (120.8, 23.7), True),
-         "malay": ((190, 90, 290, 300), (99.4, 6.3, 50), (102.2, 4.2), False),
-         "madagascar": ((90, 560, 260, 300), (41.0, -10.8, 18.4), (46.8, -19.5), True),
-         "rapa_nui": ((1610, 640, 220, 200), (-109.53, -26.99, 610), (-109.35, -27.12), True)}
+CARDS = {"taiwan": ((90, 90, 330, 330), (118.7, 26.1, 70), (120.8, 23.7), True),
+         "malay": ((480, 90, 330, 330), (99.4, 6.3, 56), (102.2, 4.2), False),
+         "madagascar": ((130, 570, 310, 330), (40.8, -10.6, 20), (46.8, -19.5), True),
+         "rapa_nui": ((1530, 600, 260, 240), (-109.53, -26.98, 720), (-109.35, -27.12), True)}
 
 
 def moved(parts):
