@@ -21,7 +21,7 @@ def arc(cx, cy, w, h, n=9):
     return line(*[(cx + w * (i / (n - 1) - .5), cy + h * (1 - (2 * i / (n - 1) - 1) ** 2)) for i in range(n)])
 
 
-def mouth(teeth=None, prefix="mouth", drop=0, small=False):
+def mouth(teeth=None, prefix="mouth", drop=0, small=False, lip=LIP):
     """A smile about 260 wide, upper teeth only. teeth: one colour per tooth, left to right; None is a closed smile.
     drop opens the lips further. small: for figures, no lips. Black and white use exactly the same shapes."""
     if teeth is None:
@@ -30,7 +30,7 @@ def mouth(teeth=None, prefix="mouth", drop=0, small=False):
     outer = blob([(-134, -46, 1), (-84, -40), (-32, -36), (0, -27), (32, -36), (84, -40), (134, -46, 1),
                   (116, 4 + d * .5), (70, 46 + d * .9), (0, 67 + d), (-70, 46 + d * .9), (-116, 4 + d * .5)])
     inner = blob([(-116, -36, 1), (-60, -22), (0, -12), (60, -22), (116, -36, 1), (97, 0 + d * .5), (57, 32 + d * .9), (0, 49 + d), (-57, 32 + d * .9), (-97, 0 + d * .5)])
-    ps = [] if small else [Part(f"{prefix}_lips", outer, fill=LIP, stroke=OUTLINE)]
+    ps = [] if small else [Part(f"{prefix}_lips", outer, fill=lip, stroke=DETAIL if lip == PAPER else OUTLINE)]
     ps.append(Part(f"{prefix}_inside", inner, fill=INK, stroke=DETAIL if small else OUTLINE))
     n = len(teeth)
     ws = [25 + 12 * (1 - abs(i - (n - 1) / 2) / (n / 2)) for i in range(n)]
@@ -61,7 +61,7 @@ def eyes(kind="open"):
     return [(arc(s * 72, 0, 62, 15 if kind == "down" else -15), "eye", INK) for s in (-1, 1)]
 
 
-def head(teeth, wrap=INDIGO, eye="open", smile=.8, small=False, drop=0, tail=False, kerchief=False, older=False):
+def head(teeth, wrap=INDIGO, eye="open", smile=.8, small=False, drop=0, tail=False, kerchief=False, older=False, lip=LIP):
     """Front view. The wrap is a cloth tube with the hair inside, wound once round the crown (khan van).
     kerchief: a stiff black square folded to a triangle and tied at the nape (khan mo qua)."""
     fine = DETAIL if small else OUTLINE
@@ -92,20 +92,18 @@ def head(teeth, wrap=INDIGO, eye="open", smile=.8, small=False, drop=0, tail=Fal
         ps.append(Part("head_wrap", coil.difference(unary_union([ears, FACE.intersection(rect(-200, -40, 400, 300))])), fill=wrap, stroke=fine, details=turns))  # its ends pass behind the ears
         if tail:  # the free end of the hair, worn hanging at one side
             ps.insert(0, Part("head_tail", limb([(196, -20), (236, 40), (228, 104), (250, 160)], 34, 5), fill=INK, stroke=DETAIL))
-    ps += [p.moved(lambda g: affinity.translate(affinity.scale(g, smile, smile, origin=(0, 0)), 0, 128)) for p in mouth(teeth, drop=drop, small=small)]
+    ps += [p.moved(lambda g: affinity.translate(affinity.scale(g, smile, smile, origin=(0, 0)), 0, 128)) for p in mouth(teeth, drop=drop, small=small, lip=lip)]
     return ps
 
 
 def bust(jacket=OCHRE):
     """Neck and shoulders to go under a head: open jacket over a white bodice tied at the neck (yem)."""
-    neck = blob([(-62, 150, 1), (62, 150, 1), (66, 262), (90, 330, 1), (-90, 330, 1), (-66, 262)])
     torso = blob([(-74, 266, 1), (-190, 304), (-290, 362), (-330, 480), (-340, 700, 1), (340, 700, 1), (330, 480), (290, 362), (190, 304), (74, 266, 1), (0, 330)])
     bodice = blob([(-150, 720, 1), (-128, 430), (-72, 300, 1), (-40, 338), (0, 350), (40, 338), (72, 300, 1), (128, 430), (150, 720, 1)])
-    skin = blob([(-74, 262, 1), (74, 262, 1), (80, 320), (0, 372), (-80, 320)])
     edge = [(line((s * 74, 268), (s * 134, 420), (s * 156, 720), smooth=True), OUTLINE, INK) for s in (-1, 1)]
     shade = [(line((s * 216, 420), (s * 236, 540), (s * 232, 700), smooth=True), DETAIL, INK) for s in (-1, 1)]
     ties = [(line((s * 70, 306), (s * 58, 244), smooth=True), DETAIL, INK, "free") for s in (-1, 1)]
-    return [Part("torso", torso, fill=jacket, details=shade), Part("chest", unary_union([skin, neck]).intersection(rect(-63, 100, 126, 300)), fill=PAPER, stroke=0), Part("neck", rect(0, 0, .1, .1), stroke=0, details=[(line((s * 62, 150), (s * 65, 256), (s * 76, 300), smooth=True), OUTLINE, INK, "free") for s in (-1, 1)]),
+    return [Part("torso", torso, fill=jacket, details=shade), Part("chest", poly([(-61, 150), (-64, 256), (-75, 300), (-60, 372), (60, 372), (75, 300), (64, 256), (61, 150)]), fill=PAPER, stroke=0), Part("neck", rect(0, 0, .1, .1), stroke=0, details=[(line((s * 62, 150), (s * 65, 256), (s * 76, 300), smooth=True), OUTLINE, INK, "free") for s in (-1, 1)]),
             Part("bodice", bodice, fill=SHELL, stroke=OUTLINE, details=ties)] + [Part("lapels", rect(0, 0, .1, .1), stroke=0, details=[(g, w, c, "free") for g, w, c in edge])]
 
 

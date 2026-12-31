@@ -1,9 +1,187 @@
 [
-  {"id": "Teeth01", "svg": "teeth/beat01", "labels": []},
-  {"id": "Teeth05", "svg": "teeth/beat05", "labels": [{"id": "belief", "text": "An old belief", "x": 1480, "y": 930, "w": 370, "h": 76}]},
-  {"id": "Teeth09", "svg": "teeth/beat09", "labels": [{"id": "girl", "text": "An imagined girl", "x": 40, "y": 440, "w": 444, "h": 76, "to": [786, 420], "dot": false, "focal": true}]},
-  {"id": "Teeth11", "svg": "teeth/beat11", "labels": [{"id": "red", "text": "First, red", "x": 1540, "y": 380, "w": 300, "h": 76, "focal": true}]},
-  {"id": "Teeth16", "svg": "teeth/beat16", "labels": [
-    {"id": "army", "text": "Quang Trung’s army", "x": 60, "y": 972, "w": 520, "h": 76},
-    {"id": "hair", "text": "Long hair,\nblack teeth", "x": 1130, "y": 330, "w": 304, "h": 130, "to": [1560, 404], "dot": false, "focal": true}]}
+ {
+  "id": "Teeth01",
+  "svg": "teeth/beat01",
+  "labels": []
+ },
+ {
+  "id": "Teeth05",
+  "svg": "teeth/beat05",
+  "labels": [
+   {
+    "id": "belief",
+    "text": "An old belief",
+    "x": 1480,
+    "y": 930,
+    "w": 370,
+    "h": 76
+   }
+  ]
+ },
+ {
+  "id": "Teeth09",
+  "svg": "teeth/beat09",
+  "labels": [
+   {
+    "id": "girl",
+    "text": "An imagined girl",
+    "x": 40,
+    "y": 440,
+    "w": 444,
+    "h": 76,
+    "to": [
+     786,
+     420
+    ],
+    "dot": false,
+    "focal": true
+   }
+  ]
+ },
+ {
+  "id": "Teeth11",
+  "svg": "teeth/beat11",
+  "labels": [
+   {
+    "id": "red",
+    "text": "First, red",
+    "x": 1570,
+    "y": 330,
+    "w": 300,
+    "h": 76,
+    "focal": true
+   }
+  ]
+ },
+ {
+  "id": "Teeth16",
+  "svg": "teeth/beat16",
+  "labels": [
+   {
+    "id": "army",
+    "text": "Quang Trung’s army",
+    "x": 60,
+    "y": 972,
+    "w": 520,
+    "h": 76
+   },
+   {
+    "id": "hair",
+    "text": "Long hair,\nblack teeth",
+    "x": 1130,
+    "y": 330,
+    "w": 304,
+    "h": 130,
+    "to": [
+     1560,
+     404
+    ],
+    "dot": false,
+    "focal": true
+   }
+  ]
+ },
+ {
+  "id": "Teeth03",
+  "svg": "teeth/beat03",
+  "labels": [
+   {
+    "id": "jet",
+    "text": "Beads of jet",
+    "x": 325,
+    "y": 150,
+    "w": 350,
+    "h": 76
+   },
+   {
+    "id": "na",
+    "text": "Custard apple seeds",
+    "x": 800,
+    "y": 960,
+    "w": 520,
+    "h": 76,
+    "to": [
+     662,
+     866
+    ],
+    "dot": false
+   }
+  ]
+ },
+ {
+  "id": "Teeth08",
+  "svg": "teeth/beat08",
+  "labels": [
+   {
+    "id": "betel",
+    "text": "Betel: brownish",
+    "x": 960,
+    "y": 800,
+    "w": 410,
+    "h": 76,
+    "to": [
+     1240,
+     712
+    ]
+   },
+   {
+    "id": "dye",
+    "text": "Dye: shiny black",
+    "x": 1430,
+    "y": 800,
+    "w": 430,
+    "h": 76,
+    "focal": true,
+    "to": [
+     1590,
+     712
+    ]
+   }
+  ]
+ },
+ {
+  "id": "Teeth12",
+  "svg": "teeth/beat12",
+  "labels": [
+   {
+    "id": "iron",
+    "text": "Iron",
+    "x": 215,
+    "y": 830,
+    "w": 170,
+    "h": 76
+   },
+   {
+    "id": "tannins",
+    "text": "Tannins",
+    "x": 1530,
+    "y": 830,
+    "w": 240,
+    "h": 76
+   },
+   {
+    "id": "black",
+    "text": "Black",
+    "x": 860,
+    "y": 975,
+    "w": 200,
+    "h": 76,
+    "focal": true
+   }
+  ]
+ },
+ {
+  "id": "Teeth14",
+  "svg": "teeth/beat14",
+  "labels": [
+   {
+    "id": "days",
+    "text": "About 20 days",
+    "x": 60,
+    "y": 60,
+    "w": 390,
+    "h": 76
+   }
+  ]
+ }
 ]
