@@ -445,10 +445,13 @@ def b10(b):
         g = big.difference(unary_union([ellipse(x, y, r, r) for x, y, r in pits[::1][:len(pits) * rough // 5]])) if rough else big
         safe = g.buffer(-16)
         marks = [(ellipse(x, y, r, r * .8).intersection(safe), 0, INK_L) for i, (x, y, r) in enumerate(inner) if i * 7 % 5 < rough]
-        drops = ([(g, 0, LIP)] if dye == 5 else [(ellipse(x, y, r + 13 * dye, r + 12 * dye), 0, LIP) for x, y, r in inner] if dye else []) + ([(ellipse(x, y, r + 2.2 * dye, r + 2 * dye).intersection(safe), 0, RED) for x, y, r in inner] if dye else [])
+        # one even tint rising from the tip to the gum, covering the marks
+        level = 1000 - 92 * dye
+        tide = poly([(600, 1100)] + [(600 + 30 * q, level + 9 * math.sin(q * 1.1)) for q in range(25)] + [(1320, 1100)])
+        drops = [(g if dye == 10 else g.intersection(tide), 0, LIP)] if dye else []
         return [Part("sheet", rect(-10, -10, W + 20, H + 20), fill=OCHRE_L, stroke=0), Part("tooth", max(getattr(g, "geoms", [g]), key=lambda q: q.area), fill=SHELL, stroke=OUTLINE, details=marks + drops), gum]
-    lvl = lambda t, a, z: 0 if t < a else min(5, int((t - a) / (z - a) * 5) + 1)
-    b.cels("close", lambda t: (lvl(t, r0, r1 + .4), lvl(t, h0, b.z(3))), close, cut)
+    lvl = lambda t, a, z, n=5: 0 if t < a else min(n, int((t - a) / (z - a) * n) + 1)
+    b.cels("close", lambda t: (lvl(t, r0, r1 + .4), lvl(t, h0, b.z(3), 10)), close, cut)
     b.ev("husk stroke ends", *[q[0] for q in path[1:-1]])
     b.ev("lemon drop lands", *[d0 + .6 + .7 * i for i in range(int((cut - d0 - .6) / .7) + 1)])
     b.ev("cut to close tooth", cut)
