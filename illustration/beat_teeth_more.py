@@ -51,29 +51,32 @@ def five_women():
 
 # ---------- 6: a yawning dog ----------
 
-def dog():
-    tail = Part("tail", limb([(560, 830), (430, 780), (420, 640), (500, 590)], 60, 26), fill=OCHRE, stroke=OUTLINE)
+def dog(gape=1.0, wag=0, awake=False):
+    """gape 1: head thrown back, jaws wide. gape 0: mouth shut, looking ahead."""
+    shut = 1 - gape
+    up = lambda g: affinity.rotate(g, 34 * shut, origin=(960, 440))  # the whole head comes down
+    jaw_turn = lambda g: up(affinity.rotate(g, -58 * shut, origin=(1080, 430)))
+    tail = Part("tail", affinity.rotate(limb([(560, 830), (430, 780), (420, 640), (500, 590)], 60, 26), wag, origin=(560, 830)), fill=OCHRE, stroke=OUTLINE)
     body = blob([(880, 470), (740, 560), (600, 700), (548, 850), (580, 930, 1), (1010, 930, 1), (1030, 780), (1060, 620), (1040, 500)])
     haunch = [(line((790, 926), (690, 860), (720, 740), (820, 720), smooth=True), OUTLINE, INK)]
     chest = blob([(1010, 560), (1062, 640), (1040, 790), (1016, 860), (980, 760), (984, 640)])
     legs = [Part(f"leg{i}", unary_union([limb([(x, 760), (x + 8, 920)], 74, 56), ellipse(x + 30, 922, 54, 22)]), fill=OCHRE, stroke=OUTLINE) for i, x in enumerate((1000, 930))]
     hind = Part("hind", ellipse(790, 924, 90, 24), fill=OCHRE, stroke=OUTLINE)
-    # head thrown back, jaws wide
     skull = blob([(880, 480), (868, 380), (920, 290), (1010, 260), (1080, 270), (1180, 214), (1300, 150), (1344, 160), (1346, 204), (1290, 250), (1200, 316), (1130, 384), (1120, 440), (1060, 540), (960, 560)])
     jaw = blob([(1050, 420), (1130, 430), (1220, 470), (1310, 508), (1326, 540), (1290, 562), (1190, 548), (1080, 530), (1000, 540)])
-    maw = blob([(1080, 400), (1180, 320), (1300, 232), (1322, 220), (1330, 400), (1306, 524), (1200, 486), (1100, 456)])
-    maw = poly([(1090, 420), (1130, 372), (1200, 308), (1296, 240), (1250, 380), (1290, 512), (1200, 484), (1120, 456)]).buffer(6)
+    edge_up, edge_low = line((1090, 420), (1130, 372), (1200, 308), (1296, 240), (1262, 320)), line((1250, 400), (1290, 512), (1200, 484), (1120, 456))
+    maw = poly(list(up(edge_up).coords) + list(jaw_turn(edge_low).coords)).buffer(6)
     tongue = blob([(1100, 440), (1150, 410), (1230, 440), (1286, 486), (1270, 512), (1200, 494)])
     fang = lambda x, y, w, h, rot: affinity.rotate(poly([(x - w, y), (x + w, y), (x, y + h)]).buffer(3), rot, origin=(x, y))
     upper = [fang(1264, 256, 15, 78, -12)] + [fang(1226 - 30 * i, 288 + 26 * i, 14, 34 - 3 * i, -18) for i in range(4)] + [fang(1292, 238, 9, 26, -10)]
     lower = [fang(1256, 508, 13, -66, 12)] + [fang(1216 - 30 * i, 494 - 11 * i, 12, -28, 14) for i in range(3)] + [fang(1288, 516, 8, -22, 10)]
-    teeth = [Part(f"tooth{i}", g, fill=SHELL, stroke=DETAIL) for i, g in enumerate(upper + lower)]
-    ear = Part("ear", blob([(900, 330, 1), (850, 250), (770, 230, 1), (790, 330), (872, 408, 1)]), fill=OCHRE_L, stroke=OUTLINE)
-    face = [(line((1040, 306), (1070, 296), (1098, 304), smooth=True), OUTLINE, INK)]
-    nose = Part("nose", ellipse(1330, 176, 28, 24, 20), fill=INK, stroke=0)
+    teeth = [Part(f"tooth{i}", g, fill=SHELL, stroke=DETAIL) for i, g in enumerate([up(g) for g in upper] + [jaw_turn(g) for g in lower])]
+    ear = Part("ear", up(blob([(900, 330, 1), (850, 250), (770, 230, 1), (790, 330), (872, 408, 1)])), fill=OCHRE_L, stroke=OUTLINE)
+    face = [(up(ellipse(1070, 302, 11, 15)), 0, INK)] if awake else [(up(line((1040, 306), (1070, 296), (1098, 304), smooth=True)), OUTLINE, INK)]
+    nose = Part("nose", up(ellipse(1330, 176, 28, 24, 20)), fill=INK, stroke=0)
     ground = Part("ground", rect(-20, 930, W + 40, H), fill=OCHRE_L, stroke=OUTLINE)
-    return [ground, tail] + legs[:1] + [Part("body", body, fill=OCHRE, details=haunch), Part("chest", chest.intersection(body.buffer(-7)), fill=SHELL, stroke=0)] + legs[1:] + [hind, Part("jaw", jaw, fill=OCHRE, stroke=OUTLINE), Part("skull", skull, fill=OCHRE, stroke=OUTLINE, details=face),
-            Part("maw", maw, fill=INK, stroke=0), Part("tongue", tongue, fill=LIP, stroke=DETAIL)] + teeth + [nose, ear]
+    inside = [Part("maw", maw, fill=INK, stroke=0), Part("tongue", jaw_turn(tongue), fill=LIP, stroke=DETAIL)] + teeth if gape > .3 else []
+    return [ground, tail] + legs[:1] + [Part("body", body, fill=OCHRE, details=haunch), Part("chest", chest.intersection(body.buffer(-7)), fill=SHELL, stroke=0)] + legs[1:] + [hind, Part("jaw", jaw_turn(jaw), fill=OCHRE, stroke=OUTLINE), Part("skull", up(skull), fill=OCHRE, stroke=OUTLINE, details=face)] + inside + [nose, ear]
 
 
 # ---------- 7: canines ----------
@@ -223,7 +226,7 @@ def hanoi_street():
 
 # ---------- 22: dusk ----------
 
-def dusk():
+def dusk(rx=0, ry=0):
     ridge = lambda pts, f, pid: Part(pid, blob([(-40, 1100, 1)] + pts + [(1960, 1100, 1)]), fill=f, stroke=0)
     ps = [Part("sky", rect(-10, -10, W + 20, H + 20), fill=INDIGO_L, stroke=0), ridge([(-40, 420, 1), (240, 300), (520, 450), (860, 280), (1200, 470), (1540, 330), (1960, 460, 1)], INDIGO, "hills")]
     ps.append(Part("ground", rect(-20, 860, W + 40, H), fill=OCHRE_L, stroke=OUTLINE))
@@ -234,7 +237,7 @@ def dusk():
     lean = lambda g: affinity.rotate(g, 13, origin=(0, -20))
     body = blob([(-6, -164, 1), (-46, -158), (-66, -116), (-62, -50), (-50, 0, 1), (44, 0, 1), (46, -70), (38, -140), (26, -164, 1)])
     skirt = blob([(-52, -36, 1), (34, -46), (110, -44), (128, -20), (122, 92, 1), (70, 92, 1), (58, 20), (-52, 6, 1)])
-    arm = unary_union([limb([(4, -130), (60, -86), (92, -104)], 34, 26), limb([(92, -104), (92, -130), (80, -152)], 26, 20), ellipse(78, -155, 15, 13), limb([(74, -159), (58, -170)], 12, 9)])
+    arm = unary_union([limb([(4, -130), (60, -86), (92, -104)], 34, 26), limb([(92, -104), (92 + rx / 2, -130 + ry / 2), (80 + rx, -152 + ry)], 26, 20), ellipse(78 + rx, -155 + ry, 15, 13), limb([(74 + rx, -159 + ry), (58 + rx, -170 + ry)], 12, 9)])
     far = limb([(40, -120), (86, -76), (116, -56)], 28, 20)
     figure = unary_union([lean(unary_union([up(skull), up(hair), up(bun), body, arm, rect(0, -176, 28, 24)])), skirt, rect(-50, -30, 80, 40), ellipse(118, 88, 32, 9), far]).buffer(3).buffer(-3)
     marks = [(lean(line((2, -114), (56, -74), (80, -94), smooth=True)), DETAIL, PAPER), (lean(up(line((36, -376), (6, -368), (-18, -346), (-26, -322), smooth=True))), DETAIL, PAPER), (lean(up(line((-70, -334), (-58, -342), (-44, -336), smooth=True))), DETAIL, PAPER)]

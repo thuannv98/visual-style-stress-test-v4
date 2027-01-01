@@ -1,6 +1,6 @@
 """Joins the clips in order, lays the recorded narration under them, and writes two review copies.
 
-    python3 scripts/build_draft.py <recording folder> <output folder> <draft number>
+    python3 scripts/build_draft.py <recording folder> <output folder> <draft number> [frames file] [clip name stem]
 
 The recording folder holds timing.json, voice-track.wav and voice-track.srt. A clip whose length
 differs from data/timed/frames.json (written by scripts/retime.py) stops the build.
@@ -34,13 +34,13 @@ def ass(events, height):
                       "[Events]", "Format: Layer,Start,End,Style,Text"] + [f"Dialogue: 0,{stamp(a)},{stamp(b)},{s},{t}" for a, b, s, t in events])
 
 
-def main(rec, out, number):
+def main(rec, out, number, plan_file="data/timed/frames.json", stem="beat"):
     rec, out = Path(rec), Path(out)
     out.mkdir(parents=True, exist_ok=True)
-    plan = json.loads(Path("data/timed/frames.json").read_text())
+    plan = json.loads(Path(plan_file).read_text())
     at, clips, tags = 0, [], []
     for n, want in ((int(k), v) for k, v in plan["frames"].items()):
-        f = Path(f"out/beat{VERSION.get(n, f'{n:02d}')}.mp4").resolve()
+        f = Path(f"out/{stem}{VERSION.get(n, f'{n:02d}') if stem == 'beat' else f'{n:02d}'}.mp4").resolve()
         frames = int(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "stream=nb_frames", "-of", "csv=p=0", f]).decode().strip(",\n "))
         assert frames == want, f"beat {n}: {frames} frames, the narration needs {want}"
         clips.append(f)
@@ -65,4 +65,4 @@ def main(rec, out, number):
 
 
 if __name__ == "__main__":
-    main(*sys.argv[1:4])
+    main(*sys.argv[1:6])

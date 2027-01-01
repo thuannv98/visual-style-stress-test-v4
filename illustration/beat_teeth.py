@@ -153,8 +153,8 @@ def custard_apple(cx, cy, r):
     return [stalk, whole, half, flesh] + seeds
 
 
-def matching_shine():
-    n, beads, thread = 9, [], []
+def matching_shine(n=9):
+    beads, thread = [], []
     for i in range(n):
         u = (i - (n - 1) / 2) / ((n - 1) / 2)
         thread.append((500 + u * 350, 330 - 120 * u * u))

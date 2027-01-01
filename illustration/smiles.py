@@ -57,18 +57,21 @@ def mouth(teeth=None, prefix="mouth", drop=0, small=False, lip=LIP):
 FACE = blob([(-163, -70), (-166, 30), (-140, 124), (-78, 200), (0, 226), (78, 200), (140, 124), (166, 30), (163, -70), (110, -160), (0, -190), (-110, -160)])
 
 
-def eyes(kind="open"):
+def eyes(kind="open", look=0):
     if kind == "open":
-        return [(ellipse(s * 72, 2, 10, 17), 0, INK) for s in (-1, 1)]
+        return [(ellipse(s * 72 + look, 2, 10, 17), 0, INK) for s in (-1, 1)]
+    if kind == "shut":  # a blink
+        return [(arc(s * 72, 8, 50, 7), "eye", INK) for s in (-1, 1)]
     return [(arc(s * 72, 0, 62, 15 if kind == "down" else -15), "eye", INK) for s in (-1, 1)]
 
 
-def head(teeth, wrap=INDIGO, eye="open", smile=.8, small=False, drop=0, tail=False, kerchief=False, older=False, lip=LIP, style="wrap", hair_colour=INK):
+def head(teeth, wrap=INDIGO, eye="open", smile=.8, small=False, drop=0, tail=False, kerchief=False, older=False, lip=LIP, style="wrap", hair_colour=INK, gape=1.0, look=0):
     """Front view. The wrap is a cloth tube with the hair inside, wound once round the crown (khan van).
     kerchief: a stiff black square folded to a triangle and tied at the nape (khan mo qua).
+    gape: how far a smile is open, 0 to 1. look: the eyes' sideways glance, in head units.
     style: "wrap", "bob" (a child, or short hair with a fringe), "bun" (side parting, low bun), "short" (a man's cropped hair)."""
     fine = DETAIL if small else OUTLINE
-    marks = [(g, fine if w == "eye" else w, c) for g, w, c in eyes(eye)]
+    marks = [(g, fine if w == "eye" else w, c) for g, w, c in eyes(eye, look)]
     marks.append((arc(0, 62, 28, 9), DETAIL, INK))
     if older:
         marks += [(arc(s * 118, 88, 1, 0).union(line((s * 112, 84), (s * 122, 106), (s * 118, 130), smooth=True)), DETAIL, INK) for s in (-1, 1)]
@@ -96,7 +99,7 @@ def head(teeth, wrap=INDIGO, eye="open", smile=.8, small=False, drop=0, tail=Fal
         shape = max(getattr(shape, "geoms", [shape]), key=lambda g: g.area)
         cut_hair = [Part("head_ears", ears, stroke=DETAIL), Part("head_face", FACE, stroke=OUTLINE, details=marks), Part("head_hair", shape, fill=hair_colour, stroke=DETAIL)]
         k = smile
-        return ([back] if back else []) + cut_hair + [p.moved(lambda g: affinity.translate(affinity.scale(g, k, k, origin=(0, 0)), 0, 128)) for p in mouth(teeth, drop=drop, small=small, lip=lip)]
+        return ([back] if back else []) + cut_hair + [p.moved(lambda g: affinity.translate(affinity.scale(affinity.scale(g, 1, gape, origin=(0, -30)), k, k, origin=(0, 0)), 0, 128)) for p in mouth(teeth, drop=drop, small=small, lip=lip)]
     ps = [Part("head_ears", ears, stroke=DETAIL), Part("head_face", FACE, stroke=OUTLINE, details=marks), hair]
     if kerchief:
         outer = blob([(0, -290, 1), (-60, -236), (-140, -192), (-206, -96), (-206, 30), (-168, 130), (-112, 206, 1), (112, 206, 1), (168, 130), (206, 30), (206, -96), (140, -192), (60, -236)])
@@ -115,7 +118,7 @@ def head(teeth, wrap=INDIGO, eye="open", smile=.8, small=False, drop=0, tail=Fal
         ps.append(Part("head_wrap", coil.difference(unary_union([ears, FACE.intersection(rect(-200, -40, 400, 300))])), fill=wrap, stroke=fine, details=turns))  # its ends pass behind the ears
         if tail:  # the free end of the hair, worn hanging at one side
             ps.insert(0, Part("head_tail", limb([(196, -20), (236, 40), (228, 104), (250, 160)], 34, 5), fill=INK, stroke=DETAIL))
-    ps += [p.moved(lambda g: affinity.translate(affinity.scale(g, smile, smile, origin=(0, 0)), 0, 128)) for p in mouth(teeth, drop=drop, small=small, lip=lip)]
+    ps += [p.moved(lambda g: affinity.translate(affinity.scale(affinity.scale(g, 1, gape, origin=(0, -30)), smile, smile, origin=(0, 0)), 0, 128)) for p in mouth(teeth, drop=drop, small=small, lip=lip)]
     return ps
 
 

@@ -23,6 +23,9 @@ export interface SceneLabel {
   focal?: boolean;
   /** Seconds the fade takes at either end. Left out: a 4-frame stamp. */
   fade?: number;
+  /** Appear or leave at once, for a cut. */
+  hardIn?: boolean;
+  hardOut?: boolean;
   /** Seconds. Left out: visible from the start, or until the end. */
   in?: number;
   out?: number;
@@ -34,6 +37,9 @@ export interface SceneLayer {
   in?: number;
   out?: number;
   fade?: number;
+  /** Appear or leave at once, for a cut. */
+  hardIn?: boolean;
+  hardOut?: boolean;
   /** Drawings shown one after another, 10 a second, from this second. The last one stays. */
   cels?: { order: string[]; start: number };
   /** Pixels drawn beyond the frame on every side, so a moving layer has no bare edge. */
@@ -44,11 +50,16 @@ export interface SceneLayer {
   drift?: { perSec: number; every: number; axis?: "y"; from?: number };
   /** Travel in a straight line between two offsets, starting and ending at these seconds. */
   slide?: { from: [number, number]; to: [number, number]; start: number; end: number; ease?: boolean };
+  /** Travel through keyed offsets: [second, x, y], eased between keys. */
+  path?: [number, number, number][];
   /** Uncover the layer from one x to another, as a line being drawn. */
   wipe?: { from: number; to: number; start: number; end: number };
   /** Show only this part of the frame: x, y, width, height. */
   clip?: [number, number, number, number];
 }
+
+/** With a list, each camera takes over at its `at` second, as a cut. */
+export interface SceneCamera { at?: number; in: number; out: number; from?: number; scale: number; focus: [number, number] }
 
 export interface SceneData {
   id: string;
@@ -60,7 +71,7 @@ export interface SceneData {
   /** A map shown for part of the scene, under the scene's own labels. `data` is filled in by Root from data/<file>.json. */
   map?: { file: string; in: number; out: number; behind?: boolean; data?: MapData };
   /** Slow push toward a point that stays where it is. Line widths do not grow. */
-  camera?: { in: number; out: number; from?: number; scale: number; focus: [number, number] };
+  camera?: SceneCamera | SceneCamera[];
   labels: SceneLabel[];
 }
 
@@ -79,12 +90,13 @@ export const IllustrationScene: React.FC<SceneProps> = ({ scene, tokens }) => {
   const { fps } = useVideoConfig();
   const sec = useCurrentFrame() / fps;
   // appears like a stamp over 4 frames; leaves the same way
-  const shown = (l: { in?: number; out?: number; fade?: number }) => {
+  const shown = (l: { in?: number; out?: number; fade?: number; hardIn?: boolean; hardOut?: boolean }) => {
     const rate = l.fade ? 1 / l.fade : 7.5;
-    return Math.min(l.in === undefined ? 1 : clamp((sec - l.in) * rate), l.out === undefined ? 1 : clamp((l.out - sec) * rate));
+    const on = (t: number, hard?: boolean) => (hard ? Number(t > -1e-6) : clamp(t * rate));
+    return Math.min(l.in === undefined ? 1 : on(sec - l.in, l.hardIn), l.out === undefined ? 1 : on(l.out - sec - (l.hardOut ? 1e-5 : 0), l.hardOut));
   };
   const { width: W, height: H } = useVideoConfig();
-  const cam = scene.camera;
+  const cam = Array.isArray(scene.camera) ? scene.camera.filter((c, i) => i === 0 || (c.at ?? 0) <= sec + 1e-6).slice(-1)[0] : scene.camera;
   const ease = (p: number) => (p < 0.5 ? 4 * p ** 3 : 1 - (2 - 2 * p) ** 3 / 2);
   const zoom = cam ? (cam.from ?? 1) + (cam.scale - (cam.from ?? 1)) * ease(clamp((sec - cam.in) / (cam.out - cam.in))) : 1;
   const [fx, fy] = cam?.focus ?? [0, 0];
@@ -101,6 +113,13 @@ export const IllustrationScene: React.FC<SceneProps> = ({ scene, tokens }) => {
       const k = clamp((t - start) / (end - start));
       const p = l.slide.ease ? ease(k) : k;
       return `translate(${((from[0] + (to[0] - from[0]) * p) * zoom).toFixed(1)}px, ${((from[1] + (to[1] - from[1]) * p) * zoom).toFixed(1)}px)`;
+    }
+    if (l.path) {
+      const k = l.path;
+      const i = Math.max(0, k.findIndex((_, j) => j === k.length - 1 || k[j + 1][0] > t));
+      const [a, b] = [k[i], k[Math.min(i + 1, k.length - 1)]];
+      const p = b[0] > a[0] ? ease(clamp((t - a[0]) / (b[0] - a[0]))) : 0;
+      return `translate(${((a[1] + (b[1] - a[1]) * p) * zoom).toFixed(1)}px, ${((a[2] + (b[2] - a[2]) * p) * zoom).toFixed(1)}px)`;
     }
     if (l.bob) {
       const at = (phase: number) => Math.sin((2 * Math.PI * t) / l.bob!.period + phase);
@@ -125,12 +144,12 @@ export const IllustrationScene: React.FC<SceneProps> = ({ scene, tokens }) => {
         const cel = l.cels && Math.floor((sec - l.cels.start) * 10 + 1e-6);
         const src = l.cels ? l.cels.order[Math.max(0, Math.min(l.cels.order.length - 1, cel!))] : l.svg;
         // the edge strips below would travel with a moving layer, so only still layers get them
-        const still = !l.bob && !l.drift && !l.slide;
+        const still = !l.bob && !l.drift && !l.slide && !l.path && !l.pad;
         const art = place(l.pad);
         const edge = l.wipe && l.wipe.from + (l.wipe.to - l.wipe.from) * clamp((sec - l.wipe.start) / (l.wipe.end - l.wipe.start));
         const [cx, cy, cw, ch] = l.wipe ? [Math.min(l.wipe.from, edge!), 0, Math.abs(edge! - l.wipe.from), H] : l.clip ?? [0, 0, W, H];
         return (
-          <div key={l.svg + (l.in ?? "")} style={{ ...layer, opacity, clipPath: (l.clip || l.wipe) && `inset(${cy}px ${W - cx - cw}px ${H - cy - ch}px ${cx}px)` }}>
+          <div key={l.svg + (l.in ?? "") + (l.out ?? "")} style={{ ...layer, opacity, clipPath: (l.clip || l.wipe) && `inset(${cy}px ${W - cx - cw}px ${H - cy - ch}px ${cx}px)` }}>
           <div style={{ ...layer, transform: move(l) }}>
             {/* The shifted colour block would leave a bare 4 px strip at the left and top edges. */}
             {still &&

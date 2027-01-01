@@ -18,6 +18,8 @@ const videos = [["Frame1", "frame1_austronesia"], ["Beat02", "beat02"], ["Beat11
   ["Beat07", "beat07"], ["Beat08", "beat08"], ["Beat20", "beat20"], ["Beat21", "beat21"], ["Beat22", "beat22"], ["Beat23", "beat23"], ["Beat26", "beat26"],
   ["Beat04", "beat04"], ["Beat06", "beat06"], ["Beat09", "beat09"], ["Beat10", "beat10"], ["Beat18", "beat18"], ["Beat19", "beat19"], ["Beat24", "beat24"], ["Beat25", "beat25"], ["Beat27", "beat27"],
   ["Beat01", "beat01"], ["Beat03", "beat03"], ["Beat05", "beat05"], ["Beat12", "beat12"], ["Beat13", "beat13"], ["Beat14", "beat14"], ["Beat15", "beat15"]];
+// the tooth-blackening scenes, moving
+for (let i = 1; i <= 24; i++) videos.push([`Anim${String(i).padStart(2, "0")}`, `anim${String(i).padStart(2, "0")}`]);
 const only = process.argv.slice(2);
 const wanted = ([id]) => !only.length || only.includes(id);
 for (const [id, frame, name] of stills.filter(wanted)) {

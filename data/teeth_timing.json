@@ -1,0 +1,650 @@
+{
+ "duration": 368.54,
+ "takes": {
+  "1": "p1",
+  "2": "p2",
+  "3": "p3",
+  "4": "p4"
+ },
+ "note": "Sentence times come from pauses, not speech recognition. Estimated accuracy about 0.1 s.",
+ "beats": [
+  {
+   "beat": 1,
+   "sentences": [
+    {
+     "text": "Here are two smiles.",
+     "start": 0.5,
+     "end": 1.69
+    },
+    {
+     "text": "One has white teeth.",
+     "start": 2.17,
+     "end": 3.19
+    },
+    {
+     "text": "One has black.",
+     "start": 3.53,
+     "end": 4.34
+    },
+    {
+     "text": "Which one is beautiful?",
+     "start": 4.92,
+     "end": 6.05
+    }
+   ],
+   "scene_start": 0,
+   "scene_end": 6.55
+  },
+  {
+   "beat": 2,
+   "sentences": [
+    {
+     "text": "In much of Vietnam, around nineteen hundred, many people would have picked the black one.",
+     "start": 7.05,
+     "end": 11.64
+    },
+    {
+     "text": "The colour was deliberate, and it took days of work.",
+     "start": 12.2,
+     "end": 15.19
+    },
+    {
+     "text": "So why were black teeth more beautiful than white ones?",
+     "start": 15.85,
+     "end": 18.84
+    },
+    {
+     "text": "Part of the answer is about growing up.",
+     "start": 19.57,
+     "end": 21.26
+    },
+    {
+     "text": "Part is about what people saw in white teeth.",
+     "start": 21.91,
+     "end": 24.08
+    }
+   ],
+   "scene_start": 6.55,
+   "scene_end": 24.88
+  },
+  {
+   "beat": 3,
+   "sentences": [
+    {
+     "text": "In an old Vietnamese folk verse, the singer counts ten things to love about a girl.",
+     "start": 25.68,
+     "end": 30.39
+    },
+    {
+     "text": "Number four is her teeth, so glossy that beads of jet cannot compare.",
+     "start": 31.01,
+     "end": 36.17
+    },
+    {
+     "text": "Another verse sees the shine of custard apple seeds.",
+     "start": 36.91,
+     "end": 39.78
+    }
+   ],
+   "scene_start": 24.88,
+   "scene_end": 40.28
+  },
+  {
+   "beat": 4,
+   "sentences": [
+    {
+     "text": "Men had black teeth too.",
+     "start": 40.78,
+     "end": 42.2
+    },
+    {
+     "text": "By one Hanoi writer's account, a French doctor in the First World War examined over fourteen hundred rural Vietnamese men, who had been made to go and work in France.",
+     "start": 42.77,
+     "end": 52.03
+    },
+    {
+     "text": "About seven in ten had black teeth.",
+     "start": 52.6,
+     "end": 54.69
+    }
+   ],
+   "scene_start": 40.28,
+   "scene_end": 55.49
+  },
+  {
+   "beat": 5,
+   "sentences": [
+    {
+     "text": "So what was wrong with white teeth?",
+     "start": 56.29,
+     "end": 58.06
+    },
+    {
+     "text": "In one northern community, older women told an anthropologist about an old belief, that only evil spirits had long white teeth.",
+     "start": 58.82,
+     "end": 66.46
+    }
+   ],
+   "scene_start": 55.49,
+   "scene_end": 66.96
+  },
+  {
+   "beat": 6,
+   "sentences": [
+    {
+     "text": "White teeth could also bring animals to mind.",
+     "start": 67.46,
+     "end": 69.64
+    },
+    {
+     "text": "One old Vietnamese insult was to say someone had teeth as white as a dog's.",
+     "start": 70.26,
+     "end": 74.5
+    }
+   ],
+   "scene_start": 66.96,
+   "scene_end": 75.0
+  },
+  {
+   "beat": 7,
+   "sentences": [
+    {
+     "text": "One researcher sees a wider pattern across Southeast Asia.",
+     "start": 75.5,
+     "end": 78.62
+    },
+    {
+     "text": "Visible canines, the pointed teeth, were linked with animals.",
+     "start": 79.22,
+     "end": 82.9
+    },
+    {
+     "text": "Covering them helped to mark a person as a full member of human society.",
+     "start": 83.46,
+     "end": 87.28
+    }
+   ],
+   "scene_start": 75.0,
+   "scene_end": 88.08
+  },
+  {
+   "beat": 8,
+   "sentences": [
+    {
+     "text": "So how did teeth get so black?",
+     "start": 88.88,
+     "end": 91.03
+    },
+    {
+     "text": "You might guess betel leaf, chewed with areca nut across the region.",
+     "start": 91.71,
+     "end": 95.11
+    },
+    {
+     "text": "That does stain teeth, but the stain is usually brownish and uneven.",
+     "start": 95.72,
+     "end": 99.85
+    },
+    {
+     "text": "A shiny black took work.",
+     "start": 100.38,
+     "end": 102.19
+    }
+   ],
+   "scene_start": 88.08,
+   "scene_end": 102.69
+  },
+  {
+   "beat": 9,
+   "sentences": [
+    {
+     "text": "Picture a girl in a northern village.",
+     "start": 103.19,
+     "end": 104.95
+    },
+    {
+     "text": "We made her up, and pieced her steps together from written accounts.",
+     "start": 105.41,
+     "end": 108.51
+    },
+    {
+     "text": "She is in her teens, and it is her turn.",
+     "start": 109.09,
+     "end": 111.39
+    }
+   ],
+   "scene_start": 102.69,
+   "scene_end": 111.89
+  },
+  {
+   "beat": 10,
+   "sentences": [
+    {
+     "text": "For several days, she scrubs her teeth with the dry husk of an areca nut.",
+     "start": 112.39,
+     "end": 116.34
+    },
+    {
+     "text": "Then comes a sour rinse, of lemon or vinegar.",
+     "start": 116.96,
+     "end": 119.76
+    },
+    {
+     "text": "The acid roughens each tooth, so the dye can hold on.",
+     "start": 120.35,
+     "end": 123.64
+    }
+   ],
+   "scene_start": 111.89,
+   "scene_end": 124.14
+  },
+  {
+   "beat": 11,
+   "sentences": [
+    {
+     "text": "At night, the colour goes on.",
+     "start": 124.64,
+     "end": 126.32
+    },
+    {
+     "text": "Red comes first.",
+     "start": 126.86,
+     "end": 127.92
+    },
+    {
+     "text": "A resin made by tiny insects is mixed with something sour, spread on a strip of leaf, and pressed against her teeth.",
+     "start": 128.39,
+     "end": 134.92
+    },
+    {
+     "text": "She does it again, night after night.",
+     "start": 135.52,
+     "end": 137.6
+    }
+   ],
+   "scene_start": 124.14,
+   "scene_end": 138.1
+  },
+  {
+   "beat": 12,
+   "sentences": [
+    {
+     "text": "Then the black.",
+     "start": 138.6,
+     "end": 139.74
+    },
+    {
+     "text": "When iron salts meet tannins, the bitter plant stuff found in gall nuts, the mix turns deep black.",
+     "start": 140.33,
+     "end": 146.33
+    },
+    {
+     "text": "The same kind of reaction makes iron gall ink.",
+     "start": 146.92,
+     "end": 149.21
+    },
+    {
+     "text": "In a way, she is inking her teeth.",
+     "start": 149.79,
+     "end": 151.77
+    }
+   ],
+   "scene_start": 138.1,
+   "scene_end": 152.27
+  },
+  {
+   "beat": 13,
+   "sentences": [
+    {
+     "text": "It is not comfortable.",
+     "start": 152.77,
+     "end": 153.9
+    },
+    {
+     "text": "Her lips and gums may swell.",
+     "start": 154.35,
+     "end": 156.04
+    },
+    {
+     "text": "Anything hot or hard could spoil the colour.",
+     "start": 156.44,
+     "end": 158.81
+    },
+    {
+     "text": "So she lives on soft food, like rice porridge, and chews as little as she can.",
+     "start": 159.34,
+     "end": 163.91
+    }
+   ],
+   "scene_start": 152.27,
+   "scene_end": 164.41
+  },
+  {
+   "beat": 14,
+   "sentences": [
+    {
+     "text": "Last, a dark oil from heated coconut shell adds the shine.",
+     "start": 164.91,
+     "end": 168.68
+    },
+    {
+     "text": "At its most elaborate, the whole process took about twenty days.",
+     "start": 169.25,
+     "end": 172.9
+    },
+    {
+     "text": "Now, she can smile.",
+     "start": 173.43,
+     "end": 174.99
+    }
+   ],
+   "scene_start": 164.41,
+   "scene_end": 175.79
+  },
+  {
+   "beat": 15,
+   "sentences": [
+    {
+     "text": "And that smile carries a message.",
+     "start": 176.59,
+     "end": 178.57
+    },
+    {
+     "text": "Children had white teeth.",
+     "start": 179.23,
+     "end": 180.61
+    },
+    {
+     "text": "Blackening usually came in the teens, as a step towards marriage.",
+     "start": 181.27,
+     "end": 184.74
+    },
+    {
+     "text": "So on an adult, white teeth could look wrong.",
+     "start": 185.27,
+     "end": 188.3
+    },
+    {
+     "text": "A black smile said, I have grown up.",
+     "start": 188.86,
+     "end": 191.34
+    }
+   ],
+   "scene_start": 175.79,
+   "scene_end": 191.84
+  },
+  {
+   "beat": 16,
+   "sentences": [
+    {
+     "text": "It could also say, this is who we are.",
+     "start": 192.34,
+     "end": 194.69
+    },
+    {
+     "text": "In the late seventeen eighties, the emperor Quang Trung marched against a Qing army from China.",
+     "start": 195.46,
+     "end": 200.65
+    },
+    {
+     "text": "He is said to have told his soldiers to fight so they could keep their hair long, and their teeth black.",
+     "start": 201.27,
+     "end": 206.23
+    }
+   ],
+   "scene_start": 191.84,
+   "scene_end": 206.73
+  },
+  {
+   "beat": 17,
+   "sentences": [
+    {
+     "text": "There was a practical belief too, that blackening protected the teeth.",
+     "start": 207.23,
+     "end": 210.81
+    },
+    {
+     "text": "Did it?",
+     "start": 211.5,
+     "end": 211.79
+    },
+    {
+     "text": "In nineteen seventy-seven, a study of hundreds of blackened teeth from Vietnam reported no decay.",
+     "start": 212.57,
+     "end": 218.43
+    },
+    {
+     "text": "But those teeth had been pulled out because of gum disease, so they may not be typical.",
+     "start": 219.07,
+     "end": 223.22
+    },
+    {
+     "text": "Later, lab tests on a soot used by Kammu people, in Laos and Vietnam, gave mixed results.",
+     "start": 223.92,
+     "end": 229.94
+    },
+    {
+     "text": "We found no study that settles it.",
+     "start": 230.49,
+     "end": 232.17
+    }
+   ],
+   "scene_start": 206.73,
+   "scene_end": 232.97
+  },
+  {
+   "beat": 18,
+   "sentences": [
+    {
+     "text": "How old is the custom?",
+     "start": 233.77,
+     "end": 235.02
+    },
+    {
+     "text": "At Động Xá, in northern Vietnam, researchers tested three teeth, from three burials.",
+     "start": 235.68,
+     "end": 241.77
+    },
+    {
+     "text": "Two were about two thousand years old.",
+     "start": 242.37,
+     "end": 244.32
+    },
+    {
+     "text": "The third was about four hundred.",
+     "start": 244.79,
+     "end": 246.35
+    },
+    {
+     "text": "The study reports iron and sulphur, the likely mark of an iron dye.",
+     "start": 247.02,
+     "end": 250.98
+    },
+    {
+     "text": "But three teeth cannot tell us whether the custom ever stopped, or what it meant to the people who wore it.",
+     "start": 251.63,
+     "end": 257.0
+    }
+   ],
+   "scene_start": 232.97,
+   "scene_end": 257.8
+  },
+  {
+   "beat": 19,
+   "sentences": [
+    {
+     "text": "So far, we have mostly followed the Viet, the largest group in Vietnam.",
+     "start": 258.6,
+     "end": 262.68
+    },
+    {
+     "text": "Others had their own ways.",
+     "start": 263.26,
+     "end": 264.47
+    },
+    {
+     "text": "The Cham, in central Vietnam, are reported not to have blackened their teeth.",
+     "start": 265.01,
+     "end": 269.01
+    },
+    {
+     "text": "In the northern mountains, some Lao women use soot from burnt wood.",
+     "start": 269.7,
+     "end": 273.25
+    },
+    {
+     "text": "And in Japan, many married women once used iron, vinegar and plant powder.",
+     "start": 273.74,
+     "end": 278.39
+    }
+   ],
+   "scene_start": 257.8,
+   "scene_end": 279.19
+  },
+  {
+   "beat": 20,
+   "sentences": [
+    {
+     "text": "Then, in Hanoi, the meaning began to flip.",
+     "start": 279.99,
+     "end": 283.09
+    },
+    {
+     "text": "One writer remembered that in the nineteen twenties, most girls there still had black teeth.",
+     "start": 284.0,
+     "end": 289.28
+    },
+    {
+     "text": "In nineteen thirty-three, a newspaper described the modern Hanoi girl.",
+     "start": 290.15,
+     "end": 294.49
+    },
+    {
+     "text": "White trousers.",
+     "start": 295.21,
+     "end": 296.24
+    },
+    {
+     "text": "High heels.",
+     "start": 296.47,
+     "end": 297.43
+    },
+    {
+     "text": "White teeth.",
+     "start": 297.72,
+     "end": 298.32
+    }
+   ],
+   "scene_start": 279.19,
+   "scene_end": 298.82
+  },
+  {
+   "beat": 21,
+   "sentences": [
+    {
+     "text": "Many people had not thought white teeth respectable at first.",
+     "start": 299.32,
+     "end": 302.71
+    },
+    {
+     "text": "But this was a time of French rule, new schools, and Vietnamese reformers arguing over what modern should look like.",
+     "start": 303.42,
+     "end": 310.8
+    },
+    {
+     "text": "Through the thirties and forties, in the towns, more young women chose white, and black teeth came to look old-fashioned.",
+     "start": 311.57,
+     "end": 318.7
+    }
+   ],
+   "scene_start": 298.82,
+   "scene_end": 319.5
+  },
+  {
+   "beat": 22,
+   "sentences": [
+    {
+     "text": "But the custom did not vanish.",
+     "start": 320.3,
+     "end": 322.11
+    },
+    {
+     "text": "In twenty twenty, in the mountains of Lai Châu, an artisan from the Lự community spoke to a newspaper.",
+     "start": 322.86,
+     "end": 328.76
+    },
+    {
+     "text": "She had blackened her teeth since she was fourteen.",
+     "start": 329.43,
+     "end": 332.18
+    },
+    {
+     "text": "It took about an hour, every evening.",
+     "start": 332.82,
+     "end": 334.93
+    },
+    {
+     "text": "She hoped the custom would not be lost.",
+     "start": 335.55,
+     "end": 337.8
+    }
+   ],
+   "scene_start": 319.5,
+   "scene_end": 338.6
+  },
+  {
+   "beat": 23,
+   "sentences": [
+    {
+     "text": "So, look at the two smiles again.",
+     "start": 339.4,
+     "end": 341.48
+    },
+    {
+     "text": "Black teeth were beautiful because of what people saw in them.",
+     "start": 342.24,
+     "end": 345.57
+    },
+    {
+     "text": "Someone grown up.",
+     "start": 346.16,
+     "end": 347.06
+    },
+    {
+     "text": "Someone who belonged.",
+     "start": 347.62,
+     "end": 348.76
+    },
+    {
+     "text": "White teeth could bring to mind a child, a spirit or a dog.",
+     "start": 349.59,
+     "end": 353.65
+    },
+    {
+     "text": "Later, in the towns, they came to look modern.",
+     "start": 354.41,
+     "end": 357.37
+    }
+   ],
+   "scene_start": 338.6,
+   "scene_end": 357.87
+  },
+  {
+   "beat": 24,
+   "sentences": [
+    {
+     "text": "Now think of what you do to your own face, hair or teeth, just to look right.",
+     "start": 358.37,
+     "end": 363.11
+    },
+    {
+     "text": "Which part will need explaining, a hundred years from now?",
+     "start": 363.98,
+     "end": 366.89
+    }
+   ],
+   "scene_start": 357.87,
+   "scene_end": 368.54
+  }
+ ]
+}
