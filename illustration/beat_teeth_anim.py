@@ -231,7 +231,7 @@ def b02(b):
 
 def b03(b):
     ps = A.matching_shine(10)
-    b.still("cord", pick(ps, "cord"), wipe={"from": 90, "to": 915, "start": -1, "end": .5})
+    b.still("cord", pick(ps, "cord"), wipe={"from": 90, "to": 1800, "start": -1, "end": .5})
     t0, t1 = .7, b.z(1)
     beads = pick(ps, "bead")
     for i, p in enumerate(beads):
@@ -254,7 +254,9 @@ def b03(b):
     glint(b, "gs", [(610, 655), (705, 795), (1400, 500), (1510, 515)], b.w(3, "apple"), 36)
     b.label("jet", b.w(2, "jet") - .3)
     b.label("na", b.w(3, "custard"))
-    b.push(1.05, (960, 560))
+    # the string of beads fills the frame, then the view pulls back to make room for the mouth
+    b.push(1.0, (-11, -30), n4 + .25, m + .15, 1.9)
+    b.push(1.05, (960, 560), m + .6, None, 1.0, m + .6)
     b.ev("bead lands", *[t0 + (t1 - t0) * i / 9.5 for i in range(10)])
     b.ev("black smile opens", m)
     b.ev("fruit appears", b.a(3))
@@ -351,7 +353,7 @@ def b08(b):
     ps = A.betel_or_dye()
     leaf, nut = pick(ps, "betel"), pick(ps, "areca")
     b.still("leaf", leaf, pad=200, path=[[b.w(2, "betel") - .5, -700, 60], [b.w(2, "betel") + .2, 0, 0]])
-    b.still("nut", nut, pad=200, path=[[b.w(2, "areca") - .5, 0, 800], [b.w(2, "areca") + .2, 0, 0]])
+    b.still("nut", nut, pad=200, path=[[b.w(2, "areca") - .5, 0, 800], [b.w(2, "areca") + .2, 0, 0], [b.w(2, "across"), 0, 0], [b.w(2, "across") + .4, -45, -14], [b.w(2, "across") + .9, 0, 0]])
     gum, y = pick(ps, "gum"), 500
     x1, x2 = 1276, 1548
     full = pick(ps, "tooth_betel")[0]
@@ -379,7 +381,9 @@ def b08(b):
     glint(b, "gl", [(1500, 420), (1590, 560)], d1 + .1, 44)
     b.label("betel", s1)
     b.label("dye", d0)
-    b.push(1.0, (2703, 366), b.a(2) - .7, b.a(2) + .1, 1.35)
+    glint(b, "g0", [(1590, 420), (1500, 560)], .35, 44)
+    b.push(1.35, (2703, 366), 0, b.a(2) - .75, 1.42)
+    b.push(1.0, (2703, 366), b.a(2) - .7, b.a(2) + .1, 1.35, b.a(2) - .7)
     b.ev("leaf lands", b.w(2, "betel") + .2)
     b.ev("nut lands", b.w(2, "areca") + .2)
     b.ev("stain starts", s0)
@@ -441,9 +445,8 @@ def b10(b):
         g = big.difference(unary_union([ellipse(x, y, r, r) for x, y, r in pits[::1][:len(pits) * rough // 5]])) if rough else big
         safe = g.buffer(-16)
         marks = [(ellipse(x, y, r, r * .8).intersection(safe), 0, INK_L) for i, (x, y, r) in enumerate(inner) if i * 7 % 5 < rough]
-        drops = [(g, 0, INK)] if dye == 5 else [(ellipse(x, y, r + 11 * dye, r + 10 * dye), 0, INK) for x, y, r in inner] if dye else []
-        edge = [Part(f"e{i}", ellipse(x, y, r + 2, r + 2), fill=INK, stroke=0) for i, (x, y, r) in enumerate(pits if 2 < dye < 5 else [])]
-        return [Part("sheet", rect(-10, -10, W + 20, H + 20), fill=OCHRE_L, stroke=0), Part("tooth", max(getattr(g, "geoms", [g]), key=lambda q: q.area), fill=SHELL, stroke=OUTLINE, details=marks + drops)] + edge + [gum]
+        drops = ([(g, 0, LIP)] if dye == 5 else [(ellipse(x, y, r + 13 * dye, r + 12 * dye), 0, LIP) for x, y, r in inner] if dye else []) + ([(ellipse(x, y, r + 2.2 * dye, r + 2 * dye).intersection(safe), 0, RED) for x, y, r in inner] if dye else [])
+        return [Part("sheet", rect(-10, -10, W + 20, H + 20), fill=OCHRE_L, stroke=0), Part("tooth", max(getattr(g, "geoms", [g]), key=lambda q: q.area), fill=SHELL, stroke=OUTLINE, details=marks + drops), gum]
     lvl = lambda t, a, z: 0 if t < a else min(5, int((t - a) / (z - a) * 5) + 1)
     b.cels("close", lambda t: (lvl(t, r0, r1 + .4), lvl(t, h0, b.z(3))), close, cut)
     b.ev("husk stroke ends", *[q[0] for q in path[1:-1]])
@@ -649,6 +652,7 @@ def b17(b):
     big = lambda s: place(B.pulled_tooth(0, 0, "big", s[0]), 960, 520, 4.4 * s[1])
     b.cels("big", lambda t: (0, 1), big, 0, tray)
     glint(b, "ga", [(830, 380), (1060, 420)], b.w(1, "protected"), 50)
+    glint(b, "g0", [(1060, 420), (830, 380)], .6, 50)
     # little spots that come near and turn away
     def specks(v):
         out = []
@@ -665,7 +669,15 @@ def b17(b):
     b.still("tray", pick(ps, "tray"), **{"in": tray, "out": lab})
     c0, c1 = b.a(3) + .6, b.w(3, "reported")
     for c in range(12):
-        b.still(f"col{c:02d}", [p for p in ps if p.id.startswith(tuple(f"t{r}_{c}_" for r in range(4)))], **{"in": round(c0 + (c1 - c0) * c / 11, 2), "out": lab})
+        def column(k, c=c):
+            out = []
+            for r in range(4):
+                tooth = [p for p in ps if p.id.startswith(f"t{r}_{c}_")]
+                x0, y0, x1, y1 = unary_union([p.shape for p in tooth]).bounds
+                out += [p.moved(lambda g: affinity.rotate(g, 9 * k, origin=((x0 + x1) / 2, (y0 + y1) / 2))) for p in tooth]
+            return out
+        w0 = b.w(4, "pulled") + .5 + .2 * c
+        b.cels(f"col{c:02d}", lambda t, w0=w0: (1, 1, 0, -1, -1, 0)[int((t - w0) * 10) % 6] if w0 <= t < w0 + .9 else 0, column, round(c0 + (c1 - c0) * c / 11, 2), lab)
     def sweep(t):
         return max(0, min(11, int((t - b.w(3, "no decay")) / .09)))
     b.cels("sweep", sweep, lambda c: [Part(f"g{r}", sparkle(282 + 122 * c, 270 + 138 * r, 26).shape, fill=SHELL, stroke=DETAIL) for r in range(4)], b.w(3, "no decay"), b.w(3, "no decay") + 1.1)
@@ -702,6 +714,7 @@ def b17(b):
     b.ev("cut to tray", tray)
     b.ev("column of teeth lands", *[c0 + (c1 - c0) * c / 11 for c in range(12)])
     b.ev("note lands", n + .8)
+    b.ev("teeth start to rock", b.w(4, "pulled") + .5)
     b.ev("cut to lab plates", lab)
     b.ev("soot placed", soot)
 
@@ -793,18 +806,18 @@ def b20(b):
     b.cels("left", lambda t: (grin(t, black), "shut" if blink(t, .8) else "open", 9 if t > b.a(4) else 0), lambda s: place(standing(head(BLACK if s[0] else None, wrap=INK, small=True, smile=.86, gape=s[0] or 1, eye=s[1], look=s[2]), INK_L, INK, prefix="a_"), 640, 1010, 1.9), b.a(1) + .2)
     tr, he, te = b.a(4), b.a(5), b.a(6)
     def modern(s):
-        stage, g, eye, hop = s
+        g, eye, hop = s
         ps = standing(head(WHITE if g else None, style="bun", small=True, smile=.86, gape=g or 1, eye=eye), INDIGO, SHELL, trousers=True, heels=True, prefix="b_")
-        for p in ps:  # not yet printed: flat grey
-            if p.id.startswith("b_leg") and stage < 1 or p.id.startswith(("b_foot", "b_shoe")) and stage < 2:
-                p.fill, p.color = INK_L, INK_L
         return place(ps, 1280, 1010 - 8 * hop, 1.9)
-    b.cels("right", lambda t: ((t >= tr) + (t >= he), grin(t, te), "shut" if blink(t, 1.4) else "open", any(0 <= t - q < .15 for q in (tr, he))), modern, c0)
+    b.cels("right", lambda t: (grin(t, te), "shut" if blink(t, 1.4) else "open", any(0 <= t - q < .15 for q in (tr, he))), modern, c0)
     glint(b, "gt", [(1200, 850), (1362, 850)], tr + .15, 34)
     glint(b, "gh", [(1180, 975), (1382, 975)], he + .15, 34)
     b.label("a", a0 + .9)
     b.label("b", c0 + .1)
-    b.push(1.07, (1280, 640), .5, tr - .4)
+    # from the waist up, then down to the trousers, then to the shoes
+    b.push(1.4, (875, 140), .5, c0 - .1)
+    b.push(1.15, (875, 140), tr - .35, tr + .1, 1.4, tr - .35)
+    b.push(1.0, (875, 140), he - .25, he + .1, 1.15, he - .25)
     b.ev("black smile opens", black)
     b.ev("modern woman appears", c0)
     b.ev("white trousers", tr)
@@ -867,7 +880,8 @@ def b23(b):
     for x, side in ((500, "l"), (1420, "r")):
         b.still(f"bust_{side}", place(bust(), x, 510, 1.62))
     bl, up, bel, wh, mod = b.a(2), b.a(3), b.a(4), b.a(5), b.a(6)
-    m = b.w(6, "came to look") - .2
+    m = mod + .35
+    sheet, back = b.cut(b.w(5, "child") - .1), b.cut(mod - .1)
     def left(s):
         kw = dict(style="waves") if s[4] else {}
         return face(WHITE, *s[:4], 500, 510, 1.62, **kw)
@@ -877,21 +891,26 @@ def b23(b):
         return (1, "smile" if up < t < wh else "shut" if blink(t, .3) else "open", -12 if wh + .4 < t < mod else 0, nod)
     b.cels("right", right, lambda s: face(BLACK, *s, 1420, 510, 1.62))
     glint(b, "gl", [(1350, 740), (1430, 760), (1500, 735)], b.w(2, "beautiful"), 38)
-    glint(b, "gw", [(440, 740), (540, 740)], m + .4, 38)
+    glint(b, "gw", [(440, 740), (540, 740)], b.w(6, "modern"), 38)
     # what white teeth brought to mind
-    cells = (("child", 100), ("spirit", 375), ("dog", 650))
-    for name, x in cells:
-        t = b.w(5, name)
-        frame_ = rect(x, 815, 250, 240)
+    b.still("sheet", [Part("sheet", rect(-10, -10, W + 20, H + 20), fill=PAPER, stroke=0)], **{"in": sheet, "out": back})
+    for name, x in (("child", 70), ("spirit", 680), ("dog", 1290)):
+        t = sheet if name == "child" else b.w(5, name)
+        frame_ = rect(x, 240, 560, 600)
         if name == "child":
-            art = face(WHITE, 1, x=x + 125, y=944, k=.47, style="bob", small=True, smile=.8)
+            art = face(WHITE, 1, x=x + 280, y=545, k=1.12, style="bob", small=True, smile=.8)
         elif name == "spirit":
-            art = [Part(f"u{i}", A.tooth(x + 125 + (i - 2) * 42, 830, 38, 110 - 8 * abs(i - 2)), fill=SHELL, stroke=DETAIL) for i in range(5)] + [Part(f"l{i}", A.tooth(x + 125 + (i - 2) * 36, 1040, 32, 70 - 6 * abs(i - 2), True), fill=SHELL, stroke=DETAIL) for i in range(5)]
+            art = [Part(f"u{i}", A.tooth(x + 280 + (i - 2) * 96, 285, 88, 265 - 20 * abs(i - 2)), fill=SHELL, stroke=OUTLINE) for i in range(5)] + [Part(f"l{i}", A.tooth(x + 280 + (i - 2) * 82, 800, 74, 170 - 14 * abs(i - 2), True), fill=SHELL, stroke=OUTLINE) for i in range(5)]
         else:
-            art = place(drop(B.dog(1.0), "ground", "tail", "body", "chest", "leg", "hind"), x - 268, 835, .36, stroke=DETAIL)
-        b.still(f"c_{name}", [Part("cell", frame_, fill=INDIGO if name == "spirit" else OCHRE_L if name == "child" else PAPER, stroke=OUTLINE)] + art, **{"in": t, "out": mod})
+            art = scaled(place(drop(B.dog(1.0), "ground", "tail", "body", "chest", "leg", "hind"), 0, 0, 1), .86, (0, 0))
+            x0, y0, x1, y1 = unary_union([p.shape for p in art]).bounds
+            art = moved(art, x + 280 - (x0 + x1) / 2, 540 - (y0 + y1) / 2)
+        cell = [Part("cell", frame_, fill=INDIGO if name == "spirit" else OCHRE_L if name == "child" else PAPER, stroke=OUTLINE)] + art
+        b.cels(f"c_{name}", lambda q, t=t: pop(q, t), lambda k, cell=cell, x=x: scaled(cell, 1 - (1 - k) * .3, (x + 280, 540)), t, back)
     b.push(1.04, (960, 560))
     b.ev("child, spirit, dog pictures", *[b.w(5, q) for q in ("child", "spirit", "dog")])
+    b.ev("cut to pictures", sheet)
+    b.ev("cut back to two faces", back)
     b.ev("white smile turns modern", m)
 
 
