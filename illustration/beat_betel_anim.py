@@ -84,14 +84,17 @@ def writing(b, name, t0, t1, out, upright, sleeve=SHELL):
                 marks.append((x, y, line((x, y + 10), (x + 10, y - 16 - 6 * j), (x + 20, y + 14), (x + 32, y - 8), (x + 42, y + 12), smooth=True)))
     n, a = len(marks), t0 + .4
     b.cels(name + "_ink", lambda t: step(t, a, t1, n), lambda k: [free("ink", *[(m[2], OUTLINE, INK) for m in marks[:k]])], t0, out)
-    tip = blob([(0, 0, 1), (-14, -40), (-4, -64, 1), (26, -56, 1), (22, -28)]) if upright else blob([(0, 0, 1), (-12, -44), (0, -78, 1), (28, -68, 1), (26, -34)])
-    brush = [Part("shaft", limb([(12, -44), (150, -470)], 22, 26), fill=OCHRE_L), Part("tip", tip, fill=INK if upright else INK_L)]
+    if upright:
+        tool = [Part("shaft", limb([(12, -44), (150, -470)], 22, 26), fill=OCHRE_L), Part("tip", blob([(0, 0, 1), (-14, -40), (-4, -64, 1), (26, -56, 1), (22, -28)]), fill=INK)]
+    else:  # a dip pen: wooden holder, metal collar, split steel nib
+        nib = turn([Part("tip", blob([(0, 0, 1), (-7, -26), (-15, -58), (-11, -92, 1), (11, -92, 1), (15, -58), (7, -26)]), fill=INDIGO_L, details=[(line((0, -6), (0, -54)), DETAIL, INK), (ellipse(0, -58, 4, 5), 0, INK)])], 18)
+        tool = nib + [Part("shaft", limb([(43, -132), (150, -470)], 24, 18), fill=OCHRE), Part("collar", limb([(27, -84), (45, -138)], 24, 26), fill=INK_L)]
     back, front = pinch(0, 0)
     for p in front:
         if p.id == "sleeve_r":
             p.shape, p.fill = poly([(140, 420), (390, 300), (2700, 2900), (2100, 3300)]), sleeve
     path = [[round(a + (t1 - a) * i / n, 2), marks[i][0] + 10, marks[i][1] + 10] for i in range(0, n, 3 if upright else 5)]
-    b.still(name + "_brush", place(back, 62, -185, .62) + brush + place(front, 62, -185, .62), pad=1500, **{"in": t0}, out=out, path=[[t0, path[0][1] + 60, path[0][2] + 60]] + path + [[round(t1 + .1, 2), marks[-1][0] + 40, marks[-1][1] + 20]])
+    b.still(name + "_brush", place(back, 62, -185, .62) + tool + place(front, 62, -185, .62), pad=1500, **{"in": t0}, out=out, path=[[t0, path[0][1] + 60, path[0][2] + 60]] + path + [[round(t1 + .1, 2), marks[-1][0] + 40, marks[-1][1] + 20]])
 
 
 # ---------- the scenes ----------
@@ -651,15 +654,16 @@ def b15(b):
     ps = B.swap()
     sl, mod = b.w(2, "men turned"), b.w(3, "modern")
     wom, east = b.a(4) - .35, b.a(5) - .35
-    tp = keys((0, 0, 0), (sl, 0, 0), (sl + .3, 0, 0), (sl + 1.5, -900, 0), (sl + 1.6, -1500, 0))
+    enter = b.a(2) - .7  # the packet comes up to the tray, then shoves it off as the men turn
+    tp = keys((0, 0, 0), (sl, 0, 0), (sl + .8, -485, 0), (sl + 1.6, -1500, 0))
     why = b.w(1, "stop")
     b.cels("tray1", lambda t: (0, 1, 0, 1, 0)[min(4, max(0, ticks(t - why, 8)))], lambda s: turn(place(tray(), 960, 660, 1.45), 2 * s, (960, 760)), pad=300, path=tp)
     question(b, why, sl, x=905, y=110)
     pk = place(B.packet(), 960, 560, 1.5)
-    pp = keys((0, 1300, 0), (sl, 1300, 0), (sl + 1.5, 0, 0), (wom, 0, 0), (wom + .7, -1400, 0))
+    pp = keys((0, 1300, 0), (enter, 1300, 0), (sl - .15, 485, 0), (sl, 485, 0), (sl + .8, 0, 0), (wom, 0, 0), (wom + .7, -1400, 0))
     b.cels("packet", lambda t: (0, 1, 2, 1, 0)[min(4, max(0, ticks(t - mod, 9)))], lambda s: moved(pick(pk, "cig"), 0, -22 * s) + pick(pk, "packet"), pad=300, path=pp)
     man = place(turn(open_hand("man", thumb=.8, sleeve=INDIGO_L, arm=1700), -70), 1560, 640, .6)
-    b.still("man", man, pad=900, path=keys((0, 1300, 0), (sl + 1.5, 1300, 0), (b.w(2, "cigarette") + .2, 0, 0), (wom, 0, 0), (wom + .6, 1300, 0)))
+    b.still("man", man, pad=900, path=keys((0, 1300, 0), (sl + .8, 1300, 0), (b.w(2, "cigarette") + .2, 0, 0), (wom, 0, 0), (wom + .6, 1300, 0)))
     b.still("man0", man, pad=900, path=keys((0, 1300, 0), (.3, 1300, 0), (1.3, -40, 0), (why, -40, 0), (why + .8, 1300, 0)))
     b.ev("hand reaches for the tray", .3)
     b.ev("hand pulls back", why)
@@ -682,8 +686,9 @@ def b15(b):
     b.label("m", b.w(2, "men") + .3, wom, x=735, y=880)
     b.label("e", b.w(5, "eastern"), x=690, y=860)
     b.ev("question mark appears", why)
-    b.ev("packet slides in, tray slides out", sl)
-    b.ev("hand reaches for the packet", sl + 1.5)
+    b.ev("packet slides in, tray slides out", enter)
+    b.ev("packet pushes the tray", sl)
+    b.ev("hand reaches for the packet", sl + .8)
     b.ev("cigarettes hop", mod)
     b.ev("woman's box slides in", wom)
     b.ev("box lid lifts", lid)
@@ -799,16 +804,49 @@ def elder(pid, jacket, cloth, eye, tilt=0):
     return ps + [q for q in [p.moved(lambda g: affinity.translate(affinity.rotate(affinity.scale(g, .25, .25, origin=(0, 0)), tilt, origin=(0, 50)), 0, -334)) for p in hd]]
 
 
+def reach(pid, side, jacket, k):
+    """One arm of a seated figure, from resting on her lap (k=0) to held out (k=1). Returns sleeve, hand, and where the palm is."""
+    from characters import arm, shoulder_seam
+    at = lambda a, c: (side * mix(a[0], c[0], k), mix(a[1], c[1], k))
+    elbow, wrist = at((98, -160), (122, -172)), at((88, -96), (220, -176))
+    body = pick(B.figure("q", jacket, INDIGO), "q_body")[0]
+    sleeve = arm(side, (side * 52, -230), elbow, wrist, jacket, w=(44, 38, 40))[1]
+    seam = shoulder_seam(body, sleeve, (side * 44, -232), 40)
+    a = math.atan2(wrist[1] - elbow[1], wrist[0] - elbow[0])
+    palm = (wrist[0] + 31 * math.cos(a), wrist[1] + 31 * math.sin(a))
+    hand = place(turn(place(open_hand("hand", thumb=.5, sleeve=None), flip=side > 0), math.degrees(a) + 90), *palm, .088, prefix=pid + "_", stroke=DETAIL)
+    for p in (sleeve, seam):
+        p.id = f"{pid}_{p.id}"
+    tip = (palm[0] + 22 * math.cos(a), palm[1] + 22 * math.sin(a))
+    return [sleeve, seam], hand, palm, tip
+
+
+def hand_over(k, given, who):
+    """She gives a small roll with her right hand; the other takes it on her open palm."""
+    (x0, j0, _, _), (x1, j1, _, _) = who
+    s0, h0, palm, _ = reach("t", 1, j0, k)
+    s1, h1, _, tip = reach("g", -1, j1, k)
+    left, right = lambda ps: place(ps, x0, 910, 1.85), lambda ps: place(ps, x1, 910, 1.85)
+    a, z = (x1 + 1.85 * tip[0], 910 + 1.85 * tip[1]), (x0 + 1.85 * palm[0], 910 + 1.85 * palm[1])
+    x, y = mix(a[0], z[0], given), mix(a[1], z[1], given)
+    gift = place(turn(B.quid("gift"), 60), x, y, .36, stroke=DETAIL)
+    return left(h0) + left(s0) + right(h1) + right(s1) + gift
+
+
 def b18(b):
     cut = b.cut(b.a(2) - .3)
     floor = pick(B.forgotten(), "floor", "mat")
     b.still("room", floor, out=cut)
     who = ((420, INK_L, INK, 1.3), (1500, OCHRE, INDIGO, .2))
+    busy = ("arm_r", "s1_hand"), ("arm_l", "s-1_hand")  # the arm each one reaches with is drawn apart, over the tray
     for i, (x, j, c, seed) in enumerate(who):
-        b.cels(f"elder{i}", lambda t, seed=seed: ("shut" if (t + seed) % 2.3 < .15 else "open", (4, -3)[int((t + seed) % 2.2 < 1.1)] * (1 if seed > 1 else -1)), lambda s, i=i, x=x, j=j, c=c: place(elder(f"e{i}", j, c, *s), x, 910, 1.85), 0, cut)
+        b.cels(f"elder{i}", lambda t, seed=seed: ("shut" if (t + seed) % 2.3 < .15 else "open", (4, -3)[int((t + seed) % 2.2 < 1.1)] * (1 if seed > 1 else -1)),
+               lambda s, i=i, x=x, j=j, c=c: place([p for p in elder(f"e{i}", j, c, *s) if not any(q in p.id for q in busy[i])], x, 910, 1.85), 0, cut)
     b.still("small", place(tray(), 960, 850, 1.1), out=cut, path=keys((0, 0, 0), (.1, 0, 0)))
     tk = b.w(1, "still chew") - .2
-    b.still("share", place(B.quid(), 960, 660, .7), pad=300, **{"in": tk}, out=cut, path=keys((tk, 0, 60), (tk + .35, -130, -40), (tk + .8, -420, 90)))
+    out_ = lambda t: smooth(min(1, max(0, (t - tk + 1.2) / 1.1)))  # both reach, touch at tk, draw back
+    back_ = lambda t: smooth(min(1, max(0, (t - tk - .35) / 1.0)))
+    b.cels("share", lambda t: (round(8 * (out_(t) - back_(t))), step(t, tk, tk + .3, 3)), lambda s: hand_over(s[0] / 8, s[1] / 3, who), 0, cut)
     ps = B.wedding_tray(FRUIT)
     b.still("table", pick(ps, "table"), **{"in": cut})
     dishes = drop(ps, "table", "kin", "g_")

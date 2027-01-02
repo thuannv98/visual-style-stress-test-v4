@@ -6173,13 +6173,8 @@
       0
      ],
      [
-      5.68,
-      0,
-      0
-     ],
-     [
-      6.88,
-      -900,
+      6.18,
+      -485,
       0
      ],
      [
@@ -6375,12 +6370,22 @@
       0
      ],
      [
-      5.38,
+      3.3,
       1300,
       0
      ],
      [
-      6.88,
+      5.23,
+      485,
+      0
+     ],
+     [
+      5.38,
+      485,
+      0
+     ],
+     [
+      6.18,
       0,
       0
      ],
@@ -6406,7 +6411,7 @@
       0
      ],
      [
-      6.88,
+      6.18,
       1300,
       0
      ],
@@ -7408,26 +7413,57 @@
    },
    {
     "svg": "betel/anim/b18_share",
-    "pad": 300,
-    "in": 2.26,
+    "cels": {
+     "order": [
+      "betel/anim/b18_share_0",
+      "betel/anim/b18_share_0",
+      "betel/anim/b18_share_0",
+      "betel/anim/b18_share_0",
+      "betel/anim/b18_share_0",
+      "betel/anim/b18_share_0",
+      "betel/anim/b18_share_0",
+      "betel/anim/b18_share_0",
+      "betel/anim/b18_share_0",
+      "betel/anim/b18_share_0",
+      "betel/anim/b18_share_0",
+      "betel/anim/b18_share_0",
+      "betel/anim/b18_share_0",
+      "betel/anim/b18_share_1",
+      "betel/anim/b18_share_2",
+      "betel/anim/b18_share_3",
+      "betel/anim/b18_share_4",
+      "betel/anim/b18_share_5",
+      "betel/anim/b18_share_6",
+      "betel/anim/b18_share_7",
+      "betel/anim/b18_share_8",
+      "betel/anim/b18_share_8",
+      "betel/anim/b18_share_8",
+      "betel/anim/b18_share_9",
+      "betel/anim/b18_share_10",
+      "betel/anim/b18_share_11",
+      "betel/anim/b18_share_11",
+      "betel/anim/b18_share_11",
+      "betel/anim/b18_share_12",
+      "betel/anim/b18_share_13",
+      "betel/anim/b18_share_14",
+      "betel/anim/b18_share_15",
+      "betel/anim/b18_share_16",
+      "betel/anim/b18_share_17",
+      "betel/anim/b18_share_18",
+      "betel/anim/b18_share_19",
+      "betel/anim/b18_share_19",
+      "betel/anim/b18_share_19",
+      "betel/anim/b18_share_19",
+      "betel/anim/b18_share_19",
+      "betel/anim/b18_share_19",
+      "betel/anim/b18_share_19",
+      "betel/anim/b18_share_19",
+      "betel/anim/b18_share_19",
+      "betel/anim/b18_share_19"
+     ],
+     "start": 0
+    },
     "out": 4.3333,
-    "path": [
-     [
-      2.26,
-      0,
-      60
-     ],
-     [
-      2.61,
-      -130,
-      -40
-     ],
-     [
-      3.06,
-      -420,
-      90
-     ]
-    ],
     "hardOut": true
    },
    {
