@@ -100,16 +100,18 @@ def three_parts():
 # ---------- 8: Java ----------
 
 def sitter(pid, x, seat, jacket, cloth, k):
-    """Cross-legged, cropped at the chest: the source gives an upper garment and a wrapped cloth, and no more.
-    Each shin runs from its knee to a bare foot under the other knee."""
+    """Cross-legged, cropped at the chest: the source gives an upper garment and one cloth wrapped round the lower body.
+    The cloth is a single piece stretched from knee to knee; only the bare feet come out below it."""
+    pale = PAPER if cloth in (INDIGO, INK, INK_L) else INK
     torso = Part("body", poly([(-78, -400), (78, -400), (76, -60), (-76, -60)]), fill=jacket)
-    thighs = Part("thighs", unary_union([limb([(0, -52), (s * 76, -62), (s * 132, -48)], 66, 62) for s in (-1, 1)]), fill=cloth)
-    def foot(s):  # sole side down, toes away from the middle
-        g = blob([(s * 50, 20), (s * 54, -10), (s * 90, -12), (s * 132, 4), (s * 146, 14), (s * 140, 24), (s * 90, 26)])
-        return Part(f"foot{s}", g, details=[(line((s * q, 9), (s * (q - 3), 20)), DETAIL, INK) for q in (122, 129)])
-    def shin(s):
-        return Part(f"shin{s}", limb([(s * 140, -50), (s * 60, -32), (-s * 62, 6)], 54, 32), fill=cloth)
-    return place([torso, thighs, foot(1), shin(-1), foot(-1), shin(1)], x, seat, k, prefix=pid + "_")
+    wrap = blob([(-78, -84, 1), (-130, -82), (-170, -56), (-172, -24), (-140, -4), (-70, -6), (0, -14), (70, -6), (140, -4), (172, -24), (170, -56), (130, -82), (78, -84, 1), (0, -76)])
+    folds = [(line((34, -78), (14, -50), (-30, -14), smooth=True), OUTLINE, pale),   # the free edge, lapped over the front
+             (line((-58, -66), (-100, -50), (-146, -48), smooth=True), DETAIL, pale), (line((62, -62), (104, -48), (148, -46), smooth=True), DETAIL, pale),
+             (line((-44, -40), (-84, -24), (-126, -20), smooth=True), DETAIL, pale)]
+    def foot(s):  # crossed at the ankle: each foot points away from the middle
+        g = blob([(-s * 14, 2), (s * 4, -24), (s * 50, -20), (s * 88, -2), (s * 98, 8), (s * 92, 17), (s * 40, 19), (-s * 6, 16)])
+        return Part(f"foot{s}", g, details=[(line((s * q, 2), (s * (q - 3), 13)), DETAIL, INK) for q in (76, 84)])
+    return place([torso, foot(-1), foot(1), Part("wrap", wrap, fill=cloth, details=folds)], x, seat, k, prefix=pid + "_")
 
 
 def sleeve(pid, pts, w0, w1, fill):
