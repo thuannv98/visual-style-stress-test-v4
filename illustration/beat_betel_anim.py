@@ -19,7 +19,7 @@ import beat_betel as A
 import beat_betel_more as B
 from beat_teeth_anim import FPS, Beat, drop, moved, pick, pop, question, scaled
 from beat_teeth_anim import turn as ticks
-from betel import (LEAF, LEAF_L, areca_wedge, areca_whole, bundle, leaf, lime_dab, open_hand, open_mix, parcel, pile, pinch,
+from betel import (LEAF, LEAF_L, areca_wedge, areca_whole, leaf, lime_dab, open_hand, open_mix, parcel, pile, pinch,
                    pointing_hand, tray, turn, upto)
 from smiles import head
 from svgkit import (DETAIL, H, INDIGO, INDIGO_L, INK, INK_L, OCHRE, OCHRE_L, OUTLINE, PAPER, RED, ROOT, SHELL, W, Part, blob,
@@ -314,31 +314,35 @@ def b08(b):
     under, over = B.grip(cx - 224 * k - 26, cy - 30, INDIGO, True)
     under, over = place(under, 0, 0, 1), place(over, 0, 0, 1)
     heap = place(tray("t", empty=True), cx, cy, k)
-    spots = [(cx - 150, cy - 96, -7), (cx + 6, cy - 100, 4), (cx + 156, cy - 94, 8), (cx - 74, cy - 200, 5), (cx + 84, cy - 200, -6)]
+    # fresh leaves and cut nut, not a ready-made quid: how it is folded differs from place to place
+    spots = [(cx - 172, cy - 112, 162), (cx - 104, cy - 116, 176), (cx - 24, cy - 108, 190), (cx + 60, cy - 92, 204)]
+    nuts = [(cx + 128, cy - 54, -14), (cx + 176, cy - 92, 4), (cx + 222, cy - 52, 18)]
     times = [b.w(2, "much"), b.w(2, "sharing"), b.w(2, "everyday")]
-    got = [4, 2, 3]
+    got = [3, 2, 1]
     b.still("under", under, pad=1200, **{"in": c1}, out=c2, path=tp)
     bowl_back, bowl_front = pick(heap, "t_hollow"), [p for p in heap if "hollow" not in p.id]
     b.still("bowl_back", bowl_back, pad=1200, **{"in": c1}, out=c2, path=tp)
 
     def gifts(gone):
         out = []
-        for i in (3, 4, 0, 1, 2):  # the back row first
+        for i, (x, y, d) in enumerate(spots):
             if i not in gone:
-                x, y, d = spots[i]
-                out += place(turn(bundle(f"p{i}"), d), x, y - (12 if i < 3 else 0), 1.1, stroke=DETAIL)
+                out += place(turn(leaf(f"p{i}"), d), x, y, .50, stroke=DETAIL)
+        for i, (x, y, d) in enumerate(nuts):
+            if i >= len(gone):
+                out += place(turn(areca_wedge(f"n{i}"), d), x, y, .44, stroke=DETAIL)
         return out
     grab = [t + .45 for t in times]
     b.cels("gifts", lambda t: tuple(g for g, t_ in zip(got, grab) if t >= t_ - .01), gifts, c1, c2, pad=1200, path=tp)
     b.still("bowl", bowl_front, pad=1200, **{"in": c1}, out=c2, path=tp)
     b.still("over", over, pad=1200, **{"in": c1}, out=c2, path=tp)
     for i, (g, t, slv) in enumerate(zip(got, times, (INK_L, OCHRE, SHELL))):
-        x, y, d = spots[g]
+        x, y = cx + 20, cy - 150
         hx, hy = x + 200, y + (40, 74, 50)[i]
         p = keys((c1, 1750, -60), (t - .1, 1750, -60), (t + .45, 0, 0), (t + .6, 0, 0), (t + 1.25, 1750, -80))
         b.still(f"guest{i}", place(turn(open_hand(f"g{i}", thumb=.5, sleeve=slv, arm=3400), -90), hx, hy, .5), pad=1850, **{"in": c1}, out=c2, path=p)
-        # the parcel rides on the palm once it is taken
-        b.still(f"taken{i}", place(turn(bundle("tk"), d), x, y - (12 if g < 3 else 0), 1.1, stroke=DETAIL), pad=1850, **{"in": round(t + .45, 2)}, hardIn=True, out=c2, path=p)
+        # the leaf and its nut lie on the palm once taken
+        b.still(f"taken{i}", place(turn(leaf("tk"), 70), hx - 40, hy - 6, .46) + place(turn(areca_wedge("tn"), 24), hx - 34, hy - 8, .40, stroke=DETAIL), pad=1850, **{"in": round(t + .45, 2)}, hardIn=True, out=c2, path=p)
         b.ev("hand takes a parcel", t + .45)
     b.still("palm", A.refusing(1500, 720, .86, 5), **{"in": c1}, out=c2, pad=100, path=keys((c1, 0, 1000), (no - .5, 0, 1000), (no + .1, 0, 0)))
     # the traveller writes it down

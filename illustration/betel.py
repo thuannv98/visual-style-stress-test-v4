@@ -57,7 +57,7 @@ def bundle(pid="quid", fine=True):
     """A Vietnamese everyday quid: a leaf rolled round a wedge of areca, its tip wrapped over the front and its stalk pushed
     through to pin it. Upright, the open end on top; about 112 wide, 220 high, origin in the middle of the leaf."""
     mouth = Part(pid + "_mouth", ellipse(0, -44, 50, 17), fill=LEAF_L, stroke=DETAIL)
-    nut = place(turn(areca_wedge(pid + "_w", fine=False), 6), 2, -58, .43)
+    nut = place(turn(areca_wedge(pid + "_w", fine=False, rolled=True), 6), 0, -32, .36)
     body = blob([(-51, -46, 1), (-58, 8), (-48, 62), (-18, 86), (24, 84), (50, 60), (58, 6), (51, -48, 1), (26, -34), (0, -29), (-26, -33)])
     flap = blob([(-51, -46, 1), (-58, 8), (-48, 62), (-16, 86), (18, 92), (54, 122, 1), (44, 80), (42, 34), (34, 0), (12, -31, 1), (-20, -33)])
     veins = [(line((-34, -38), (-10, 10), (18, 64), (50, 116), smooth=True), DETAIL, INK)]
@@ -103,19 +103,22 @@ def areca_whole(pid="areca"):
     return [Part(pid, g, fill=LEAF_L, details=shine), Part(pid + "_cap", cap, fill=OCHRE_L)]
 
 
-def areca_wedge(pid="nut", fine=True):
+def areca_wedge(pid="nut", fine=True, rolled=False):
     """One of the five or six pieces a fruit is cut into, lengthwise: pale husk running to a point, the nut itself at the
-    broad end, a strip of green skin down one side. 180 wide, 310 high. fine=False leaves out most of the grain, for small ones."""
+    broad end, a strip of green skin down one side. 180 wide, 310 high. fine=False leaves out most of the grain, for small ones.
+    rolled: as it shows in the mouth of a leaf roll, duller and with the nut higher up, so the leaf stays the main thing."""
     outer = blob([(-22, -150, 1), (-56, -84), (-84, 0), (-94, 92, 1), (-62, 146, 1), (50, 156, 1), (92, 104, 1), (90, 10), (62, -84), (24, -156, 1), (2, -140, 1)])
     skin = outer.difference(affinity.translate(outer, -19, 3)).buffer(-1).buffer(1)
     nut = poly([(-100, 26), (-52, -6), (-10, -4), (30, -30), (74, 18), (70, 100), (48, 170), (-90, 170)]).buffer(-8).buffer(8).intersection(outer)
+    if rolled:
+        nut = unary_union([affinity.translate(nut, 0, -58), nut]).intersection(outer)
     marks = [(skin, 0, LEAF_L), (nut, 0, OCHRE)]
-    marks += [(line(*q, smooth=True), DETAIL, INK) for q in (((-14, -128), (-30, -80), (-40, -30)), ((10, -124), (4, -76), (-2, -30)), ((30, -110), (36, -70), (36, -40)))[0 if fine else 1:]]
+    marks += [(line(*q, smooth=True), DETAIL, INK) for q in (((-14, -128), (-30, -80), (-40, -30)), ((10, -124), (4, -76), (-2, -30)), ((30, -110), (36, -70), (36, -40)))[0 if fine else 2 if rolled else 1:]]
     if fine:
         # grain all one way, in uneven steps: pairs of curved marks turn into a sleeping face
         marks += [(line(*q), DETAIL, INK) for q in (((-76, 74), (-34, 22)), ((-66, 128), (-22, 74)), ((-8, 56), (22, 18)), ((-14, 138), (50, 58)))]
     marks.append((nut.boundary.intersection(outer.buffer(-3)), DETAIL, INK))
-    return [Part(pid, outer, fill=SHELL, details=marks)]
+    return [Part(pid, outer, fill=PAPER if rolled else SHELL, details=marks)]
 
 
 def lime_pot(pid="pot"):
