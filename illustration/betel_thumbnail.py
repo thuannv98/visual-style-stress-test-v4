@@ -11,7 +11,7 @@ from beat_betel import WALL, offering, refusing
 from svgkit import H, INK, PAPER, ROOT, W, compile_scene
 
 font = base64.b64encode(open(glob.glob(os.path.join(ROOT, "node_modules/@fontsource/gelasio/files/gelasio-latin-700-normal.woff2"))[0], "rb").read()).decode()
-parts = [WALL] + offering(520, 700, .82) + refusing(1540, 560, 1.06, 8)
+parts = [WALL] + offering(500, 700, .78) + refusing(1530, 660, .96, 4)
 for p in parts:
     if not p.fill and p.stroke and p.shape.area > 1:
         p.fill = PAPER

@@ -38,18 +38,19 @@ def offering(x, y, k, tilt=0):
 
 
 def refusing(x, y, k, tilt):
-    return place(turn(open_hand("no", thumb=.9, sleeve=INK_L, arm=1500), tilt), x, y, k)
+    """A right hand, palm to us: thumb on our right. A left hand would add a second rudeness in Indonesia."""
+    return place(turn(place(open_hand("no", thumb=.9, sleeve=INK_L, arm=1500), flip=True), tilt), x, y, k)
 
 
 WALL = Part("wall", rect(-20, -20, W + 40, H + 40), fill=OCHRE_L, stroke=0)  # skin is bare paper, so the hands need a colour behind them
 
 
 def offer():
-    return [WALL] + offering(560, 560, .86) + refusing(1470, 700, .84, 12)
+    return [WALL] + offering(560, 560, .86) + refusing(1440, 700, .84, 8)
 
 
 def refusal():
-    return [WALL] + offering(430, 705, .68, 12) + refusing(1300, 670, 1.08, 6)
+    return [WALL] + offering(430, 705, .68, 12) + refusing(1330, 690, 1.08, 5)
 
 
 # ---------- 5: what it is ----------
@@ -64,26 +65,25 @@ def vine():
 
 
 def areca_palm():
-    """Slender ringed trunk, a short crown, fruit hanging below it."""
-    trunk = poly([(-15, -96), (15, -96), (19, 250), (-19, 250)])
-    rings = [(line((-22, y), (22, y)), DETAIL, INK) for y in range(-30, 250, 40)]
+    """Thin ringed trunk, a small crown of arching fronds, fruit hanging below the smooth green shaft."""
     out = []
-    for i, (dx, dy) in enumerate(((-176, 20), (176, 20), (-188, -74), (188, -74), (-116, -150), (116, -150), (0, -176))):
-        spine = [(0, -130), (dx * .55, -130 + dy * .9 - 34), (dx, -130 + dy)]
+    for i, (dx, dy, lift) in enumerate(((-168, 34, 70), (168, 34, 70), (-170, -50, 70), (170, -50, 70), (-92, -120, 40), (92, -120, 40))):
+        spine = [(0, -150), (dx * .5, -150 + dy * .5 - lift), (dx, -150 + dy)]
         c = curve(spine, step=6)
-        up, low = [], []  # a feathered blade: saw-toothed on both edges
-        for j in range(0, len(c) - 1, 3):
-            a, b = c[max(0, j - 1)], c[j + 1]
-            n = math.hypot(b[0] - a[0], b[1] - a[1]) or 1
-            ux, uy = (b[0] - a[0]) / n, (b[1] - a[1]) / n
-            size = 26 * math.sin(math.pi * min(1, j / len(c) * .86 + .14)) + 4
-            for edge, s in ((up, 1), (low, -1)):
-                edge += [(c[j][0] - uy * s * 5, c[j][1] + ux * s * 5), (c[j][0] + ux * 20 - uy * s * size, c[j][1] + uy * 20 + ux * s * size)]
-        out.append(Part(f"frond{i}", poly(up + [c[-1]] + low[::-1]), fill=INK_L, stroke=DETAIL, details=[(line(*c), DETAIL, INK)]))
-    out.append(Part("trunk", trunk, fill=OCHRE_L, details=rings))
-    out.append(Part("crownshaft", blob([(-17, -150, 1), (17, -150, 1), (24, -110), (16, -76, 1), (-16, -76, 1), (-24, -110)]), fill=INK_L, stroke=DETAIL))
-    for i, (x, y) in enumerate(((-58, -24), (-36, -14), (-48, 8), (-26, -40), (-70, -2), (58, -24), (36, -14), (48, 8), (26, -40), (70, -2))):
-        out.append(Part(f"fruit{i}", ellipse(x, y, 12, 15), fill=OCHRE, stroke=DETAIL))
+        n = len(c) - 1
+        up, low = [], []
+        for j, (x, y) in enumerate(c):
+            a, b = c[max(0, j - 1)], c[min(n, j + 1)]
+            d = math.hypot(b[0] - a[0], b[1] - a[1])
+            w = 27 * math.sin(math.pi * (.06 + .92 * j / n)) ** .7
+            nx, ny = -(b[1] - a[1]) / d, (b[0] - a[0]) / d
+            up.append((x + nx * w, y + ny * w)), low.append((x - nx * w, y - ny * w))
+        ribs = [(line(up[min(n, j + 3)], c[j], low[min(n, j + 3)]), DETAIL, INK) for j in range(4, n - 2, 5)]
+        out.append(Part(f"frond{i}", poly(up + low[::-1]), fill=INK_L, stroke=DETAIL, details=[(line(*c), DETAIL, INK)] + ribs))
+    out.append(Part("trunk", poly([(-9, -96), (9, -96), (12, 250), (-12, 250)]), fill=OCHRE_L, stroke=DETAIL, details=[(line((-14, y), (14, y)), DETAIL, INK) for y in range(-20, 250, 34)]))
+    out.append(Part("crownshaft", blob([(-10, -160, 1), (10, -160, 1), (17, -120), (11, -66, 1), (-11, -66, 1), (-17, -120)]), fill=INK_L, stroke=DETAIL))
+    for i, (x, y) in enumerate(((-50, -26), (-28, -18), (-40, 4), (-20, -44), (-60, -4), (50, -26), (28, -18), (40, 4), (20, -44), (60, -4))):
+        out.append(Part(f"fruit{i}", ellipse(x, y, 11, 14), fill=OCHRE, stroke=DETAIL))
     return out
 
 
@@ -100,14 +100,16 @@ def three_parts():
 # ---------- 8: Java ----------
 
 def sitter(pid, x, seat, jacket, cloth, k):
-    """Cross-legged, cropped at the chest: the source gives an upper garment and a wrapped cloth, and no more."""
-    lap = blob([(-176, 4), (-206, -30), (-182, -78), (-120, -92), (-40, -74), (40, -74), (120, -92), (182, -78), (206, -30), (176, 4), (60, 10), (-60, 10)])
-    pale = PAPER if cloth in (INDIGO, INK, INK_L) else INK
-    # crossed shins under the cloth, and the two bare feet that show they are crossed
-    folds = [(line((-188, -24), (-120, -16), (-20, -36), (60, -50), smooth=True), DETAIL, pale), (line((188, -24), (130, -14), (50, -22), smooth=True), DETAIL, pale)]
-    feet = [Part(f"foot{s}", blob([(s * 4, 10), (s * 8, -8), (s * 30, -17), (s * 54, -10), (s * 58, 6), (s * 32, 13)]), stroke=OUTLINE, details=[(line((s * q, -2), (s * (q + 2), 8)), DETAIL, INK) for q in (36, 43, 50)]) for s in (-1, 1)]
-    body = poly([(-96, -400), (96, -400), (80, -170), (80, -58), (-80, -58), (-80, -170)]).buffer(-6).buffer(6)
-    return place([Part("lap", lap, fill=cloth, details=folds), Part("body", body, fill=jacket)] + feet, x, seat, k, prefix=pid + "_")
+    """Cross-legged, cropped at the chest: the source gives an upper garment and a wrapped cloth, and no more.
+    Each shin runs from its knee to a bare foot under the other knee."""
+    torso = Part("body", poly([(-78, -400), (78, -400), (76, -60), (-76, -60)]), fill=jacket)
+    thighs = Part("thighs", unary_union([limb([(0, -52), (s * 76, -62), (s * 132, -48)], 66, 62) for s in (-1, 1)]), fill=cloth)
+    def foot(s):  # sole side down, toes away from the middle
+        g = blob([(s * 50, 20), (s * 54, -10), (s * 90, -12), (s * 132, 4), (s * 146, 14), (s * 140, 24), (s * 90, 26)])
+        return Part(f"foot{s}", g, details=[(line((s * q, 9), (s * (q - 3), 20)), DETAIL, INK) for q in (122, 129)])
+    def shin(s):
+        return Part(f"shin{s}", limb([(s * 140, -50), (s * 60, -32), (-s * 62, 6)], 54, 32), fill=cloth)
+    return place([torso, thighs, foot(1), shin(-1), foot(-1), shin(1)], x, seat, k, prefix=pid + "_")
 
 
 def sleeve(pid, pts, w0, w1, fill):
@@ -115,32 +117,36 @@ def sleeve(pid, pts, w0, w1, fill):
 
 
 def java():
-    floor, k = 560, 2.9
+    floor, k = 600, 2.7
     out = [Part("floor", rect(-20, floor, W + 40, H), fill=OCHRE_L)]
-    mat = poly([(70, 690), (1850, 690), (1990, 1010), (-70, 1010)])
-    out.append(Part("mat", mat, fill=SHELL, details=[(line((70 + 89 * i, 690), (-70 + 103 * i, 1010)), DETAIL, INK) for i in range(1, 20)]))
-    gx, hx = 350, 1590
-    out += sitter("guest", gx, 890, INDIGO_L, OCHRE, k) + sitter("host", hx, 890, INDIGO, INK_L, k)
-    def resting(pid, x, side, fill):  # hand flat on a knee; side -1 on our left
-        h = place(turn(open_hand(pid, thumb=.4, sleeve=None, back=True), 180), x + side * 214, 790, .34, flip=side > 0)
-        return h + [sleeve(pid + "_arm", [(x + side * 262, -70), (x + side * 318, 330), (x + side * 222, 660)], 176, 112, fill)]
+    mat = poly([(70, 740), (1850, 740), (1990, 1040), (-70, 1040)])
+    out.append(Part("mat", mat, fill=SHELL, details=[(line((70 + 89 * i, 740), (-70 + 103 * i, 1040)), DETAIL, INK) for i in range(1, 20)]))
+    gx, hx, seat = 372, 1600, 900
+    out += sitter("guest", gx, seat, INDIGO_L, OCHRE, k) + sitter("host", hx, seat, INDIGO, INK_L, k)
+
+    def resting(pid, x, side, fill):  # elbow bent, hand laid over the knee; side -1 on our left
+        h = place(turn(place(open_hand(pid, thumb=.5, sleeve=None, back=True), flip=side > 0), 180 - side * 24), x + side * 322, 712, .25)
+        return h + [sleeve(pid + "_arm", [(x + side * 196, -60), (x + side * 280, 330), (x + side * 294, 400), (x + side * 296, 590)], 146, 92, fill)]
     out += resting("guest_l", gx, -1, INDIGO_L) + resting("guest_r", gx, 1, INDIGO_L) + resting("host_l", hx, 1, INDIGO)
     # the host's right hand, on our left, sets the tray down: fingers under the rim, thumb over it
-    fingers = Part("hand_under", limb([(1330, 800), (1250, 850), (1150, 866)], 96, 54), stroke=OUTLINE)
-    wrist = unary_union([limb([(1400, 700), (1352, 772), (1318, 806)], 92, 108), limb([(1350, 764), (1290, 776), (1206, 790)], 74, 48)]).buffer(10).buffer(-10)
+    dx, dy = -22, 104
+    at = lambda pts: [(a + dx, b + dy) for a, b in pts]
+    fingers = Part("hand_under", limb(at([(1330, 800), (1250, 850), (1150, 866)]), 92, 52))
+    grip = unary_union([limb(at([(1374, 690), (1352, 772), (1318, 806)]), 88, 104), limb(at([(1350, 764), (1290, 776), (1206, 790)]), 72, 46)]).buffer(10).buffer(-10)
     out.append(fingers)
-    out += place(tray(), 950, 838, 1.5)
-    return out + [Part("hand_over", wrist, stroke=OUTLINE), sleeve("host_arm_r", [(hx - 262, -70), (hx - 250, 330), (hx - 180, 650)], 176, 120, INDIGO)]
+    out += place(tray(), 1018, 930, 1.1)
+    return out + [Part("hand_over", grip), sleeve("host_arm_r", [(hx - 196, -60), (hx - 268, 330), (hx - 272, 430), (1350, 730)], 146, 104, INDIGO)]
 
 
 # ---------- 12: one piece short ----------
 
 def short_stack():
     out = [Part("mat", rect(-20, 560, W + 40, H), fill=OCHRE_L, details=[(line((0, y), (W, y)), DETAIL, INK) for y in range(620, 1080, 62)])]
-    out += pile(150, 560, "left") + pile(1690, 560, "right")
-    out += place(pile(0, 0, "mine", n=5, gap=RED), 890, 560, 1.28)
-    rest = place(turn(open_hand("rest", thumb=.5, sleeve=INDIGO, arm=900, back=True), -10), 590, 950, .6, flip=True)
-    return out + rest + place(pointing_hand(), 1024, 566, .8)
+    # by rank: one neighbour is due more, the other less, and the middle man is short of his own share
+    out += pile(150, 560, "left", base=4) + pile(1690, 560, "right", base=2)
+    out += place(pile(0, 0, "mine", missing=1, gap=RED), 920, 560, 1.28)
+    rest = place(turn(open_hand("rest", thumb=.5, sleeve=INDIGO, arm=900, back=True), -10), 640, 960, .6, flip=True)
+    return out + rest + place(pointing_hand(), 1054, 566, .8)
 
 
 if __name__ == "__main__":

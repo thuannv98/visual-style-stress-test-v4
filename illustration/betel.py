@@ -37,14 +37,15 @@ def leaf(pid="leaf", fill=None):
 
 def parcel(pid="parcel"):
     """One leaf folded round its filling: two sides in, the base up, the pointed tip down over the front.
-    About 350 wide, 290 high. The drawn-out tip, and its veins say leaf; without them it reads as a purse."""
-    body = blob([(-150, -84), (-50, -112), (60, -112), (154, -80), (180, 20), (150, 118), (44, 142), (-58, 138), (-156, 108), (-176, 12)])
-    under = [(line((-172, 46), (-100, 78), (-50, 138), smooth=True), OUTLINE, INK), (line((174, 52), (104, 84), (58, 140), smooth=True), OUTLINE, INK),
-             (line((-160, 86), (-118, 98), (-92, 124), smooth=True), DETAIL, INK), (line((162, 90), (124, 102), (98, 126), smooth=True), DETAIL, INK)]
-    flap = blob([(0, -130), (-84, -128), (-150, -104), (-184, -46), (-164, 12), (-104, 58), (-44, 84), (4, 116), (46, 166, 1), (48, 106), (82, 66), (144, 22), (184, -40), (154, -102), (88, -128)])
-    veins = [(line((-4, -132), (4, 0), (43, 158), smooth=True), OUTLINE, INK)]
-    for s in (-1, 1):  # they run over the fold from the back and close on the tip
-        veins += [(line((s * 62 - 2, -131), (s * 76, -40), (18 + s * 26, 86), smooth=True), DETAIL, INK), (line((s * 118, -118), (s * 138, -46), (8 + s * 96, 38), smooth=True), DETAIL, INK)]
+    About 350 wide, 290 high. Lopsided on purpose: with the midrib in the middle it reads as a beetle's wing cases."""
+    body = blob([(-166, -70), (-60, -104), (70, -112), (160, -84), (178, 10), (158, 112), (60, 132), (-60, 138), (-150, 122), (-176, 30)])
+    under = [(line((-176, 62), (-92, 78), (-22, 138), smooth=True), OUTLINE, INK), (line((-162, 98), (-112, 106), (-78, 132), smooth=True), DETAIL, INK)]
+    # the leaf's point, swung to one side, with the wavy edge of a real leaf
+    flap = blob([(-172, -84), (-96, -116), (10, -128), (110, -118), (176, -78), (190, -10), (180, 52), (172, 104), (192, 158, 1), (138, 142), (88, 104), (30, 88), (-34, 50), (-92, 40), (-146, -6), (-182, -40)])
+    rib = [(-112, -114), (-20, -60), (78, 22), (150, 108), (188, 154)]
+    veins = [(line(*rib, smooth=True), OUTLINE, INK)]
+    for pts in (((-30, -124), (50, -62), (126, 20), (162, 100)), ((66, -124), (128, -60), (164, 20), (170, 90)), ((-162, -60), (-70, -10), (30, 52), (118, 110))):
+        veins.append((line(*pts, smooth=True), DETAIL, INK))
     return [Part(pid, body, fill=LEAF_L if GREEN_ON else LEAF, details=under), Part(pid + "_tip", flap, fill=LEAF, details=veins)]
 
 
@@ -60,20 +61,24 @@ def roll(x, y, pid, r=52, run=(86, -58), dashed=False, colour=INK):
     n = math.hypot(*run)
     ux, uy = run[0] / n, run[1] / n
     along = lambda o: line((x - uy * o + ux * r * .6, y + ux * o + uy * r * .6), (x + run[0] - uy * o + ux * r, y + run[1] + ux * o + uy * r))
-    spiral = [(x + (r * .84 - r * .44 * t / 26) * math.cos(t * .42 + 2), y + (r * .84 - r * .44 * t / 26) * math.sin(t * .42 + 2)) for t in range(27)]
-    core = ellipse(x, y, r * .34, r * .34)
+    curl = [(x + r * q * math.cos(t), y + r * q * math.sin(t)) for t, q in ((3.6 + .25 * i, .9 - .022 * i) for i in range(19))]  # the leaf's inner edge
+    spiral = curl
+    # a quarter of nut, turned differently in each roll: a round middle reads as sushi or an eye, a level wedge as a play button
+    core = blob([(-r * .38, r * .24, 1), (-r * .30, -r * .16), (r * .02, -r * .36), (r * .40, -r * .30, 1), (r * .10, r * .02)])
+    core = affinity.translate(affinity.rotate(core, (x * 7 + y * 13) % 360, origin=(0, 0)), x, y)
     return [Part(pid + "_body", body, fill=LEAF, details=[(along(-r * .35), DETAIL, INK), (along(r * .3), DETAIL, INK)]),
             Part(pid + "_end", face, fill=LEAF_L if GREEN_ON else LEAF, stroke=DETAIL, details=[(core, 0, OCHRE), (core.boundary, DETAIL, INK), (line(*spiral), DETAIL, INK)])]
 
 
-def pile(x, y, pid, n=6, gap=None, r=52):
-    """Rolls heaped 3-2-1 on a plate. n = 5 leaves the top place empty; gap: colour of a dashed outline there."""
-    seats = [(c * 2 * r + row * r - 2 * r, -row * r * 1.72) for row in range(3) for c in range(3 - row)]
-    out = [Part(pid + "_plate", blob([(x - 236, y + r - 4, 1), (x + 290, y + r - 4, 1), (x + 210, y + r + 42), (x + 120, y + r + 54, 1), (x - 90, y + r + 54, 1), (x - 180, y + r + 42)]), fill=SHELL)]
-    for i in range(n):
-        out += roll(x + seats[i][0], y + seats[i][1], f"{pid}_{i}", r)
-    if gap and n == 5:
-        out += roll(x + seats[5][0], y + seats[5][1], pid + "_gap", r, dashed=True, colour=gap)
+def pile(x, y, pid, base=3, missing=0, gap=None, r=52):
+    """Rolls heaped base, base-1 ... 1 on a plate. missing leaves the top places empty; gap: colour of a dashed outline there."""
+    seats = [(c * 2 * r + row * r - (base - 1) * r, -row * r * 1.72) for row in range(base) for c in range(base - row)]
+    h = base * r
+    out = [Part(pid + "_plate", blob([(x - h - 70, y + r - 4, 1), (x + h + 110, y + r - 4, 1), (x + h + 50, y + r + 42), (x + h - 30, y + r + 54, 1), (x - h + 60, y + r + 54, 1), (x - h - 20, y + r + 42)]), fill=SHELL)]
+    for i, (dx, dy) in enumerate(seats[:len(seats) - missing]):
+        out += roll(x + dx, y + dy, f"{pid}_{i}", r)
+    for dx, dy in seats[len(seats) - missing:] if gap else []:
+        out += roll(x + dx, y + dy, pid + "_gap", r, dashed=True, colour=gap)
     return out
 
 
