@@ -1,6 +1,6 @@
 """First stills of the betel set: the offer, the refusal, the three parts, the tray in Java, the short stack.
 
-    python3 illustration/beat_betel.py [--green]
+    python3 illustration/beat_betel.py
 """
 import math
 
@@ -9,13 +9,13 @@ import math
 from shapely import affinity
 from shapely.ops import unary_union
 
-from betel import (GREEN_ON, LEAF, areca_half, areca_whole, leaf, lime_dab, lime_pot, open_hand, parcel, pile,
+from betel import (LEAF, areca_half, areca_whole, leaf, lime_dab, lime_pot, open_hand, parcel, pile,
                    pointing_hand, tray, turn)
 from smiles import head
 from svgkit import (DETAIL, H, INDIGO, INDIGO_L, INK, INK_L, OCHRE, OCHRE_L, OUTLINE, PAPER, RED, SHELL, W, Part, blob,
                     ellipse, limb, line, place, poly, rect, write, curve)
 
-FOLDER = "frames/betel-green" if GREEN_ON else "frames/betel"
+FOLDER = "frames/betel"
 
 
 def scene(name, parts, amp=1.0):
@@ -27,19 +27,19 @@ def scene(name, parts, amp=1.0):
 
 # ---------- 1 and 2: the offer, the refusal ----------
 
-def offering(x, y, k, tilt=0):
+def offering(x, y, k, tilt=0, gift=None, sleeve=INDIGO):
     """Two palms side by side, little fingers touching, reaching right with the parcel across them."""
     out = []
     for name, s in (("far", 1), ("near", -1)):
-        hand = open_hand(name, thumb=.35, curl=.12, sleeve=INDIGO)
+        hand = open_hand(name, thumb=.35, curl=.12, sleeve=sleeve)
         out += [p.moved(lambda g: affinity.translate(affinity.rotate(affinity.scale(g, s, 1, origin=(0, 0)), -s * 3, origin=(0, 0)), -s * 192, 0)) for p in hand]
-    held = place(turn(parcel(), -90 - tilt), 0, -90, 1.3)
+    held = place(turn(parcel() if gift is None else gift, -90 - tilt), 0, -90, 1.3)
     return place(turn(out + held, 90 + tilt), x, y, k)
 
 
-def refusing(x, y, k, tilt):
+def refusing(x, y, k, tilt, spread=0.0):
     """A right hand, palm to us: thumb on our right. A left hand would add a second rudeness in Indonesia."""
-    return place(turn(place(open_hand("no", thumb=.9, sleeve=INK_L, arm=1500), flip=True), tilt), x, y, k)
+    return place(turn(place(open_hand("no", spread, .9, sleeve=INK_L, arm=1500), flip=True), tilt), x, y, k)
 
 
 WALL = Part("wall", rect(-20, -20, W + 40, H + 40), fill=OCHRE_L, stroke=0)  # skin is bare paper, so the hands need a colour behind them
@@ -99,7 +99,7 @@ def three_parts():
 
 # ---------- 8: Java ----------
 
-def sitter(pid, x, seat, jacket, cloth, k):
+def sitter(pid, x, seat, jacket, cloth, k, trousers=False):
     """Cross-legged, cropped at the chest: the source gives an upper garment and one cloth wrapped round the lower body.
     The cloth is a single piece stretched from knee to knee; only the bare feet come out below it."""
     pale = PAPER if cloth in (INDIGO, INK, INK_L) else INK
@@ -111,6 +111,11 @@ def sitter(pid, x, seat, jacket, cloth, k):
     def foot(s):  # crossed at the ankle: each foot points away from the middle
         g = blob([(-s * 14, 2), (s * 4, -24), (s * 50, -20), (s * 88, -2), (s * 98, 8), (s * 92, 17), (s * 40, 19), (-s * 6, 16)])
         return Part(f"foot{s}", g, details=[(line((s * q, 2), (s * (q - 3), 13)), DETAIL, INK) for q in (76, 84)])
+    if trousers:
+        leg = lambda s: Part(f"shin{s}", limb([(s * 140, -50), (s * 60, -32), (-s * 62, 6)], 54, 32), fill=cloth)
+        thighs = Part("thighs", unary_union([limb([(0, -52), (s * 76, -62), (s * 132, -52)], 66, 62) for s in (-1, 1)]), fill=cloth)
+        out = [affinity.translate(f.shape, s * 48, 8) for f, s in ((foot(-1), -1), (foot(1), 1))]
+        return place([torso, thighs, Part("foot_r", out[1]), leg(-1), Part("foot_l", out[0]), leg(1)], x, seat, k, prefix=pid + "_")
     return place([torso, foot(-1), foot(1), Part("wrap", wrap, fill=cloth, details=folds)], x, seat, k, prefix=pid + "_")
 
 

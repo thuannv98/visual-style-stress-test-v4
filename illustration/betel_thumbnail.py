@@ -1,6 +1,6 @@
 """The betel thumbnail: the film's first picture with three words. Heavier lines than the film, as it is seen very small.
 
-    python3 illustration/betel_thumbnail.py <output .svg> [--green]      (then draw it at 1280 x 720)
+    python3 illustration/betel_thumbnail.py <output .svg>      (then draw it at 1280 x 720)
 """
 import base64
 import glob

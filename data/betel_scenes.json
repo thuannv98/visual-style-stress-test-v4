@@ -19,6 +19,11 @@
   ]
  },
  {
+  "id": "Betel04",
+  "svg": "betel/beat04",
+  "labels": []
+ },
+ {
   "id": "Betel05",
   "svg": "betel/beat05",
   "labels": [
@@ -50,6 +55,43 @@
   ]
  },
  {
+  "id": "Betel06",
+  "svg": "betel/beat06",
+  "labels": [
+   {
+    "id": "y",
+    "text": "1889",
+    "x": 60,
+    "y": 60,
+    "w": 180,
+    "h": 76
+   }
+  ]
+ },
+ {
+  "id": "Betel07",
+  "svg": "betel/beat07",
+  "labels": [
+   {
+    "id": "a",
+    "text": "Addictive",
+    "x": 1500,
+    "y": 300,
+    "w": 300,
+    "h": 76
+   },
+   {
+    "id": "c",
+    "text": "Can cause cancer",
+    "x": 1420,
+    "y": 440,
+    "w": 440,
+    "h": 76,
+    "focal": true
+   }
+  ]
+ },
+ {
   "id": "Betel08",
   "svg": "betel/beat08",
   "labels": [
@@ -59,6 +101,73 @@
     "x": 758,
     "y": 60,
     "w": 450,
+    "h": 76
+   }
+  ]
+ },
+ {
+  "id": "Betel09",
+  "svg": "betel/beat09",
+  "labels": [
+   {
+    "id": "a",
+    "text": "Accept: a bond",
+    "x": 270,
+    "y": 120,
+    "w": 420,
+    "h": 76
+   },
+   {
+    "id": "r",
+    "text": "Refuse: a cold message",
+    "x": 1145,
+    "y": 120,
+    "w": 590,
+    "h": 76
+   }
+  ]
+ },
+ {
+  "id": "Betel10",
+  "svg": "betel/beat10",
+  "labels": [
+   {
+    "id": "s",
+    "text": "Singapore",
+    "x": 60,
+    "y": 60,
+    "w": 300,
+    "h": 76
+   },
+   {
+    "id": "j",
+    "text": "Just the leaf",
+    "x": 1450,
+    "y": 690,
+    "w": 360,
+    "h": 76,
+    "focal": true
+   }
+  ]
+ },
+ {
+  "id": "Betel11",
+  "svg": "betel/beat11",
+  "labels": [
+   {
+    "id": "w",
+    "text": "Includes part of today’s Vietnam",
+    "x": 60,
+    "y": 60,
+    "w": 800,
+    "h": 76
+   },
+   {
+    "id": "d",
+    "text": "Book’s date disputed",
+    "x": 1320,
+    "y": 60,
+    "w": 540,
     "h": 76
    }
   ]
@@ -92,95 +201,98 @@
   ]
  },
  {
-  "id": "Betel01G",
-  "svg": "betel-green/beat01",
-  "labels": []
- },
- {
-  "id": "Betel02G",
-  "svg": "betel-green/beat02",
+  "id": "Betel14",
+  "svg": "betel/beat14",
   "labels": [
    {
-    "id": "where",
-    "text": "Indonesia",
+    "id": "y",
+    "text": "Yes: a promise",
     "x": 60,
     "y": 60,
-    "w": 300,
+    "w": 410,
     "h": 76
    }
   ]
  },
  {
-  "id": "Betel05G",
-  "svg": "betel-green/beat05",
+  "id": "Betel15",
+  "svg": "betel/beat15",
   "labels": [
    {
-    "id": "leaf",
-    "text": "Betel leaf",
-    "x": 560,
-    "y": 900,
-    "w": 260,
+    "id": "i",
+    "text": "Indonesia",
+    "x": 1560,
+    "y": 60,
+    "w": 300,
     "h": 76
    },
    {
-    "id": "nut",
-    "text": "Areca nut",
-    "x": 1036,
-    "y": 900,
-    "w": 270,
-    "h": 76,
-    "focal": true
+    "id": "m",
+    "text": "Men first, women later",
+    "x": 40,
+    "y": 850,
+    "w": 590,
+    "h": 76
    },
    {
-    "id": "lime",
-    "text": "Lime,\nnot the fruit",
-    "x": 1480,
-    "y": 880,
-    "w": 340,
+    "id": "e",
+    "text": "Still chewed\nin the east",
+    "x": 1410,
+    "y": 900,
+    "w": 350,
     "h": 130
    }
   ]
  },
  {
-  "id": "Betel08G",
-  "svg": "betel-green/beat08",
+  "id": "Betel16",
+  "svg": "betel/beat16",
   "labels": [
    {
-    "id": "when",
-    "text": "Java, early 1400s",
-    "x": 758,
-    "y": 60,
-    "w": 450,
+    "id": "v",
+    "text": "Vietnam, before 1928",
+    "x": 60,
+    "y": 960,
+    "w": 560,
     "h": 76
    }
   ]
  },
  {
-  "id": "Betel12G",
-  "svg": "betel-green/beat12",
+  "id": "Betel17",
+  "svg": "betel/beat17",
   "labels": [
    {
-    "id": "rank",
-    "text": "By rank",
-    "x": 60,
-    "y": 60,
-    "w": 240,
+    "id": "c",
+    "text": "Can cause cancer",
+    "x": 372,
+    "y": 170,
+    "w": 440,
     "h": 76
    },
    {
-    "id": "short",
-    "text": "One short",
-    "x": 560,
-    "y": 150,
-    "w": 260,
-    "h": 76,
-    "focal": true,
-    "to": [
-     826,
-     262
-    ],
-    "dot": false
+    "id": "n",
+    "text": "About 600\nmillion people",
+    "x": 400,
+    "y": 862,
+    "w": 400,
+    "h": 130
    }
   ]
+ },
+ {
+  "id": "Betel18",
+  "svg": "betel/beat18",
+  "labels": []
+ },
+ {
+  "id": "Betel19",
+  "svg": "betel/beat19",
+  "labels": []
+ },
+ {
+  "id": "Betel18b",
+  "svg": "betel/beat18_green_fruit",
+  "labels": []
  }
 ]

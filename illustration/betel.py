@@ -1,21 +1,16 @@
 """The betel set: leaf, folded parcel, rolled quid, areca fruit, lime pot, tray, and the hands that hold them.
 
-LEAF is the one colour under discussion. With the palette as it stands a leaf is the pale indigo of earlier films;
---green swaps in one added green, used for betel leaf and nothing else.
+Green belongs to the betel leaf and to nothing else in the palette's use.
 """
 import math
-import sys
 
 from shapely import affinity
 from shapely.ops import substring, unary_union
 
-from svgkit import (DETAIL, INDIGO, INDIGO_L, INK, INK_L, OCHRE, OCHRE_L, OUTLINE, PAPER, SHELL, Part, blob, ellipse,
-                    limb, line, place, poly, rect)
+from svgkit import (DETAIL, INDIGO, INDIGO_L, INK, INK_L, OCHRE, OCHRE_L, OUTLINE, PAL, PAPER, SHELL, Part, blob, ellipse,
+                    limb, line, place, poly, rect, tint)
 
-GREEN_ON = "--green" in sys.argv
-GREEN = "#5F8242"                     # proposed, not approved
-GREEN_L = "#99AA7C"                   # its flat 60% over paper
-LEAF, LEAF_L = (GREEN, GREEN_L) if GREEN_ON else (INDIGO_L, INDIGO_L)
+LEAF, LEAF_L = PAL["betel_leaf"], tint("betel_leaf")
 
 
 def turn(parts, deg, at=(0, 0)):
@@ -46,7 +41,7 @@ def parcel(pid="parcel"):
     veins = [(line(*rib, smooth=True), OUTLINE, INK)]
     for pts in (((-30, -124), (50, -62), (126, 20), (162, 100)), ((66, -124), (128, -60), (164, 20), (170, 90)), ((-162, -60), (-70, -10), (30, 52), (118, 110))):
         veins.append((line(*pts, smooth=True), DETAIL, INK))
-    return [Part(pid, body, fill=LEAF_L if GREEN_ON else LEAF, details=under), Part(pid + "_tip", flap, fill=LEAF, details=veins)]
+    return [Part(pid, body, fill=LEAF_L, details=under), Part(pid + "_tip", flap, fill=LEAF, details=veins)]
 
 
 def roll(x, y, pid, r=52, run=(86, -58), dashed=False, colour=INK):
@@ -67,7 +62,7 @@ def roll(x, y, pid, r=52, run=(86, -58), dashed=False, colour=INK):
     core = blob([(-r * .38, r * .24, 1), (-r * .30, -r * .16), (r * .02, -r * .36), (r * .40, -r * .30, 1), (r * .10, r * .02)])
     core = affinity.translate(affinity.rotate(core, (x * 7 + y * 13) % 360, origin=(0, 0)), x, y)
     return [Part(pid + "_body", body, fill=LEAF, details=[(along(-r * .35), DETAIL, INK), (along(r * .3), DETAIL, INK)]),
-            Part(pid + "_end", face, fill=LEAF_L if GREEN_ON else LEAF, stroke=DETAIL, details=[(core, 0, OCHRE), (core.boundary, DETAIL, INK), (line(*spiral), DETAIL, INK)])]
+            Part(pid + "_end", face, fill=LEAF_L, stroke=DETAIL, details=[(core, 0, OCHRE), (core.boundary, DETAIL, INK), (line(*spiral), DETAIL, INK)])]
 
 
 def pile(x, y, pid, base=3, missing=0, gap=None, r=52):
@@ -123,7 +118,7 @@ def lime_dab(pid="dab"):
     return [Part(pid, g, fill=SHELL, details=[(line((-44, -30), (-6, -14), (36, -22), smooth=True), DETAIL, INK), (line((-70, 24), (-10, 38), (60, 26), smooth=True), DETAIL, INK)])]
 
 
-def tray(pid="tray"):
+def tray(pid="tray", empty=False):
     """A low footed tray, 440 wide, seen from the front: fresh leaves on one side, areca on the other. Contents stand behind the rim."""
     small = lambda parts, x, y, k, deg, pre: place(turn(parts, deg), x, y, k, prefix=f"{pid}_{pre}", stroke=DETAIL)
     out = []
@@ -131,8 +126,10 @@ def tray(pid="tray"):
         out += small(leaf(), x, y, .40, deg, f"l{i}_")
     for i, (x, y, k, deg) in enumerate(((96, -132, .36, 14), (44, -62, .36, 0), (160, -66, .36, 0))):
         out += small(areca_half() if i else areca_whole(), x, y, k, deg, f"a{i}_")
+    if empty:
+        out = [Part(pid + "_hollow", ellipse(0, -32, 222, 30), fill=OCHRE_L)]
     dish = blob([(-224, -30, 1), (224, -30, 1), (196, 22), (130, 42, 1), (-130, 42, 1), (-196, 22)])
-    return out + [Part(pid + "_foot", poly([(-80, 38), (80, 38), (104, 82), (-104, 82)]), fill=OCHRE), Part(pid, dish, fill=OCHRE, details=[(line((-222, -8), (222, -8)), DETAIL, INK)])] + small(leaf(), -122, -14, .30, 8, "front_")
+    return out + [Part(pid + "_foot", poly([(-80, 38), (80, 38), (104, 82), (-104, 82)]), fill=OCHRE), Part(pid, dish, fill=OCHRE, details=[(line((-222, -8), (222, -8)), DETAIL, INK)])] + ([] if empty else small(leaf(), -122, -14, .30, 8, "front_"))
 
 
 # ---------- hands ----------
