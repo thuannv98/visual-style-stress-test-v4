@@ -27,12 +27,12 @@ free = B.free
 LABELS = {s["id"]: {x["id"]: x for x in s["labels"]} for s in json.load(open(os.path.join(ROOT, "data/teeth_scenes.json"), encoding="utf-8"))}
 
 
-def write(name, parts, pad=0):
+def write(name, parts, pad=0, home="teeth/anim"):
     for p in parts:
         if not p.fill and p.stroke and p.shape.area > 1:
             p.fill = PAPER
     layers, _ = compile_scene(parts, 1.0)
-    path = os.path.join(ROOT, "frames/teeth/anim", name)
+    path = os.path.join(ROOT, "frames", home, name)
     top = HEAD if not pad else HEAD.replace(f'viewBox="0 0 {W} {H}" width="{W}" height="{H}"', f'viewBox="{-pad} {-pad} {W + 2 * pad} {H + 2 * pad}" width="{W + 2 * pad}" height="{H + 2 * pad}"')
     with open(path + "_fill.svg", "w", encoding="utf-8") as f:
         f.write(f'{top}<g>{"".join(x for _, x, _ in layers)}</g></svg>')
@@ -41,6 +41,8 @@ def write(name, parts, pad=0):
 
 
 class Beat:
+    home, stem, key, known = "teeth/anim", "Anim", "Teeth", LABELS  # another video overrides these
+
     def __init__(self, data):
         self.n, self.start = data["beat"], data["scene_start"]
         self.len = data["scene_end"] - data["scene_start"]
@@ -60,8 +62,8 @@ class Beat:
 
     def still(self, name, parts, pad=0, **kw):
         stem = f"b{self.n:02d}_{name}"
-        write(stem, parts, pad)
-        self.layers.append({"svg": f"teeth/anim/{stem}", **({"pad": pad} if pad else {}), **kw})
+        write(stem, parts, pad, self.home)
+        self.layers.append({"svg": f"{self.home}/{stem}", **({"pad": pad} if pad else {}), **kw})
 
     def cels(self, name, state, draw, t0=0.0, t1=None, pad=0, **kw):
         """Ten drawings a second of whatever state(t) says, each different state drawn once."""
@@ -71,9 +73,9 @@ class Beat:
             s = state(round(t0 + i / 10, 2))
             if s not in seen:
                 seen[s] = f"b{self.n:02d}_{name}_{len(seen)}"
-                write(seen[s], draw(s), pad)
-            order.append(f"teeth/anim/{seen[s]}")
-        lay = {"svg": f"teeth/anim/b{self.n:02d}_{name}", "cels": {"order": order, "start": round(t0, 2)}, **({"pad": pad} if pad else {}), **kw}
+                write(seen[s], draw(s), pad, self.home)
+            order.append(f"{self.home}/{seen[s]}")
+        lay = {"svg": f"{self.home}/b{self.n:02d}_{name}", "cels": {"order": order, "start": round(t0, 2)}, **({"pad": pad} if pad else {}), **kw}
         if t0 > 0:
             lay["in"] = round(t0, 2)
         if t1 is not None:
@@ -81,7 +83,7 @@ class Beat:
         self.layers.append(lay)
 
     def label(self, key, t=None, out=None, **kw):
-        x = dict(LABELS[f"Teeth{self.n:02d}"][key]) if key in LABELS.get(f"Teeth{self.n:02d}", {}) else {"id": key}
+        x = dict(self.known[f"{self.key}{self.n:02d}"][key]) if key in self.known.get(f"{self.key}{self.n:02d}", {}) else {"id": key}
         x.update(kw)
         if t is not None:
             x["in"] = round(t, 2)
@@ -113,7 +115,7 @@ class Beat:
             if near(c["at"]):
                 c["at"] = min(self.cuts, key=lambda t: abs(t - c["at"]))
         frames = round((self.start + self.len) * FPS) - round(self.start * FPS)
-        return {"id": f"Anim{self.n:02d}", "duration_sec": frames / FPS, "layers": self.layers, "labels": self.labels, **({"camera": self.cam} if self.cam else {})}
+        return {"id": f"{self.stem}{self.n:02d}", "duration_sec": frames / FPS, "layers": self.layers, "labels": self.labels, **({"camera": self.cam} if self.cam else {})}
 
 
 # ---------- helpers ----------

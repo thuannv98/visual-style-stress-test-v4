@@ -3,3 +3,5 @@ __pycache__
 .DS_Store
 frames/teeth/anim/
 out/anim*.mp4
+frames/betel/anim/
+out/betelmove*.mp4

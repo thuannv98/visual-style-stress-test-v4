@@ -1,0 +1,7979 @@
+[
+ {
+  "id": "BetelMove01",
+  "duration_sec": 6.766666666666667,
+  "layers": [
+   {
+    "svg": "betel/anim/b01_wall"
+   },
+   {
+    "svg": "betel/anim/b01_hands",
+    "pad": 300,
+    "path": [
+     [
+      0,
+      -150,
+      0
+     ],
+     [
+      1.5,
+      0,
+      0
+     ]
+    ]
+   },
+   {
+    "svg": "betel/anim/b01_parcel",
+    "cels": {
+     "order": [
+      "betel/anim/b01_parcel_0",
+      "betel/anim/b01_parcel_0",
+      "betel/anim/b01_parcel_0",
+      "betel/anim/b01_parcel_0",
+      "betel/anim/b01_parcel_0",
+      "betel/anim/b01_parcel_0",
+      "betel/anim/b01_parcel_0",
+      "betel/anim/b01_parcel_0",
+      "betel/anim/b01_parcel_0",
+      "betel/anim/b01_parcel_0",
+      "betel/anim/b01_parcel_0",
+      "betel/anim/b01_parcel_0",
+      "betel/anim/b01_parcel_0",
+      "betel/anim/b01_parcel_0",
+      "betel/anim/b01_parcel_0",
+      "betel/anim/b01_parcel_0",
+      "betel/anim/b01_parcel_0",
+      "betel/anim/b01_parcel_0",
+      "betel/anim/b01_parcel_0",
+      "betel/anim/b01_parcel_0",
+      "betel/anim/b01_parcel_0",
+      "betel/anim/b01_parcel_0",
+      "betel/anim/b01_parcel_0",
+      "betel/anim/b01_parcel_0",
+      "betel/anim/b01_parcel_0",
+      "betel/anim/b01_parcel_0",
+      "betel/anim/b01_parcel_0",
+      "betel/anim/b01_parcel_0",
+      "betel/anim/b01_parcel_0",
+      "betel/anim/b01_parcel_0",
+      "betel/anim/b01_parcel_0",
+      "betel/anim/b01_parcel_0",
+      "betel/anim/b01_parcel_0",
+      "betel/anim/b01_parcel_0",
+      "betel/anim/b01_parcel_1",
+      "betel/anim/b01_parcel_2",
+      "betel/anim/b01_parcel_3",
+      "betel/anim/b01_parcel_4",
+      "betel/anim/b01_parcel_4",
+      "betel/anim/b01_parcel_4",
+      "betel/anim/b01_parcel_4",
+      "betel/anim/b01_parcel_4",
+      "betel/anim/b01_parcel_4",
+      "betel/anim/b01_parcel_4",
+      "betel/anim/b01_parcel_4",
+      "betel/anim/b01_parcel_4",
+      "betel/anim/b01_parcel_4",
+      "betel/anim/b01_parcel_4",
+      "betel/anim/b01_parcel_4",
+      "betel/anim/b01_parcel_4",
+      "betel/anim/b01_parcel_3",
+      "betel/anim/b01_parcel_2",
+      "betel/anim/b01_parcel_1",
+      "betel/anim/b01_parcel_0",
+      "betel/anim/b01_parcel_0",
+      "betel/anim/b01_parcel_0",
+      "betel/anim/b01_parcel_0",
+      "betel/anim/b01_parcel_0",
+      "betel/anim/b01_parcel_0",
+      "betel/anim/b01_parcel_0",
+      "betel/anim/b01_parcel_0",
+      "betel/anim/b01_parcel_0",
+      "betel/anim/b01_parcel_0",
+      "betel/anim/b01_parcel_0",
+      "betel/anim/b01_parcel_0",
+      "betel/anim/b01_parcel_0",
+      "betel/anim/b01_parcel_0",
+      "betel/anim/b01_parcel_0",
+      "betel/anim/b01_parcel_0"
+     ],
+     "start": 0
+    },
+    "pad": 300,
+    "path": [
+     [
+      0,
+      -150,
+      0
+     ],
+     [
+      1.5,
+      0,
+      0
+     ]
+    ]
+   },
+   {
+    "svg": "betel/anim/b01_palm",
+    "pad": 100,
+    "path": [
+     [
+      0,
+      0,
+      1000
+     ],
+     [
+      4.25,
+      0,
+      1000
+     ],
+     [
+      4.9,
+      0,
+      0
+     ]
+    ]
+   }
+  ],
+  "labels": [],
+  "camera": [
+   {
+    "at": 0.0,
+    "in": 0.0,
+    "out": 6.77,
+    "from": 1.0,
+    "scale": 1.05,
+    "focus": [
+     960,
+     560
+    ]
+   }
+  ]
+ },
+ {
+  "id": "BetelMove02",
+  "duration_sec": 8.166666666666666,
+  "layers": [
+   {
+    "svg": "betel/anim/b02_wall"
+   },
+   {
+    "svg": "betel/anim/b02_hands",
+    "pad": 300,
+    "path": [
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      6.6,
+      0,
+      0
+     ],
+     [
+      7.7,
+      -150,
+      130
+     ]
+    ]
+   },
+   {
+    "svg": "betel/anim/b02_parcel",
+    "pad": 300,
+    "path": [
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      6.6,
+      0,
+      0
+     ],
+     [
+      7.7,
+      -150,
+      130
+     ]
+    ]
+   },
+   {
+    "svg": "betel/anim/b02_palm",
+    "pad": 300,
+    "path": [
+     [
+      0,
+      60,
+      0
+     ],
+     [
+      0.5,
+      0,
+      0
+     ],
+     [
+      1.41,
+      0,
+      0
+     ],
+     [
+      1.56,
+      -34,
+      0
+     ],
+     [
+      1.73,
+      26,
+      0
+     ],
+     [
+      1.72,
+      0,
+      0
+     ],
+     [
+      4.83,
+      0,
+      0
+     ],
+     [
+      5.33,
+      -110,
+      0
+     ]
+    ]
+   }
+  ],
+  "labels": [
+   {
+    "id": "where",
+    "text": "Indonesia",
+    "x": 60,
+    "y": 60,
+    "w": 300,
+    "h": 76,
+    "in": 2.66
+   }
+  ],
+  "camera": [
+   {
+    "at": 0.0,
+    "in": 2.6,
+    "out": 7.7,
+    "from": 1.0,
+    "scale": 1.06,
+    "focus": [
+     1000,
+     560
+    ]
+   }
+  ]
+ },
+ {
+  "id": "BetelMove03",
+  "duration_sec": 11.766666666666667,
+  "layers": [
+   {
+    "svg": "betel/anim/b03_wall",
+    "out": 2.4333,
+    "hardOut": true
+   },
+   {
+    "svg": "betel/anim/b03_giver",
+    "pad": 200,
+    "out": 2.4333,
+    "hardOut": true
+   },
+   {
+    "svg": "betel/anim/b03_taker",
+    "pad": 200,
+    "out": 2.4333,
+    "hardOut": true
+   },
+   {
+    "svg": "betel/anim/b03_gift",
+    "pad": 200,
+    "out": 2.4333,
+    "path": [
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0.75,
+      0,
+      0
+     ],
+     [
+      1.2,
+      440,
+      -90
+     ],
+     [
+      1.65,
+      890,
+      0
+     ]
+    ],
+    "hardOut": true
+   },
+   {
+    "svg": "betel/anim/b03_house",
+    "in": 2.4333,
+    "hardIn": true
+   },
+   {
+    "svg": "betel/anim/b03_man0",
+    "pad": 200,
+    "in": 2.4333,
+    "path": [
+     [
+      2.43,
+      0,
+      0
+     ],
+     [
+      9.79,
+      0,
+      0
+     ],
+     [
+      10.04,
+      -26,
+      0
+     ],
+     [
+      10.59,
+      -26,
+      0
+     ]
+    ],
+    "hardIn": true
+   },
+   {
+    "svg": "betel/anim/b03_man1",
+    "pad": 200,
+    "in": 2.4333,
+    "path": [
+     [
+      2.43,
+      0,
+      0
+     ],
+     [
+      9.69,
+      0,
+      0
+     ],
+     [
+      9.89,
+      -14,
+      0
+     ],
+     [
+      10.14,
+      14,
+      0
+     ],
+     [
+      10.39,
+      0,
+      0
+     ]
+    ],
+    "hardIn": true
+   },
+   {
+    "svg": "betel/anim/b03_man2",
+    "pad": 200,
+    "in": 2.4333,
+    "path": [
+     [
+      2.43,
+      0,
+      0
+     ],
+     [
+      9.79,
+      0,
+      0
+     ],
+     [
+      10.04,
+      26,
+      0
+     ],
+     [
+      10.59,
+      26,
+      0
+     ]
+    ],
+    "hardIn": true
+   },
+   {
+    "svg": "betel/anim/b03_plate0",
+    "cels": {
+     "order": [
+      "betel/anim/b03_plate0_0",
+      "betel/anim/b03_plate0_0",
+      "betel/anim/b03_plate0_1",
+      "betel/anim/b03_plate0_2",
+      "betel/anim/b03_plate0_2",
+      "betel/anim/b03_plate0_2",
+      "betel/anim/b03_plate0_2",
+      "betel/anim/b03_plate0_2",
+      "betel/anim/b03_plate0_2",
+      "betel/anim/b03_plate0_2",
+      "betel/anim/b03_plate0_2",
+      "betel/anim/b03_plate0_2",
+      "betel/anim/b03_plate0_2",
+      "betel/anim/b03_plate0_2",
+      "betel/anim/b03_plate0_2",
+      "betel/anim/b03_plate0_2",
+      "betel/anim/b03_plate0_2",
+      "betel/anim/b03_plate0_2",
+      "betel/anim/b03_plate0_2",
+      "betel/anim/b03_plate0_2",
+      "betel/anim/b03_plate0_2",
+      "betel/anim/b03_plate0_2",
+      "betel/anim/b03_plate0_2",
+      "betel/anim/b03_plate0_2",
+      "betel/anim/b03_plate0_2",
+      "betel/anim/b03_plate0_2",
+      "betel/anim/b03_plate0_2",
+      "betel/anim/b03_plate0_2",
+      "betel/anim/b03_plate0_2",
+      "betel/anim/b03_plate0_2",
+      "betel/anim/b03_plate0_2",
+      "betel/anim/b03_plate0_2",
+      "betel/anim/b03_plate0_2",
+      "betel/anim/b03_plate0_2",
+      "betel/anim/b03_plate0_2",
+      "betel/anim/b03_plate0_2",
+      "betel/anim/b03_plate0_2",
+      "betel/anim/b03_plate0_2",
+      "betel/anim/b03_plate0_2",
+      "betel/anim/b03_plate0_2",
+      "betel/anim/b03_plate0_2",
+      "betel/anim/b03_plate0_2",
+      "betel/anim/b03_plate0_2",
+      "betel/anim/b03_plate0_2",
+      "betel/anim/b03_plate0_2",
+      "betel/anim/b03_plate0_2",
+      "betel/anim/b03_plate0_2",
+      "betel/anim/b03_plate0_2",
+      "betel/anim/b03_plate0_2",
+      "betel/anim/b03_plate0_2",
+      "betel/anim/b03_plate0_2",
+      "betel/anim/b03_plate0_2",
+      "betel/anim/b03_plate0_2",
+      "betel/anim/b03_plate0_2",
+      "betel/anim/b03_plate0_2",
+      "betel/anim/b03_plate0_2",
+      "betel/anim/b03_plate0_2",
+      "betel/anim/b03_plate0_2",
+      "betel/anim/b03_plate0_2",
+      "betel/anim/b03_plate0_2",
+      "betel/anim/b03_plate0_2",
+      "betel/anim/b03_plate0_2",
+      "betel/anim/b03_plate0_2",
+      "betel/anim/b03_plate0_2",
+      "betel/anim/b03_plate0_2",
+      "betel/anim/b03_plate0_2",
+      "betel/anim/b03_plate0_2",
+      "betel/anim/b03_plate0_2",
+      "betel/anim/b03_plate0_2",
+      "betel/anim/b03_plate0_2",
+      "betel/anim/b03_plate0_2",
+      "betel/anim/b03_plate0_2",
+      "betel/anim/b03_plate0_2",
+      "betel/anim/b03_plate0_2",
+      "betel/anim/b03_plate0_2",
+      "betel/anim/b03_plate0_2",
+      "betel/anim/b03_plate0_2",
+      "betel/anim/b03_plate0_2",
+      "betel/anim/b03_plate0_2",
+      "betel/anim/b03_plate0_2",
+      "betel/anim/b03_plate0_2",
+      "betel/anim/b03_plate0_2",
+      "betel/anim/b03_plate0_2",
+      "betel/anim/b03_plate0_2",
+      "betel/anim/b03_plate0_2",
+      "betel/anim/b03_plate0_2",
+      "betel/anim/b03_plate0_2",
+      "betel/anim/b03_plate0_2",
+      "betel/anim/b03_plate0_2"
+     ],
+     "start": 2.98
+    },
+    "in": 2.98
+   },
+   {
+    "svg": "betel/anim/b03_stack0",
+    "cels": {
+     "order": [
+      "betel/anim/b03_stack0_0",
+      "betel/anim/b03_stack0_1",
+      "betel/anim/b03_stack0_2",
+      "betel/anim/b03_stack0_2",
+      "betel/anim/b03_stack0_2",
+      "betel/anim/b03_stack0_2",
+      "betel/anim/b03_stack0_2",
+      "betel/anim/b03_stack0_2",
+      "betel/anim/b03_stack0_2",
+      "betel/anim/b03_stack0_2",
+      "betel/anim/b03_stack0_2",
+      "betel/anim/b03_stack0_2",
+      "betel/anim/b03_stack0_2",
+      "betel/anim/b03_stack0_2",
+      "betel/anim/b03_stack0_2",
+      "betel/anim/b03_stack0_2",
+      "betel/anim/b03_stack0_2",
+      "betel/anim/b03_stack0_2",
+      "betel/anim/b03_stack0_2",
+      "betel/anim/b03_stack0_2",
+      "betel/anim/b03_stack0_2",
+      "betel/anim/b03_stack0_2",
+      "betel/anim/b03_stack0_2",
+      "betel/anim/b03_stack0_2",
+      "betel/anim/b03_stack0_2",
+      "betel/anim/b03_stack0_2",
+      "betel/anim/b03_stack0_2",
+      "betel/anim/b03_stack0_2",
+      "betel/anim/b03_stack0_2",
+      "betel/anim/b03_stack0_2",
+      "betel/anim/b03_stack0_2",
+      "betel/anim/b03_stack0_2",
+      "betel/anim/b03_stack0_2",
+      "betel/anim/b03_stack0_2",
+      "betel/anim/b03_stack0_2",
+      "betel/anim/b03_stack0_2",
+      "betel/anim/b03_stack0_2",
+      "betel/anim/b03_stack0_2",
+      "betel/anim/b03_stack0_2",
+      "betel/anim/b03_stack0_2",
+      "betel/anim/b03_stack0_2",
+      "betel/anim/b03_stack0_2",
+      "betel/anim/b03_stack0_2",
+      "betel/anim/b03_stack0_2",
+      "betel/anim/b03_stack0_2",
+      "betel/anim/b03_stack0_2",
+      "betel/anim/b03_stack0_2",
+      "betel/anim/b03_stack0_2",
+      "betel/anim/b03_stack0_2",
+      "betel/anim/b03_stack0_2",
+      "betel/anim/b03_stack0_2",
+      "betel/anim/b03_stack0_2",
+      "betel/anim/b03_stack0_2",
+      "betel/anim/b03_stack0_2",
+      "betel/anim/b03_stack0_2",
+      "betel/anim/b03_stack0_2",
+      "betel/anim/b03_stack0_2",
+      "betel/anim/b03_stack0_2",
+      "betel/anim/b03_stack0_2",
+      "betel/anim/b03_stack0_2",
+      "betel/anim/b03_stack0_2",
+      "betel/anim/b03_stack0_2",
+      "betel/anim/b03_stack0_2",
+      "betel/anim/b03_stack0_2",
+      "betel/anim/b03_stack0_2",
+      "betel/anim/b03_stack0_2",
+      "betel/anim/b03_stack0_2",
+      "betel/anim/b03_stack0_2",
+      "betel/anim/b03_stack0_2",
+      "betel/anim/b03_stack0_2"
+     ],
+     "start": 4.88
+    },
+    "in": 4.88
+   },
+   {
+    "svg": "betel/anim/b03_plate1",
+    "cels": {
+     "order": [
+      "betel/anim/b03_plate1_0",
+      "betel/anim/b03_plate1_0",
+      "betel/anim/b03_plate1_1",
+      "betel/anim/b03_plate1_2",
+      "betel/anim/b03_plate1_2",
+      "betel/anim/b03_plate1_2",
+      "betel/anim/b03_plate1_2",
+      "betel/anim/b03_plate1_2",
+      "betel/anim/b03_plate1_2",
+      "betel/anim/b03_plate1_2",
+      "betel/anim/b03_plate1_2",
+      "betel/anim/b03_plate1_2",
+      "betel/anim/b03_plate1_2",
+      "betel/anim/b03_plate1_2",
+      "betel/anim/b03_plate1_2",
+      "betel/anim/b03_plate1_2",
+      "betel/anim/b03_plate1_2",
+      "betel/anim/b03_plate1_2",
+      "betel/anim/b03_plate1_2",
+      "betel/anim/b03_plate1_2",
+      "betel/anim/b03_plate1_2",
+      "betel/anim/b03_plate1_2",
+      "betel/anim/b03_plate1_2",
+      "betel/anim/b03_plate1_2",
+      "betel/anim/b03_plate1_2",
+      "betel/anim/b03_plate1_2",
+      "betel/anim/b03_plate1_2",
+      "betel/anim/b03_plate1_2",
+      "betel/anim/b03_plate1_2",
+      "betel/anim/b03_plate1_2",
+      "betel/anim/b03_plate1_2",
+      "betel/anim/b03_plate1_2",
+      "betel/anim/b03_plate1_2",
+      "betel/anim/b03_plate1_2",
+      "betel/anim/b03_plate1_2",
+      "betel/anim/b03_plate1_2",
+      "betel/anim/b03_plate1_2",
+      "betel/anim/b03_plate1_2",
+      "betel/anim/b03_plate1_2",
+      "betel/anim/b03_plate1_2",
+      "betel/anim/b03_plate1_2",
+      "betel/anim/b03_plate1_2",
+      "betel/anim/b03_plate1_2",
+      "betel/anim/b03_plate1_2",
+      "betel/anim/b03_plate1_2",
+      "betel/anim/b03_plate1_2",
+      "betel/anim/b03_plate1_2",
+      "betel/anim/b03_plate1_2",
+      "betel/anim/b03_plate1_2",
+      "betel/anim/b03_plate1_2",
+      "betel/anim/b03_plate1_2",
+      "betel/anim/b03_plate1_2",
+      "betel/anim/b03_plate1_2",
+      "betel/anim/b03_plate1_2",
+      "betel/anim/b03_plate1_2",
+      "betel/anim/b03_plate1_2",
+      "betel/anim/b03_plate1_2",
+      "betel/anim/b03_plate1_2",
+      "betel/anim/b03_plate1_2",
+      "betel/anim/b03_plate1_2",
+      "betel/anim/b03_plate1_2",
+      "betel/anim/b03_plate1_2",
+      "betel/anim/b03_plate1_2",
+      "betel/anim/b03_plate1_2",
+      "betel/anim/b03_plate1_2",
+      "betel/anim/b03_plate1_2",
+      "betel/anim/b03_plate1_2",
+      "betel/anim/b03_plate1_2",
+      "betel/anim/b03_plate1_2",
+      "betel/anim/b03_plate1_2",
+      "betel/anim/b03_plate1_2",
+      "betel/anim/b03_plate1_2",
+      "betel/anim/b03_plate1_2",
+      "betel/anim/b03_plate1_2",
+      "betel/anim/b03_plate1_2",
+      "betel/anim/b03_plate1_2",
+      "betel/anim/b03_plate1_2",
+      "betel/anim/b03_plate1_2",
+      "betel/anim/b03_plate1_2",
+      "betel/anim/b03_plate1_2",
+      "betel/anim/b03_plate1_2",
+      "betel/anim/b03_plate1_2",
+      "betel/anim/b03_plate1_2",
+      "betel/anim/b03_plate1_2",
+      "betel/anim/b03_plate1_2"
+     ],
+     "start": 3.43
+    },
+    "in": 3.43
+   },
+   {
+    "svg": "betel/anim/b03_stack1",
+    "cels": {
+     "order": [
+      "betel/anim/b03_stack1_0",
+      "betel/anim/b03_stack1_1",
+      "betel/anim/b03_stack1_2",
+      "betel/anim/b03_stack1_2",
+      "betel/anim/b03_stack1_2",
+      "betel/anim/b03_stack1_2",
+      "betel/anim/b03_stack1_2",
+      "betel/anim/b03_stack1_2",
+      "betel/anim/b03_stack1_2",
+      "betel/anim/b03_stack1_2",
+      "betel/anim/b03_stack1_2",
+      "betel/anim/b03_stack1_2",
+      "betel/anim/b03_stack1_2",
+      "betel/anim/b03_stack1_2",
+      "betel/anim/b03_stack1_2",
+      "betel/anim/b03_stack1_2",
+      "betel/anim/b03_stack1_2",
+      "betel/anim/b03_stack1_2",
+      "betel/anim/b03_stack1_2",
+      "betel/anim/b03_stack1_2",
+      "betel/anim/b03_stack1_2",
+      "betel/anim/b03_stack1_2",
+      "betel/anim/b03_stack1_2",
+      "betel/anim/b03_stack1_2",
+      "betel/anim/b03_stack1_2",
+      "betel/anim/b03_stack1_2",
+      "betel/anim/b03_stack1_2",
+      "betel/anim/b03_stack1_2",
+      "betel/anim/b03_stack1_2",
+      "betel/anim/b03_stack1_2",
+      "betel/anim/b03_stack1_2",
+      "betel/anim/b03_stack1_2",
+      "betel/anim/b03_stack1_2",
+      "betel/anim/b03_stack1_2",
+      "betel/anim/b03_stack1_2",
+      "betel/anim/b03_stack1_2",
+      "betel/anim/b03_stack1_2",
+      "betel/anim/b03_stack1_2",
+      "betel/anim/b03_stack1_2",
+      "betel/anim/b03_stack1_2",
+      "betel/anim/b03_stack1_2",
+      "betel/anim/b03_stack1_2",
+      "betel/anim/b03_stack1_2",
+      "betel/anim/b03_stack1_2",
+      "betel/anim/b03_stack1_2",
+      "betel/anim/b03_stack1_2",
+      "betel/anim/b03_stack1_2",
+      "betel/anim/b03_stack1_2",
+      "betel/anim/b03_stack1_2",
+      "betel/anim/b03_stack1_2",
+      "betel/anim/b03_stack1_2",
+      "betel/anim/b03_stack1_2",
+      "betel/anim/b03_stack1_2",
+      "betel/anim/b03_stack1_2",
+      "betel/anim/b03_stack1_2",
+      "betel/anim/b03_stack1_2",
+      "betel/anim/b03_stack1_2",
+      "betel/anim/b03_stack1_2",
+      "betel/anim/b03_stack1_2",
+      "betel/anim/b03_stack1_2",
+      "betel/anim/b03_stack1_2"
+     ],
+     "start": 5.78
+    },
+    "in": 5.78
+   },
+   {
+    "svg": "betel/anim/b03_plate2",
+    "cels": {
+     "order": [
+      "betel/anim/b03_plate2_0",
+      "betel/anim/b03_plate2_0",
+      "betel/anim/b03_plate2_1",
+      "betel/anim/b03_plate2_2",
+      "betel/anim/b03_plate2_2",
+      "betel/anim/b03_plate2_2",
+      "betel/anim/b03_plate2_2",
+      "betel/anim/b03_plate2_2",
+      "betel/anim/b03_plate2_2",
+      "betel/anim/b03_plate2_2",
+      "betel/anim/b03_plate2_2",
+      "betel/anim/b03_plate2_2",
+      "betel/anim/b03_plate2_2",
+      "betel/anim/b03_plate2_2",
+      "betel/anim/b03_plate2_2",
+      "betel/anim/b03_plate2_2",
+      "betel/anim/b03_plate2_2",
+      "betel/anim/b03_plate2_2",
+      "betel/anim/b03_plate2_2",
+      "betel/anim/b03_plate2_2",
+      "betel/anim/b03_plate2_2",
+      "betel/anim/b03_plate2_2",
+      "betel/anim/b03_plate2_2",
+      "betel/anim/b03_plate2_2",
+      "betel/anim/b03_plate2_2",
+      "betel/anim/b03_plate2_2",
+      "betel/anim/b03_plate2_2",
+      "betel/anim/b03_plate2_2",
+      "betel/anim/b03_plate2_2",
+      "betel/anim/b03_plate2_2",
+      "betel/anim/b03_plate2_2",
+      "betel/anim/b03_plate2_2",
+      "betel/anim/b03_plate2_2",
+      "betel/anim/b03_plate2_2",
+      "betel/anim/b03_plate2_2",
+      "betel/anim/b03_plate2_2",
+      "betel/anim/b03_plate2_2",
+      "betel/anim/b03_plate2_2",
+      "betel/anim/b03_plate2_2",
+      "betel/anim/b03_plate2_2",
+      "betel/anim/b03_plate2_2",
+      "betel/anim/b03_plate2_2",
+      "betel/anim/b03_plate2_2",
+      "betel/anim/b03_plate2_2",
+      "betel/anim/b03_plate2_2",
+      "betel/anim/b03_plate2_2",
+      "betel/anim/b03_plate2_2",
+      "betel/anim/b03_plate2_2",
+      "betel/anim/b03_plate2_2",
+      "betel/anim/b03_plate2_2",
+      "betel/anim/b03_plate2_2",
+      "betel/anim/b03_plate2_2",
+      "betel/anim/b03_plate2_2",
+      "betel/anim/b03_plate2_2",
+      "betel/anim/b03_plate2_2",
+      "betel/anim/b03_plate2_2",
+      "betel/anim/b03_plate2_2",
+      "betel/anim/b03_plate2_2",
+      "betel/anim/b03_plate2_2",
+      "betel/anim/b03_plate2_2",
+      "betel/anim/b03_plate2_2",
+      "betel/anim/b03_plate2_2",
+      "betel/anim/b03_plate2_2",
+      "betel/anim/b03_plate2_2",
+      "betel/anim/b03_plate2_2",
+      "betel/anim/b03_plate2_2",
+      "betel/anim/b03_plate2_2",
+      "betel/anim/b03_plate2_2",
+      "betel/anim/b03_plate2_2",
+      "betel/anim/b03_plate2_2",
+      "betel/anim/b03_plate2_2",
+      "betel/anim/b03_plate2_2",
+      "betel/anim/b03_plate2_2",
+      "betel/anim/b03_plate2_2",
+      "betel/anim/b03_plate2_2",
+      "betel/anim/b03_plate2_2",
+      "betel/anim/b03_plate2_2",
+      "betel/anim/b03_plate2_2",
+      "betel/anim/b03_plate2_2",
+      "betel/anim/b03_plate2_2"
+     ],
+     "start": 3.88
+    },
+    "in": 3.88
+   },
+   {
+    "svg": "betel/anim/b03_stack2",
+    "cels": {
+     "order": [
+      "betel/anim/b03_stack2_0",
+      "betel/anim/b03_stack2_1",
+      "betel/anim/b03_stack2_2",
+      "betel/anim/b03_stack2_2",
+      "betel/anim/b03_stack2_2",
+      "betel/anim/b03_stack2_2",
+      "betel/anim/b03_stack2_2",
+      "betel/anim/b03_stack2_2",
+      "betel/anim/b03_stack2_2",
+      "betel/anim/b03_stack2_2",
+      "betel/anim/b03_stack2_2",
+      "betel/anim/b03_stack2_2",
+      "betel/anim/b03_stack2_2",
+      "betel/anim/b03_stack2_2",
+      "betel/anim/b03_stack2_2",
+      "betel/anim/b03_stack2_2",
+      "betel/anim/b03_stack2_2",
+      "betel/anim/b03_stack2_2",
+      "betel/anim/b03_stack2_2",
+      "betel/anim/b03_stack2_2",
+      "betel/anim/b03_stack2_2",
+      "betel/anim/b03_stack2_2",
+      "betel/anim/b03_stack2_2",
+      "betel/anim/b03_stack2_2",
+      "betel/anim/b03_stack2_2",
+      "betel/anim/b03_stack2_2",
+      "betel/anim/b03_stack2_2",
+      "betel/anim/b03_stack2_2",
+      "betel/anim/b03_stack2_2",
+      "betel/anim/b03_stack2_2",
+      "betel/anim/b03_stack2_2",
+      "betel/anim/b03_stack2_2",
+      "betel/anim/b03_stack2_2",
+      "betel/anim/b03_stack2_2",
+      "betel/anim/b03_stack2_2",
+      "betel/anim/b03_stack2_2",
+      "betel/anim/b03_stack2_2",
+      "betel/anim/b03_stack2_2",
+      "betel/anim/b03_stack2_2",
+      "betel/anim/b03_stack2_2",
+      "betel/anim/b03_stack2_2",
+      "betel/anim/b03_stack2_2",
+      "betel/anim/b03_stack2_2",
+      "betel/anim/b03_stack2_2",
+      "betel/anim/b03_stack2_2",
+      "betel/anim/b03_stack2_2",
+      "betel/anim/b03_stack2_2",
+      "betel/anim/b03_stack2_2",
+      "betel/anim/b03_stack2_2",
+      "betel/anim/b03_stack2_2",
+      "betel/anim/b03_stack2_2",
+      "betel/anim/b03_stack2_2"
+     ],
+     "start": 6.68
+    },
+    "in": 6.68
+   },
+   {
+    "svg": "betel/anim/b03_gap",
+    "cels": {
+     "order": [
+      "betel/anim/b03_gap_0",
+      "betel/anim/b03_gap_0",
+      "betel/anim/b03_gap_0",
+      "betel/anim/b03_gap_0",
+      "betel/anim/b03_gap_1",
+      "betel/anim/b03_gap_1",
+      "betel/anim/b03_gap_1",
+      "betel/anim/b03_gap_0",
+      "betel/anim/b03_gap_0",
+      "betel/anim/b03_gap_0",
+      "betel/anim/b03_gap_1",
+      "betel/anim/b03_gap_1",
+      "betel/anim/b03_gap_1",
+      "betel/anim/b03_gap_1",
+      "betel/anim/b03_gap_0",
+      "betel/anim/b03_gap_0",
+      "betel/anim/b03_gap_0",
+      "betel/anim/b03_gap_0",
+      "betel/anim/b03_gap_0",
+      "betel/anim/b03_gap_0",
+      "betel/anim/b03_gap_0",
+      "betel/anim/b03_gap_0",
+      "betel/anim/b03_gap_0",
+      "betel/anim/b03_gap_0",
+      "betel/anim/b03_gap_0",
+      "betel/anim/b03_gap_0",
+      "betel/anim/b03_gap_0",
+      "betel/anim/b03_gap_0",
+      "betel/anim/b03_gap_0",
+      "betel/anim/b03_gap_0",
+      "betel/anim/b03_gap_0",
+      "betel/anim/b03_gap_0",
+      "betel/anim/b03_gap_0",
+      "betel/anim/b03_gap_0",
+      "betel/anim/b03_gap_0",
+      "betel/anim/b03_gap_0",
+      "betel/anim/b03_gap_0",
+      "betel/anim/b03_gap_0",
+      "betel/anim/b03_gap_0",
+      "betel/anim/b03_gap_0",
+      "betel/anim/b03_gap_0",
+      "betel/anim/b03_gap_0"
+     ],
+     "start": 7.65
+    },
+    "in": 7.65
+   }
+  ],
+  "labels": [
+   {
+    "id": "short",
+    "text": "One short",
+    "x": 1172,
+    "y": 800,
+    "w": 270,
+    "h": 76,
+    "focal": true,
+    "in": 7.9
+   },
+   {
+    "id": "where",
+    "text": "Vietnam",
+    "x": 525,
+    "y": 26,
+    "w": 240,
+    "h": 76,
+    "in": 4.36
+   }
+  ],
+  "camera": [
+   {
+    "at": 2.4333,
+    "in": 7.45,
+    "out": 11.74,
+    "from": 1.0,
+    "scale": 1.14,
+    "focus": [
+     960,
+     800
+    ]
+   }
+  ]
+ },
+ {
+  "id": "BetelMove04",
+  "duration_sec": 4.633333333333334,
+  "layers": [
+   {
+    "svg": "betel/anim/b04_parcel",
+    "cels": {
+     "order": [
+      "betel/anim/b04_parcel_0",
+      "betel/anim/b04_parcel_1",
+      "betel/anim/b04_parcel_2",
+      "betel/anim/b04_parcel_3",
+      "betel/anim/b04_parcel_4",
+      "betel/anim/b04_parcel_5",
+      "betel/anim/b04_parcel_6",
+      "betel/anim/b04_parcel_7",
+      "betel/anim/b04_parcel_7",
+      "betel/anim/b04_parcel_7",
+      "betel/anim/b04_parcel_7",
+      "betel/anim/b04_parcel_7",
+      "betel/anim/b04_parcel_6",
+      "betel/anim/b04_parcel_5",
+      "betel/anim/b04_parcel_4",
+      "betel/anim/b04_parcel_3",
+      "betel/anim/b04_parcel_2",
+      "betel/anim/b04_parcel_1",
+      "betel/anim/b04_parcel_0",
+      "betel/anim/b04_parcel_8",
+      "betel/anim/b04_parcel_9",
+      "betel/anim/b04_parcel_10",
+      "betel/anim/b04_parcel_11",
+      "betel/anim/b04_parcel_12",
+      "betel/anim/b04_parcel_13",
+      "betel/anim/b04_parcel_14",
+      "betel/anim/b04_parcel_14",
+      "betel/anim/b04_parcel_14",
+      "betel/anim/b04_parcel_14",
+      "betel/anim/b04_parcel_14",
+      "betel/anim/b04_parcel_13",
+      "betel/anim/b04_parcel_12",
+      "betel/anim/b04_parcel_11",
+      "betel/anim/b04_parcel_11",
+      "betel/anim/b04_parcel_9",
+      "betel/anim/b04_parcel_8",
+      "betel/anim/b04_parcel_0",
+      "betel/anim/b04_parcel_1",
+      "betel/anim/b04_parcel_2",
+      "betel/anim/b04_parcel_3",
+      "betel/anim/b04_parcel_4",
+      "betel/anim/b04_parcel_5",
+      "betel/anim/b04_parcel_6",
+      "betel/anim/b04_parcel_7",
+      "betel/anim/b04_parcel_7",
+      "betel/anim/b04_parcel_7",
+      "betel/anim/b04_parcel_7",
+      "betel/anim/b04_parcel_7"
+     ],
+     "start": 0.0
+    }
+   }
+  ],
+  "labels": [],
+  "camera": [
+   {
+    "at": 0.0,
+    "in": 0.1,
+    "out": 4.13,
+    "from": 1.0,
+    "scale": 2.5,
+    "focus": [
+     960,
+     540
+    ]
+   }
+  ]
+ },
+ {
+  "id": "BetelMove05",
+  "duration_sec": 11.566666666666666,
+  "layers": [
+   {
+    "svg": "betel/anim/b05_parcel",
+    "cels": {
+     "order": [
+      "betel/anim/b05_parcel_0",
+      "betel/anim/b05_parcel_0",
+      "betel/anim/b05_parcel_0",
+      "betel/anim/b05_parcel_0",
+      "betel/anim/b05_parcel_0",
+      "betel/anim/b05_parcel_0",
+      "betel/anim/b05_parcel_0",
+      "betel/anim/b05_parcel_0",
+      "betel/anim/b05_parcel_0",
+      "betel/anim/b05_parcel_0",
+      "betel/anim/b05_parcel_0",
+      "betel/anim/b05_parcel_0",
+      "betel/anim/b05_parcel_0",
+      "betel/anim/b05_parcel_0",
+      "betel/anim/b05_parcel_0",
+      "betel/anim/b05_parcel_1",
+      "betel/anim/b05_parcel_2",
+      "betel/anim/b05_parcel_0",
+      "betel/anim/b05_parcel_0",
+      "betel/anim/b05_parcel_0",
+      "betel/anim/b05_parcel_0",
+      "betel/anim/b05_parcel_0",
+      "betel/anim/b05_parcel_0",
+      "betel/anim/b05_parcel_0",
+      "betel/anim/b05_parcel_0",
+      "betel/anim/b05_parcel_0",
+      "betel/anim/b05_parcel_0",
+      "betel/anim/b05_parcel_0",
+      "betel/anim/b05_parcel_0",
+      "betel/anim/b05_parcel_0",
+      "betel/anim/b05_parcel_0",
+      "betel/anim/b05_parcel_0",
+      "betel/anim/b05_parcel_0",
+      "betel/anim/b05_parcel_0",
+      "betel/anim/b05_parcel_0",
+      "betel/anim/b05_parcel_0",
+      "betel/anim/b05_parcel_0",
+      "betel/anim/b05_parcel_0",
+      "betel/anim/b05_parcel_0",
+      "betel/anim/b05_parcel_0",
+      "betel/anim/b05_parcel_0",
+      "betel/anim/b05_parcel_0",
+      "betel/anim/b05_parcel_0",
+      "betel/anim/b05_parcel_0",
+      "betel/anim/b05_parcel_0",
+      "betel/anim/b05_parcel_0",
+      "betel/anim/b05_parcel_0",
+      "betel/anim/b05_parcel_0",
+      "betel/anim/b05_parcel_0",
+      "betel/anim/b05_parcel_0",
+      "betel/anim/b05_parcel_0",
+      "betel/anim/b05_parcel_0",
+      "betel/anim/b05_parcel_0",
+      "betel/anim/b05_parcel_0",
+      "betel/anim/b05_parcel_0",
+      "betel/anim/b05_parcel_0",
+      "betel/anim/b05_parcel_0",
+      "betel/anim/b05_parcel_0",
+      "betel/anim/b05_parcel_0",
+      "betel/anim/b05_parcel_0",
+      "betel/anim/b05_parcel_0",
+      "betel/anim/b05_parcel_0",
+      "betel/anim/b05_parcel_0",
+      "betel/anim/b05_parcel_0",
+      "betel/anim/b05_parcel_0",
+      "betel/anim/b05_parcel_0",
+      "betel/anim/b05_parcel_0",
+      "betel/anim/b05_parcel_0",
+      "betel/anim/b05_parcel_0",
+      "betel/anim/b05_parcel_0",
+      "betel/anim/b05_parcel_0",
+      "betel/anim/b05_parcel_0",
+      "betel/anim/b05_parcel_0",
+      "betel/anim/b05_parcel_0",
+      "betel/anim/b05_parcel_0",
+      "betel/anim/b05_parcel_0",
+      "betel/anim/b05_parcel_0",
+      "betel/anim/b05_parcel_0",
+      "betel/anim/b05_parcel_0",
+      "betel/anim/b05_parcel_0",
+      "betel/anim/b05_parcel_0",
+      "betel/anim/b05_parcel_0",
+      "betel/anim/b05_parcel_0",
+      "betel/anim/b05_parcel_0",
+      "betel/anim/b05_parcel_0",
+      "betel/anim/b05_parcel_0",
+      "betel/anim/b05_parcel_0",
+      "betel/anim/b05_parcel_0",
+      "betel/anim/b05_parcel_0",
+      "betel/anim/b05_parcel_0",
+      "betel/anim/b05_parcel_0",
+      "betel/anim/b05_parcel_0",
+      "betel/anim/b05_parcel_0",
+      "betel/anim/b05_parcel_0",
+      "betel/anim/b05_parcel_0",
+      "betel/anim/b05_parcel_0",
+      "betel/anim/b05_parcel_1",
+      "betel/anim/b05_parcel_3",
+      "betel/anim/b05_parcel_2",
+      "betel/anim/b05_parcel_2",
+      "betel/anim/b05_parcel_3",
+      "betel/anim/b05_parcel_0",
+      "betel/anim/b05_parcel_1",
+      "betel/anim/b05_parcel_3",
+      "betel/anim/b05_parcel_3",
+      "betel/anim/b05_parcel_2",
+      "betel/anim/b05_parcel_3",
+      "betel/anim/b05_parcel_0",
+      "betel/anim/b05_parcel_0",
+      "betel/anim/b05_parcel_0",
+      "betel/anim/b05_parcel_0",
+      "betel/anim/b05_parcel_0",
+      "betel/anim/b05_parcel_0",
+      "betel/anim/b05_parcel_0",
+      "betel/anim/b05_parcel_0",
+      "betel/anim/b05_parcel_0",
+      "betel/anim/b05_parcel_0"
+     ],
+     "start": 0.0
+    },
+    "pad": 800,
+    "path": [
+     [
+      0,
+      725,
+      0
+     ],
+     [
+      1.53,
+      725,
+      0
+     ],
+     [
+      2.13,
+      0,
+      0
+     ]
+    ]
+   },
+   {
+    "svg": "betel/anim/b05_arrow",
+    "wipe": {
+     "from": 440,
+     "to": 530,
+     "start": 2.18,
+     "end": 2.58
+    },
+    "in": 2.18
+   },
+   {
+    "svg": "betel/anim/b05_leafs",
+    "cels": {
+     "order": [
+      "betel/anim/b05_leafs_0",
+      "betel/anim/b05_leafs_1",
+      "betel/anim/b05_leafs_2",
+      "betel/anim/b05_leafs_2",
+      "betel/anim/b05_leafs_2",
+      "betel/anim/b05_leafs_2",
+      "betel/anim/b05_leafs_2",
+      "betel/anim/b05_leafs_2",
+      "betel/anim/b05_leafs_2",
+      "betel/anim/b05_leafs_2",
+      "betel/anim/b05_leafs_2",
+      "betel/anim/b05_leafs_2",
+      "betel/anim/b05_leafs_2",
+      "betel/anim/b05_leafs_2",
+      "betel/anim/b05_leafs_2",
+      "betel/anim/b05_leafs_2",
+      "betel/anim/b05_leafs_2",
+      "betel/anim/b05_leafs_2",
+      "betel/anim/b05_leafs_2",
+      "betel/anim/b05_leafs_2",
+      "betel/anim/b05_leafs_2",
+      "betel/anim/b05_leafs_2",
+      "betel/anim/b05_leafs_2",
+      "betel/anim/b05_leafs_2",
+      "betel/anim/b05_leafs_2",
+      "betel/anim/b05_leafs_2",
+      "betel/anim/b05_leafs_2",
+      "betel/anim/b05_leafs_2",
+      "betel/anim/b05_leafs_2",
+      "betel/anim/b05_leafs_2",
+      "betel/anim/b05_leafs_2",
+      "betel/anim/b05_leafs_2",
+      "betel/anim/b05_leafs_2",
+      "betel/anim/b05_leafs_2",
+      "betel/anim/b05_leafs_2",
+      "betel/anim/b05_leafs_2",
+      "betel/anim/b05_leafs_2",
+      "betel/anim/b05_leafs_2",
+      "betel/anim/b05_leafs_2",
+      "betel/anim/b05_leafs_2",
+      "betel/anim/b05_leafs_2",
+      "betel/anim/b05_leafs_2",
+      "betel/anim/b05_leafs_2",
+      "betel/anim/b05_leafs_2",
+      "betel/anim/b05_leafs_2",
+      "betel/anim/b05_leafs_2",
+      "betel/anim/b05_leafs_2",
+      "betel/anim/b05_leafs_2",
+      "betel/anim/b05_leafs_2",
+      "betel/anim/b05_leafs_2",
+      "betel/anim/b05_leafs_2",
+      "betel/anim/b05_leafs_2",
+      "betel/anim/b05_leafs_2",
+      "betel/anim/b05_leafs_2",
+      "betel/anim/b05_leafs_2",
+      "betel/anim/b05_leafs_2",
+      "betel/anim/b05_leafs_2",
+      "betel/anim/b05_leafs_2",
+      "betel/anim/b05_leafs_2",
+      "betel/anim/b05_leafs_2",
+      "betel/anim/b05_leafs_2",
+      "betel/anim/b05_leafs_2",
+      "betel/anim/b05_leafs_2",
+      "betel/anim/b05_leafs_2",
+      "betel/anim/b05_leafs_2",
+      "betel/anim/b05_leafs_2",
+      "betel/anim/b05_leafs_2",
+      "betel/anim/b05_leafs_2",
+      "betel/anim/b05_leafs_2",
+      "betel/anim/b05_leafs_2",
+      "betel/anim/b05_leafs_2",
+      "betel/anim/b05_leafs_2",
+      "betel/anim/b05_leafs_2",
+      "betel/anim/b05_leafs_2",
+      "betel/anim/b05_leafs_2",
+      "betel/anim/b05_leafs_2",
+      "betel/anim/b05_leafs_2",
+      "betel/anim/b05_leafs_2",
+      "betel/anim/b05_leafs_2",
+      "betel/anim/b05_leafs_2",
+      "betel/anim/b05_leafs_2",
+      "betel/anim/b05_leafs_2",
+      "betel/anim/b05_leafs_2",
+      "betel/anim/b05_leafs_2",
+      "betel/anim/b05_leafs_2",
+      "betel/anim/b05_leafs_2",
+      "betel/anim/b05_leafs_2",
+      "betel/anim/b05_leafs_2",
+      "betel/anim/b05_leafs_2",
+      "betel/anim/b05_leafs_2"
+     ],
+     "start": 2.68
+    },
+    "in": 2.68
+   },
+   {
+    "svg": "betel/anim/b05_vine",
+    "cels": {
+     "order": [
+      "betel/anim/b05_vine_0",
+      "betel/anim/b05_vine_1",
+      "betel/anim/b05_vine_2",
+      "betel/anim/b05_vine_2",
+      "betel/anim/b05_vine_2",
+      "betel/anim/b05_vine_2",
+      "betel/anim/b05_vine_2",
+      "betel/anim/b05_vine_2",
+      "betel/anim/b05_vine_2",
+      "betel/anim/b05_vine_2",
+      "betel/anim/b05_vine_2",
+      "betel/anim/b05_vine_2",
+      "betel/anim/b05_vine_2",
+      "betel/anim/b05_vine_2",
+      "betel/anim/b05_vine_2",
+      "betel/anim/b05_vine_2",
+      "betel/anim/b05_vine_2",
+      "betel/anim/b05_vine_2",
+      "betel/anim/b05_vine_2",
+      "betel/anim/b05_vine_2",
+      "betel/anim/b05_vine_2",
+      "betel/anim/b05_vine_2",
+      "betel/anim/b05_vine_2",
+      "betel/anim/b05_vine_2",
+      "betel/anim/b05_vine_2",
+      "betel/anim/b05_vine_2",
+      "betel/anim/b05_vine_2",
+      "betel/anim/b05_vine_2",
+      "betel/anim/b05_vine_2",
+      "betel/anim/b05_vine_2",
+      "betel/anim/b05_vine_2",
+      "betel/anim/b05_vine_2",
+      "betel/anim/b05_vine_2",
+      "betel/anim/b05_vine_2",
+      "betel/anim/b05_vine_2",
+      "betel/anim/b05_vine_2",
+      "betel/anim/b05_vine_2",
+      "betel/anim/b05_vine_2",
+      "betel/anim/b05_vine_2",
+      "betel/anim/b05_vine_2",
+      "betel/anim/b05_vine_2",
+      "betel/anim/b05_vine_2",
+      "betel/anim/b05_vine_2",
+      "betel/anim/b05_vine_2",
+      "betel/anim/b05_vine_2",
+      "betel/anim/b05_vine_2",
+      "betel/anim/b05_vine_2",
+      "betel/anim/b05_vine_2",
+      "betel/anim/b05_vine_2",
+      "betel/anim/b05_vine_2",
+      "betel/anim/b05_vine_2",
+      "betel/anim/b05_vine_2",
+      "betel/anim/b05_vine_2",
+      "betel/anim/b05_vine_2",
+      "betel/anim/b05_vine_2",
+      "betel/anim/b05_vine_2",
+      "betel/anim/b05_vine_2",
+      "betel/anim/b05_vine_2",
+      "betel/anim/b05_vine_2",
+      "betel/anim/b05_vine_2",
+      "betel/anim/b05_vine_2",
+      "betel/anim/b05_vine_2",
+      "betel/anim/b05_vine_2",
+      "betel/anim/b05_vine_2",
+      "betel/anim/b05_vine_2",
+      "betel/anim/b05_vine_2",
+      "betel/anim/b05_vine_2",
+      "betel/anim/b05_vine_2",
+      "betel/anim/b05_vine_2",
+      "betel/anim/b05_vine_2",
+      "betel/anim/b05_vine_2",
+      "betel/anim/b05_vine_2",
+      "betel/anim/b05_vine_2",
+      "betel/anim/b05_vine_2",
+      "betel/anim/b05_vine_2",
+      "betel/anim/b05_vine_2",
+      "betel/anim/b05_vine_2",
+      "betel/anim/b05_vine_2",
+      "betel/anim/b05_vine_2",
+      "betel/anim/b05_vine_2",
+      "betel/anim/b05_vine_2",
+      "betel/anim/b05_vine_2"
+     ],
+     "start": 3.51
+    },
+    "in": 3.51
+   },
+   {
+    "svg": "betel/anim/b05_nuts",
+    "cels": {
+     "order": [
+      "betel/anim/b05_nuts_0",
+      "betel/anim/b05_nuts_1",
+      "betel/anim/b05_nuts_2",
+      "betel/anim/b05_nuts_2",
+      "betel/anim/b05_nuts_2",
+      "betel/anim/b05_nuts_2",
+      "betel/anim/b05_nuts_2",
+      "betel/anim/b05_nuts_2",
+      "betel/anim/b05_nuts_2",
+      "betel/anim/b05_nuts_2",
+      "betel/anim/b05_nuts_2",
+      "betel/anim/b05_nuts_2",
+      "betel/anim/b05_nuts_2",
+      "betel/anim/b05_nuts_2",
+      "betel/anim/b05_nuts_2",
+      "betel/anim/b05_nuts_2",
+      "betel/anim/b05_nuts_2",
+      "betel/anim/b05_nuts_2",
+      "betel/anim/b05_nuts_2",
+      "betel/anim/b05_nuts_2",
+      "betel/anim/b05_nuts_2",
+      "betel/anim/b05_nuts_2",
+      "betel/anim/b05_nuts_2",
+      "betel/anim/b05_nuts_2",
+      "betel/anim/b05_nuts_2",
+      "betel/anim/b05_nuts_2",
+      "betel/anim/b05_nuts_2",
+      "betel/anim/b05_nuts_2",
+      "betel/anim/b05_nuts_2",
+      "betel/anim/b05_nuts_2",
+      "betel/anim/b05_nuts_2",
+      "betel/anim/b05_nuts_2",
+      "betel/anim/b05_nuts_2",
+      "betel/anim/b05_nuts_2",
+      "betel/anim/b05_nuts_2",
+      "betel/anim/b05_nuts_2",
+      "betel/anim/b05_nuts_2",
+      "betel/anim/b05_nuts_2",
+      "betel/anim/b05_nuts_2",
+      "betel/anim/b05_nuts_2",
+      "betel/anim/b05_nuts_2",
+      "betel/anim/b05_nuts_2",
+      "betel/anim/b05_nuts_2",
+      "betel/anim/b05_nuts_2",
+      "betel/anim/b05_nuts_2",
+      "betel/anim/b05_nuts_2",
+      "betel/anim/b05_nuts_2",
+      "betel/anim/b05_nuts_2",
+      "betel/anim/b05_nuts_2",
+      "betel/anim/b05_nuts_2",
+      "betel/anim/b05_nuts_2",
+      "betel/anim/b05_nuts_2",
+      "betel/anim/b05_nuts_2",
+      "betel/anim/b05_nuts_2",
+      "betel/anim/b05_nuts_2",
+      "betel/anim/b05_nuts_2",
+      "betel/anim/b05_nuts_2",
+      "betel/anim/b05_nuts_2",
+      "betel/anim/b05_nuts_2",
+      "betel/anim/b05_nuts_2",
+      "betel/anim/b05_nuts_2",
+      "betel/anim/b05_nuts_2",
+      "betel/anim/b05_nuts_2",
+      "betel/anim/b05_nuts_2",
+      "betel/anim/b05_nuts_2",
+      "betel/anim/b05_nuts_2",
+      "betel/anim/b05_nuts_2",
+      "betel/anim/b05_nuts_2",
+      "betel/anim/b05_nuts_2",
+      "betel/anim/b05_nuts_2",
+      "betel/anim/b05_nuts_2",
+      "betel/anim/b05_nuts_2",
+      "betel/anim/b05_nuts_2",
+      "betel/anim/b05_nuts_2",
+      "betel/anim/b05_nuts_2",
+      "betel/anim/b05_nuts_2",
+      "betel/anim/b05_nuts_2",
+      "betel/anim/b05_nuts_2"
+     ],
+     "start": 3.92
+    },
+    "in": 3.92
+   },
+   {
+    "svg": "betel/anim/b05_palm",
+    "cels": {
+     "order": [
+      "betel/anim/b05_palm_0",
+      "betel/anim/b05_palm_1",
+      "betel/anim/b05_palm_2",
+      "betel/anim/b05_palm_2",
+      "betel/anim/b05_palm_2",
+      "betel/anim/b05_palm_2",
+      "betel/anim/b05_palm_2",
+      "betel/anim/b05_palm_2",
+      "betel/anim/b05_palm_2",
+      "betel/anim/b05_palm_2",
+      "betel/anim/b05_palm_2",
+      "betel/anim/b05_palm_2",
+      "betel/anim/b05_palm_2",
+      "betel/anim/b05_palm_2",
+      "betel/anim/b05_palm_2",
+      "betel/anim/b05_palm_2",
+      "betel/anim/b05_palm_2",
+      "betel/anim/b05_palm_2",
+      "betel/anim/b05_palm_2",
+      "betel/anim/b05_palm_2",
+      "betel/anim/b05_palm_2",
+      "betel/anim/b05_palm_2",
+      "betel/anim/b05_palm_2",
+      "betel/anim/b05_palm_2",
+      "betel/anim/b05_palm_2",
+      "betel/anim/b05_palm_2",
+      "betel/anim/b05_palm_2",
+      "betel/anim/b05_palm_2",
+      "betel/anim/b05_palm_2",
+      "betel/anim/b05_palm_2",
+      "betel/anim/b05_palm_2",
+      "betel/anim/b05_palm_2",
+      "betel/anim/b05_palm_2",
+      "betel/anim/b05_palm_2",
+      "betel/anim/b05_palm_2",
+      "betel/anim/b05_palm_2",
+      "betel/anim/b05_palm_2",
+      "betel/anim/b05_palm_2",
+      "betel/anim/b05_palm_2",
+      "betel/anim/b05_palm_2",
+      "betel/anim/b05_palm_2",
+      "betel/anim/b05_palm_2",
+      "betel/anim/b05_palm_2",
+      "betel/anim/b05_palm_2",
+      "betel/anim/b05_palm_2",
+      "betel/anim/b05_palm_2",
+      "betel/anim/b05_palm_2",
+      "betel/anim/b05_palm_2",
+      "betel/anim/b05_palm_2",
+      "betel/anim/b05_palm_2",
+      "betel/anim/b05_palm_2",
+      "betel/anim/b05_palm_2",
+      "betel/anim/b05_palm_2",
+      "betel/anim/b05_palm_2",
+      "betel/anim/b05_palm_2",
+      "betel/anim/b05_palm_2",
+      "betel/anim/b05_palm_2",
+      "betel/anim/b05_palm_2",
+      "betel/anim/b05_palm_2",
+      "betel/anim/b05_palm_2",
+      "betel/anim/b05_palm_2",
+      "betel/anim/b05_palm_2",
+      "betel/anim/b05_palm_2",
+      "betel/anim/b05_palm_2",
+      "betel/anim/b05_palm_2",
+      "betel/anim/b05_palm_2",
+      "betel/anim/b05_palm_2",
+      "betel/anim/b05_palm_2",
+      "betel/anim/b05_palm_2"
+     ],
+     "start": 4.83
+    },
+    "in": 4.83
+   },
+   {
+    "svg": "betel/anim/b05_dab",
+    "cels": {
+     "order": [
+      "betel/anim/b05_dab_0",
+      "betel/anim/b05_dab_1",
+      "betel/anim/b05_dab_2",
+      "betel/anim/b05_dab_2",
+      "betel/anim/b05_dab_2",
+      "betel/anim/b05_dab_2",
+      "betel/anim/b05_dab_2",
+      "betel/anim/b05_dab_2",
+      "betel/anim/b05_dab_2",
+      "betel/anim/b05_dab_2",
+      "betel/anim/b05_dab_2",
+      "betel/anim/b05_dab_2",
+      "betel/anim/b05_dab_2",
+      "betel/anim/b05_dab_2",
+      "betel/anim/b05_dab_2",
+      "betel/anim/b05_dab_2",
+      "betel/anim/b05_dab_2",
+      "betel/anim/b05_dab_2",
+      "betel/anim/b05_dab_2",
+      "betel/anim/b05_dab_2",
+      "betel/anim/b05_dab_2",
+      "betel/anim/b05_dab_2",
+      "betel/anim/b05_dab_2",
+      "betel/anim/b05_dab_2",
+      "betel/anim/b05_dab_2",
+      "betel/anim/b05_dab_2",
+      "betel/anim/b05_dab_2",
+      "betel/anim/b05_dab_2",
+      "betel/anim/b05_dab_2",
+      "betel/anim/b05_dab_2",
+      "betel/anim/b05_dab_2",
+      "betel/anim/b05_dab_2",
+      "betel/anim/b05_dab_2",
+      "betel/anim/b05_dab_2",
+      "betel/anim/b05_dab_2",
+      "betel/anim/b05_dab_2",
+      "betel/anim/b05_dab_2",
+      "betel/anim/b05_dab_2",
+      "betel/anim/b05_dab_2",
+      "betel/anim/b05_dab_2",
+      "betel/anim/b05_dab_2",
+      "betel/anim/b05_dab_2",
+      "betel/anim/b05_dab_2",
+      "betel/anim/b05_dab_2",
+      "betel/anim/b05_dab_2",
+      "betel/anim/b05_dab_2",
+      "betel/anim/b05_dab_2",
+      "betel/anim/b05_dab_2",
+      "betel/anim/b05_dab_2",
+      "betel/anim/b05_dab_2",
+      "betel/anim/b05_dab_2",
+      "betel/anim/b05_dab_2",
+      "betel/anim/b05_dab_2",
+      "betel/anim/b05_dab_2",
+      "betel/anim/b05_dab_2",
+      "betel/anim/b05_dab_2",
+      "betel/anim/b05_dab_2",
+      "betel/anim/b05_dab_2",
+      "betel/anim/b05_dab_2"
+     ],
+     "start": 5.86
+    },
+    "in": 5.86
+   },
+   {
+    "svg": "betel/anim/b05_pot",
+    "cels": {
+     "order": [
+      "betel/anim/b05_pot_0",
+      "betel/anim/b05_pot_1",
+      "betel/anim/b05_pot_2",
+      "betel/anim/b05_pot_2",
+      "betel/anim/b05_pot_2",
+      "betel/anim/b05_pot_2",
+      "betel/anim/b05_pot_2",
+      "betel/anim/b05_pot_2",
+      "betel/anim/b05_pot_2",
+      "betel/anim/b05_pot_2",
+      "betel/anim/b05_pot_2",
+      "betel/anim/b05_pot_2",
+      "betel/anim/b05_pot_2",
+      "betel/anim/b05_pot_2",
+      "betel/anim/b05_pot_2",
+      "betel/anim/b05_pot_2",
+      "betel/anim/b05_pot_2",
+      "betel/anim/b05_pot_2",
+      "betel/anim/b05_pot_2",
+      "betel/anim/b05_pot_2",
+      "betel/anim/b05_pot_2",
+      "betel/anim/b05_pot_2",
+      "betel/anim/b05_pot_2",
+      "betel/anim/b05_pot_2",
+      "betel/anim/b05_pot_2",
+      "betel/anim/b05_pot_2",
+      "betel/anim/b05_pot_2",
+      "betel/anim/b05_pot_2",
+      "betel/anim/b05_pot_2",
+      "betel/anim/b05_pot_2",
+      "betel/anim/b05_pot_2",
+      "betel/anim/b05_pot_2",
+      "betel/anim/b05_pot_2",
+      "betel/anim/b05_pot_2",
+      "betel/anim/b05_pot_2",
+      "betel/anim/b05_pot_2",
+      "betel/anim/b05_pot_2",
+      "betel/anim/b05_pot_2",
+      "betel/anim/b05_pot_2",
+      "betel/anim/b05_pot_2",
+      "betel/anim/b05_pot_2",
+      "betel/anim/b05_pot_2",
+      "betel/anim/b05_pot_2",
+      "betel/anim/b05_pot_2",
+      "betel/anim/b05_pot_2",
+      "betel/anim/b05_pot_2",
+      "betel/anim/b05_pot_2",
+      "betel/anim/b05_pot_2",
+      "betel/anim/b05_pot_2",
+      "betel/anim/b05_pot_2",
+      "betel/anim/b05_pot_2",
+      "betel/anim/b05_pot_2",
+      "betel/anim/b05_pot_2",
+      "betel/anim/b05_pot_2",
+      "betel/anim/b05_pot_2"
+     ],
+     "start": 6.21
+    },
+    "in": 6.21
+   },
+   {
+    "svg": "betel/anim/b05_dab2",
+    "cels": {
+     "order": [
+      "betel/anim/b05_dab2_0",
+      "betel/anim/b05_dab2_0",
+      "betel/anim/b05_dab2_1",
+      "betel/anim/b05_dab2_2",
+      "betel/anim/b05_dab2_1",
+      "betel/anim/b05_dab2_0",
+      "betel/anim/b05_dab2_0",
+      "betel/anim/b05_dab2_0",
+      "betel/anim/b05_dab2_0",
+      "betel/anim/b05_dab2_0",
+      "betel/anim/b05_dab2_0",
+      "betel/anim/b05_dab2_0",
+      "betel/anim/b05_dab2_0",
+      "betel/anim/b05_dab2_0",
+      "betel/anim/b05_dab2_0",
+      "betel/anim/b05_dab2_0",
+      "betel/anim/b05_dab2_0",
+      "betel/anim/b05_dab2_0",
+      "betel/anim/b05_dab2_0",
+      "betel/anim/b05_dab2_0",
+      "betel/anim/b05_dab2_0",
+      "betel/anim/b05_dab2_0",
+      "betel/anim/b05_dab2_0",
+      "betel/anim/b05_dab2_0",
+      "betel/anim/b05_dab2_0",
+      "betel/anim/b05_dab2_0",
+      "betel/anim/b05_dab2_0",
+      "betel/anim/b05_dab2_0",
+      "betel/anim/b05_dab2_0",
+      "betel/anim/b05_dab2_0",
+      "betel/anim/b05_dab2_0",
+      "betel/anim/b05_dab2_0",
+      "betel/anim/b05_dab2_0",
+      "betel/anim/b05_dab2_0",
+      "betel/anim/b05_dab2_0",
+      "betel/anim/b05_dab2_0",
+      "betel/anim/b05_dab2_0",
+      "betel/anim/b05_dab2_0",
+      "betel/anim/b05_dab2_0",
+      "betel/anim/b05_dab2_0",
+      "betel/anim/b05_dab2_0",
+      "betel/anim/b05_dab2_0",
+      "betel/anim/b05_dab2_0",
+      "betel/anim/b05_dab2_0",
+      "betel/anim/b05_dab2_0"
+     ],
+     "start": 7.21
+    },
+    "in": 7.21
+   },
+   {
+    "svg": "betel/anim/b05_spittoon",
+    "cels": {
+     "order": [
+      "betel/anim/b05_spittoon_0",
+      "betel/anim/b05_spittoon_1",
+      "betel/anim/b05_spittoon_2",
+      "betel/anim/b05_spittoon_2",
+      "betel/anim/b05_spittoon_2",
+      "betel/anim/b05_spittoon_2",
+      "betel/anim/b05_spittoon_2",
+      "betel/anim/b05_spittoon_2",
+      "betel/anim/b05_spittoon_2",
+      "betel/anim/b05_spittoon_2",
+      "betel/anim/b05_spittoon_2",
+      "betel/anim/b05_spittoon_2"
+     ],
+     "start": 10.5
+    },
+    "in": 10.5
+   }
+  ],
+  "labels": [
+   {
+    "id": "leaf",
+    "text": "Betel leaf",
+    "x": 560,
+    "y": 900,
+    "w": 260,
+    "h": 76,
+    "in": 2.88
+   },
+   {
+    "id": "nut",
+    "text": "Areca nut",
+    "x": 1036,
+    "y": 900,
+    "w": 270,
+    "h": 76,
+    "focal": true,
+    "in": 4.12
+   },
+   {
+    "id": "lime",
+    "text": "Lime,\nnot the fruit",
+    "x": 1480,
+    "y": 880,
+    "w": 340,
+    "h": 130,
+    "in": 7.21
+   }
+  ],
+  "camera": [
+   {
+    "at": 0.0,
+    "in": 0.0,
+    "out": 11.58,
+    "from": 1.0,
+    "scale": 1.03,
+    "focus": [
+     960,
+     560
+    ]
+   }
+  ]
+ },
+ {
+  "id": "BetelMove06",
+  "duration_sec": 14.5,
+  "layers": [
+   {
+    "svg": "betel/anim/b06_wall",
+    "out": 2.3333,
+    "hardOut": true
+   },
+   {
+    "svg": "betel/anim/b06_nut",
+    "cels": {
+     "order": [
+      "betel/anim/b06_nut_0",
+      "betel/anim/b06_nut_0",
+      "betel/anim/b06_nut_0",
+      "betel/anim/b06_nut_0",
+      "betel/anim/b06_nut_0",
+      "betel/anim/b06_nut_0",
+      "betel/anim/b06_nut_0",
+      "betel/anim/b06_nut_0",
+      "betel/anim/b06_nut_0",
+      "betel/anim/b06_nut_1",
+      "betel/anim/b06_nut_2",
+      "betel/anim/b06_nut_2",
+      "betel/anim/b06_nut_1",
+      "betel/anim/b06_nut_0",
+      "betel/anim/b06_nut_0",
+      "betel/anim/b06_nut_0",
+      "betel/anim/b06_nut_0",
+      "betel/anim/b06_nut_0",
+      "betel/anim/b06_nut_0",
+      "betel/anim/b06_nut_0",
+      "betel/anim/b06_nut_0",
+      "betel/anim/b06_nut_0",
+      "betel/anim/b06_nut_0",
+      "betel/anim/b06_nut_0",
+      "betel/anim/b06_nut_0"
+     ],
+     "start": 0
+    },
+    "out": 2.3333,
+    "hardOut": true
+   },
+   {
+    "svg": "betel/anim/b06_letter_desk",
+    "in": 2.3333,
+    "out": 7.3,
+    "hardIn": true,
+    "hardOut": true
+   },
+   {
+    "svg": "betel/anim/b06_letter_ink",
+    "cels": {
+     "order": [
+      "betel/anim/b06_letter_ink_0",
+      "betel/anim/b06_letter_ink_0",
+      "betel/anim/b06_letter_ink_0",
+      "betel/anim/b06_letter_ink_0",
+      "betel/anim/b06_letter_ink_0",
+      "betel/anim/b06_letter_ink_1",
+      "betel/anim/b06_letter_ink_2",
+      "betel/anim/b06_letter_ink_3",
+      "betel/anim/b06_letter_ink_4",
+      "betel/anim/b06_letter_ink_5",
+      "betel/anim/b06_letter_ink_6",
+      "betel/anim/b06_letter_ink_7",
+      "betel/anim/b06_letter_ink_8",
+      "betel/anim/b06_letter_ink_9",
+      "betel/anim/b06_letter_ink_10",
+      "betel/anim/b06_letter_ink_11",
+      "betel/anim/b06_letter_ink_12",
+      "betel/anim/b06_letter_ink_13",
+      "betel/anim/b06_letter_ink_14",
+      "betel/anim/b06_letter_ink_15",
+      "betel/anim/b06_letter_ink_16",
+      "betel/anim/b06_letter_ink_17",
+      "betel/anim/b06_letter_ink_18",
+      "betel/anim/b06_letter_ink_19",
+      "betel/anim/b06_letter_ink_20",
+      "betel/anim/b06_letter_ink_21",
+      "betel/anim/b06_letter_ink_22",
+      "betel/anim/b06_letter_ink_23",
+      "betel/anim/b06_letter_ink_24",
+      "betel/anim/b06_letter_ink_25",
+      "betel/anim/b06_letter_ink_26",
+      "betel/anim/b06_letter_ink_27",
+      "betel/anim/b06_letter_ink_28",
+      "betel/anim/b06_letter_ink_29",
+      "betel/anim/b06_letter_ink_30",
+      "betel/anim/b06_letter_ink_31",
+      "betel/anim/b06_letter_ink_32",
+      "betel/anim/b06_letter_ink_33",
+      "betel/anim/b06_letter_ink_34",
+      "betel/anim/b06_letter_ink_35",
+      "betel/anim/b06_letter_ink_36",
+      "betel/anim/b06_letter_ink_37",
+      "betel/anim/b06_letter_ink_38",
+      "betel/anim/b06_letter_ink_39",
+      "betel/anim/b06_letter_ink_40",
+      "betel/anim/b06_letter_ink_41",
+      "betel/anim/b06_letter_ink_42",
+      "betel/anim/b06_letter_ink_43",
+      "betel/anim/b06_letter_ink_44",
+      "betel/anim/b06_letter_ink_45",
+      "betel/anim/b06_letter_ink_45"
+     ],
+     "start": 2.33
+    },
+    "in": 2.3333,
+    "out": 7.3,
+    "hardIn": true,
+    "hardOut": true
+   },
+   {
+    "svg": "betel/anim/b06_letter_brush",
+    "pad": 1500,
+    "in": 2.3333,
+    "out": 7.3,
+    "path": [
+     [
+      2.3333,
+      590,
+      320
+     ],
+     [
+      2.73,
+      530,
+      260
+     ],
+     [
+      2.98,
+      820,
+      260
+     ],
+     [
+      3.23,
+      1110,
+      260
+     ],
+     [
+      3.48,
+      530,
+      380
+     ],
+     [
+      3.73,
+      820,
+      380
+     ],
+     [
+      3.97,
+      1110,
+      380
+     ],
+     [
+      4.22,
+      530,
+      500
+     ],
+     [
+      4.47,
+      760,
+      500
+     ],
+     [
+      4.72,
+      990,
+      500
+     ],
+     [
+      4.97,
+      530,
+      620
+     ],
+     [
+      5.21,
+      820,
+      620
+     ],
+     [
+      5.46,
+      1110,
+      620
+     ],
+     [
+      5.71,
+      530,
+      740
+     ],
+     [
+      5.96,
+      820,
+      740
+     ],
+     [
+      6.21,
+      1110,
+      740
+     ],
+     [
+      6.46,
+      530,
+      860
+     ],
+     [
+      6.7,
+      760,
+      860
+     ],
+     [
+      6.95,
+      990,
+      860
+     ],
+     [
+      7.3,
+      1204,
+      870
+     ]
+    ],
+    "hardIn": true,
+    "hardOut": true
+   },
+   {
+    "svg": "betel/anim/b06_bed",
+    "in": 7.3,
+    "hardIn": true
+   },
+   {
+    "svg": "betel/anim/b06_body",
+    "pad": 300,
+    "in": 7.3,
+    "path": [
+     [
+      7.3,
+      0,
+      0
+     ],
+     [
+      7.92,
+      0,
+      0
+     ],
+     [
+      8.07,
+      0,
+      -20
+     ],
+     [
+      8.32,
+      0,
+      0
+     ],
+     [
+      8.47,
+      0,
+      -10
+     ],
+     [
+      8.72,
+      0,
+      0
+     ]
+    ],
+    "hardIn": true
+   },
+   {
+    "svg": "betel/anim/b06_glow",
+    "cels": {
+     "order": [
+      "betel/anim/b06_glow_0",
+      "betel/anim/b06_glow_0",
+      "betel/anim/b06_glow_0",
+      "betel/anim/b06_glow_0",
+      "betel/anim/b06_glow_1",
+      "betel/anim/b06_glow_1",
+      "betel/anim/b06_glow_1",
+      "betel/anim/b06_glow_2",
+      "betel/anim/b06_glow_2",
+      "betel/anim/b06_glow_2",
+      "betel/anim/b06_glow_3",
+      "betel/anim/b06_glow_3",
+      "betel/anim/b06_glow_3",
+      "betel/anim/b06_glow_4",
+      "betel/anim/b06_glow_4",
+      "betel/anim/b06_glow_4",
+      "betel/anim/b06_glow_5",
+      "betel/anim/b06_glow_5",
+      "betel/anim/b06_glow_5",
+      "betel/anim/b06_glow_5",
+      "betel/anim/b06_glow_5",
+      "betel/anim/b06_glow_5",
+      "betel/anim/b06_glow_5",
+      "betel/anim/b06_glow_6",
+      "betel/anim/b06_glow_6",
+      "betel/anim/b06_glow_7",
+      "betel/anim/b06_glow_7",
+      "betel/anim/b06_glow_8",
+      "betel/anim/b06_glow_8",
+      "betel/anim/b06_glow_9",
+      "betel/anim/b06_glow_9",
+      "betel/anim/b06_glow_9",
+      "betel/anim/b06_glow_9",
+      "betel/anim/b06_glow_9",
+      "betel/anim/b06_glow_9",
+      "betel/anim/b06_glow_9",
+      "betel/anim/b06_glow_9",
+      "betel/anim/b06_glow_9",
+      "betel/anim/b06_glow_9",
+      "betel/anim/b06_glow_9",
+      "betel/anim/b06_glow_9",
+      "betel/anim/b06_glow_9",
+      "betel/anim/b06_glow_9",
+      "betel/anim/b06_glow_9",
+      "betel/anim/b06_glow_9",
+      "betel/anim/b06_glow_9",
+      "betel/anim/b06_glow_9",
+      "betel/anim/b06_glow_9",
+      "betel/anim/b06_glow_9",
+      "betel/anim/b06_glow_9",
+      "betel/anim/b06_glow_9"
+     ],
+     "start": 9.56
+    },
+    "in": 9.56
+   },
+   {
+    "svg": "betel/anim/b06_legs",
+    "in": 7.3,
+    "hardIn": true
+   },
+   {
+    "svg": "betel/anim/b06_hands",
+    "cels": {
+     "order": [
+      "betel/anim/b06_hands_0",
+      "betel/anim/b06_hands_0",
+      "betel/anim/b06_hands_0",
+      "betel/anim/b06_hands_0",
+      "betel/anim/b06_hands_0",
+      "betel/anim/b06_hands_0",
+      "betel/anim/b06_hands_0",
+      "betel/anim/b06_hands_0",
+      "betel/anim/b06_hands_1",
+      "betel/anim/b06_hands_0",
+      "betel/anim/b06_hands_1",
+      "betel/anim/b06_hands_0",
+      "betel/anim/b06_hands_1",
+      "betel/anim/b06_hands_0",
+      "betel/anim/b06_hands_0",
+      "betel/anim/b06_hands_0",
+      "betel/anim/b06_hands_0",
+      "betel/anim/b06_hands_0",
+      "betel/anim/b06_hands_0",
+      "betel/anim/b06_hands_0",
+      "betel/anim/b06_hands_0",
+      "betel/anim/b06_hands_0",
+      "betel/anim/b06_hands_0",
+      "betel/anim/b06_hands_0",
+      "betel/anim/b06_hands_0",
+      "betel/anim/b06_hands_0",
+      "betel/anim/b06_hands_0",
+      "betel/anim/b06_hands_0",
+      "betel/anim/b06_hands_0",
+      "betel/anim/b06_hands_0",
+      "betel/anim/b06_hands_0",
+      "betel/anim/b06_hands_0",
+      "betel/anim/b06_hands_0",
+      "betel/anim/b06_hands_0",
+      "betel/anim/b06_hands_0",
+      "betel/anim/b06_hands_0",
+      "betel/anim/b06_hands_0",
+      "betel/anim/b06_hands_0",
+      "betel/anim/b06_hands_0",
+      "betel/anim/b06_hands_0",
+      "betel/anim/b06_hands_0",
+      "betel/anim/b06_hands_0",
+      "betel/anim/b06_hands_0",
+      "betel/anim/b06_hands_0",
+      "betel/anim/b06_hands_0",
+      "betel/anim/b06_hands_0",
+      "betel/anim/b06_hands_0",
+      "betel/anim/b06_hands_0",
+      "betel/anim/b06_hands_0",
+      "betel/anim/b06_hands_0",
+      "betel/anim/b06_hands_0",
+      "betel/anim/b06_hands_0",
+      "betel/anim/b06_hands_0",
+      "betel/anim/b06_hands_0",
+      "betel/anim/b06_hands_0",
+      "betel/anim/b06_hands_0",
+      "betel/anim/b06_hands_0",
+      "betel/anim/b06_hands_0",
+      "betel/anim/b06_hands_0",
+      "betel/anim/b06_hands_0",
+      "betel/anim/b06_hands_0",
+      "betel/anim/b06_hands_0",
+      "betel/anim/b06_hands_0",
+      "betel/anim/b06_hands_0",
+      "betel/anim/b06_hands_0",
+      "betel/anim/b06_hands_0",
+      "betel/anim/b06_hands_0",
+      "betel/anim/b06_hands_0",
+      "betel/anim/b06_hands_0",
+      "betel/anim/b06_hands_0",
+      "betel/anim/b06_hands_0",
+      "betel/anim/b06_hands_0",
+      "betel/anim/b06_hands_0"
+     ],
+     "start": 7.3
+    },
+    "in": 7.3,
+    "hardIn": true
+   },
+   {
+    "svg": "betel/anim/b06_arms",
+    "pad": 300,
+    "in": 7.3,
+    "path": [
+     [
+      7.3,
+      0,
+      0
+     ],
+     [
+      7.92,
+      0,
+      0
+     ],
+     [
+      8.07,
+      0,
+      -20
+     ],
+     [
+      8.32,
+      0,
+      0
+     ],
+     [
+      8.47,
+      0,
+      -10
+     ],
+     [
+      8.72,
+      0,
+      0
+     ]
+    ],
+    "hardIn": true
+   },
+   {
+    "svg": "betel/anim/b06_pot",
+    "in": 7.3,
+    "hardIn": true
+   },
+   {
+    "svg": "betel/anim/b06_red",
+    "cels": {
+     "order": [
+      "betel/anim/b06_red_0",
+      "betel/anim/b06_red_0",
+      "betel/anim/b06_red_1",
+      "betel/anim/b06_red_2",
+      "betel/anim/b06_red_2",
+      "betel/anim/b06_red_3",
+      "betel/anim/b06_red_4",
+      "betel/anim/b06_red_4",
+      "betel/anim/b06_red_5",
+      "betel/anim/b06_red_5",
+      "betel/anim/b06_red_5",
+      "betel/anim/b06_red_5",
+      "betel/anim/b06_red_5",
+      "betel/anim/b06_red_5",
+      "betel/anim/b06_red_5",
+      "betel/anim/b06_red_5",
+      "betel/anim/b06_red_5",
+      "betel/anim/b06_red_5",
+      "betel/anim/b06_red_5",
+      "betel/anim/b06_red_5",
+      "betel/anim/b06_red_5"
+     ],
+     "start": 12.59
+    },
+    "in": 12.59
+   }
+  ],
+  "labels": [
+   {
+    "id": "y",
+    "text": "1889",
+    "x": 60,
+    "y": 60,
+    "w": 180,
+    "h": 76,
+    "in": 2.84
+   }
+  ],
+  "camera": [
+   {
+    "at": 7.3,
+    "in": 11.46,
+    "out": 14.19,
+    "from": 1.0,
+    "scale": 1.1,
+    "focus": [
+     1350,
+     700
+    ]
+   }
+  ]
+ },
+ {
+  "id": "BetelMove07",
+  "duration_sec": 6.0,
+  "layers": [
+   {
+    "svg": "betel/anim/b07_table"
+   },
+   {
+    "svg": "betel/anim/b07_shadow",
+    "cels": {
+     "order": [
+      "betel/anim/b07_shadow_0",
+      "betel/anim/b07_shadow_0",
+      "betel/anim/b07_shadow_0",
+      "betel/anim/b07_shadow_0",
+      "betel/anim/b07_shadow_0",
+      "betel/anim/b07_shadow_1",
+      "betel/anim/b07_shadow_1",
+      "betel/anim/b07_shadow_2",
+      "betel/anim/b07_shadow_3",
+      "betel/anim/b07_shadow_4",
+      "betel/anim/b07_shadow_4",
+      "betel/anim/b07_shadow_5",
+      "betel/anim/b07_shadow_6",
+      "betel/anim/b07_shadow_7",
+      "betel/anim/b07_shadow_8",
+      "betel/anim/b07_shadow_8",
+      "betel/anim/b07_shadow_9",
+      "betel/anim/b07_shadow_10",
+      "betel/anim/b07_shadow_11",
+      "betel/anim/b07_shadow_12",
+      "betel/anim/b07_shadow_12",
+      "betel/anim/b07_shadow_13",
+      "betel/anim/b07_shadow_14",
+      "betel/anim/b07_shadow_15",
+      "betel/anim/b07_shadow_16",
+      "betel/anim/b07_shadow_16",
+      "betel/anim/b07_shadow_17",
+      "betel/anim/b07_shadow_18",
+      "betel/anim/b07_shadow_19",
+      "betel/anim/b07_shadow_20",
+      "betel/anim/b07_shadow_20",
+      "betel/anim/b07_shadow_21",
+      "betel/anim/b07_shadow_22",
+      "betel/anim/b07_shadow_23",
+      "betel/anim/b07_shadow_24",
+      "betel/anim/b07_shadow_24",
+      "betel/anim/b07_shadow_24",
+      "betel/anim/b07_shadow_24",
+      "betel/anim/b07_shadow_24",
+      "betel/anim/b07_shadow_24",
+      "betel/anim/b07_shadow_24",
+      "betel/anim/b07_shadow_24",
+      "betel/anim/b07_shadow_24",
+      "betel/anim/b07_shadow_24",
+      "betel/anim/b07_shadow_23",
+      "betel/anim/b07_shadow_23",
+      "betel/anim/b07_shadow_22",
+      "betel/anim/b07_shadow_21",
+      "betel/anim/b07_shadow_21",
+      "betel/anim/b07_shadow_20",
+      "betel/anim/b07_shadow_20",
+      "betel/anim/b07_shadow_19",
+      "betel/anim/b07_shadow_19",
+      "betel/anim/b07_shadow_19",
+      "betel/anim/b07_shadow_19",
+      "betel/anim/b07_shadow_19",
+      "betel/anim/b07_shadow_19",
+      "betel/anim/b07_shadow_19",
+      "betel/anim/b07_shadow_19",
+      "betel/anim/b07_shadow_19",
+      "betel/anim/b07_shadow_19",
+      "betel/anim/b07_shadow_19"
+     ],
+     "start": 0.0
+    }
+   },
+   {
+    "svg": "betel/anim/b07_nut",
+    "cels": {
+     "order": [
+      "betel/anim/b07_nut_0",
+      "betel/anim/b07_nut_1",
+      "betel/anim/b07_nut_1",
+      "betel/anim/b07_nut_1",
+      "betel/anim/b07_nut_1",
+      "betel/anim/b07_nut_2",
+      "betel/anim/b07_nut_2",
+      "betel/anim/b07_nut_1",
+      "betel/anim/b07_nut_1",
+      "betel/anim/b07_nut_0",
+      "betel/anim/b07_nut_0",
+      "betel/anim/b07_nut_1",
+      "betel/anim/b07_nut_1",
+      "betel/anim/b07_nut_2",
+      "betel/anim/b07_nut_2",
+      "betel/anim/b07_nut_1",
+      "betel/anim/b07_nut_1",
+      "betel/anim/b07_nut_0",
+      "betel/anim/b07_nut_0",
+      "betel/anim/b07_nut_1",
+      "betel/anim/b07_nut_1",
+      "betel/anim/b07_nut_2",
+      "betel/anim/b07_nut_2",
+      "betel/anim/b07_nut_1",
+      "betel/anim/b07_nut_1",
+      "betel/anim/b07_nut_0",
+      "betel/anim/b07_nut_0",
+      "betel/anim/b07_nut_1",
+      "betel/anim/b07_nut_1",
+      "betel/anim/b07_nut_2",
+      "betel/anim/b07_nut_2",
+      "betel/anim/b07_nut_1",
+      "betel/anim/b07_nut_1",
+      "betel/anim/b07_nut_1",
+      "betel/anim/b07_nut_1",
+      "betel/anim/b07_nut_1",
+      "betel/anim/b07_nut_1",
+      "betel/anim/b07_nut_1",
+      "betel/anim/b07_nut_1",
+      "betel/anim/b07_nut_1",
+      "betel/anim/b07_nut_1",
+      "betel/anim/b07_nut_1",
+      "betel/anim/b07_nut_1",
+      "betel/anim/b07_nut_1",
+      "betel/anim/b07_nut_1",
+      "betel/anim/b07_nut_1",
+      "betel/anim/b07_nut_1",
+      "betel/anim/b07_nut_1",
+      "betel/anim/b07_nut_1",
+      "betel/anim/b07_nut_1",
+      "betel/anim/b07_nut_1",
+      "betel/anim/b07_nut_1",
+      "betel/anim/b07_nut_1",
+      "betel/anim/b07_nut_1",
+      "betel/anim/b07_nut_1",
+      "betel/anim/b07_nut_1",
+      "betel/anim/b07_nut_1",
+      "betel/anim/b07_nut_1",
+      "betel/anim/b07_nut_1",
+      "betel/anim/b07_nut_1",
+      "betel/anim/b07_nut_1",
+      "betel/anim/b07_nut_1"
+     ],
+     "start": 0.0
+    }
+   }
+  ],
+  "labels": [
+   {
+    "id": "a",
+    "text": "Addictive",
+    "x": 1500,
+    "y": 300,
+    "w": 300,
+    "h": 76,
+    "in": 1.13
+   },
+   {
+    "id": "c",
+    "text": "Can cause cancer",
+    "x": 1420,
+    "y": 440,
+    "w": 440,
+    "h": 76,
+    "focal": true,
+    "in": 3.02
+   }
+  ]
+ },
+ {
+  "id": "BetelMove08",
+  "duration_sec": 21.233333333333334,
+  "layers": [
+   {
+    "svg": "betel/anim/b08_wall",
+    "out": 3.6,
+    "hardOut": true
+   },
+   {
+    "svg": "betel/anim/b08_palm0",
+    "pad": 200,
+    "out": 3.6,
+    "path": [
+     [
+      0,
+      0,
+      900
+     ],
+     [
+      0.1,
+      0,
+      900
+     ],
+     [
+      0.75,
+      0,
+      0
+     ],
+     [
+      2.6,
+      0,
+      0
+     ],
+     [
+      2.8,
+      -24,
+      0
+     ],
+     [
+      3.0,
+      20,
+      0
+     ],
+     [
+      3.2,
+      0,
+      0
+     ]
+    ],
+    "hardOut": true
+   },
+   {
+    "svg": "betel/anim/b08_wall1",
+    "in": 3.6,
+    "out": 11.9667,
+    "hardIn": true,
+    "hardOut": true
+   },
+   {
+    "svg": "betel/anim/b08_under",
+    "pad": 1200,
+    "in": 3.6,
+    "out": 11.9667,
+    "path": [
+     [
+      3.6,
+      -1100,
+      0
+     ],
+     [
+      3.7,
+      -1100,
+      0
+     ],
+     [
+      4.4,
+      0,
+      0
+     ],
+     [
+      11.03,
+      0,
+      0
+     ],
+     [
+      11.93,
+      -420,
+      0
+     ]
+    ],
+    "hardIn": true,
+    "hardOut": true
+   },
+   {
+    "svg": "betel/anim/b08_bowl_back",
+    "pad": 1200,
+    "in": 3.6,
+    "out": 11.9667,
+    "path": [
+     [
+      3.6,
+      -1100,
+      0
+     ],
+     [
+      3.7,
+      -1100,
+      0
+     ],
+     [
+      4.4,
+      0,
+      0
+     ],
+     [
+      11.03,
+      0,
+      0
+     ],
+     [
+      11.93,
+      -420,
+      0
+     ]
+    ],
+    "hardIn": true,
+    "hardOut": true
+   },
+   {
+    "svg": "betel/anim/b08_gifts",
+    "cels": {
+     "order": [
+      "betel/anim/b08_gifts_0",
+      "betel/anim/b08_gifts_0",
+      "betel/anim/b08_gifts_0",
+      "betel/anim/b08_gifts_0",
+      "betel/anim/b08_gifts_0",
+      "betel/anim/b08_gifts_0",
+      "betel/anim/b08_gifts_0",
+      "betel/anim/b08_gifts_0",
+      "betel/anim/b08_gifts_0",
+      "betel/anim/b08_gifts_0",
+      "betel/anim/b08_gifts_0",
+      "betel/anim/b08_gifts_0",
+      "betel/anim/b08_gifts_0",
+      "betel/anim/b08_gifts_1",
+      "betel/anim/b08_gifts_1",
+      "betel/anim/b08_gifts_1",
+      "betel/anim/b08_gifts_1",
+      "betel/anim/b08_gifts_1",
+      "betel/anim/b08_gifts_1",
+      "betel/anim/b08_gifts_1",
+      "betel/anim/b08_gifts_1",
+      "betel/anim/b08_gifts_1",
+      "betel/anim/b08_gifts_1",
+      "betel/anim/b08_gifts_1",
+      "betel/anim/b08_gifts_1",
+      "betel/anim/b08_gifts_1",
+      "betel/anim/b08_gifts_1",
+      "betel/anim/b08_gifts_1",
+      "betel/anim/b08_gifts_2",
+      "betel/anim/b08_gifts_2",
+      "betel/anim/b08_gifts_2",
+      "betel/anim/b08_gifts_2",
+      "betel/anim/b08_gifts_2",
+      "betel/anim/b08_gifts_2",
+      "betel/anim/b08_gifts_2",
+      "betel/anim/b08_gifts_2",
+      "betel/anim/b08_gifts_2",
+      "betel/anim/b08_gifts_2",
+      "betel/anim/b08_gifts_2",
+      "betel/anim/b08_gifts_3",
+      "betel/anim/b08_gifts_3",
+      "betel/anim/b08_gifts_3",
+      "betel/anim/b08_gifts_3",
+      "betel/anim/b08_gifts_3",
+      "betel/anim/b08_gifts_3",
+      "betel/anim/b08_gifts_3",
+      "betel/anim/b08_gifts_3",
+      "betel/anim/b08_gifts_3",
+      "betel/anim/b08_gifts_3",
+      "betel/anim/b08_gifts_3",
+      "betel/anim/b08_gifts_3",
+      "betel/anim/b08_gifts_3",
+      "betel/anim/b08_gifts_3",
+      "betel/anim/b08_gifts_3",
+      "betel/anim/b08_gifts_3",
+      "betel/anim/b08_gifts_3",
+      "betel/anim/b08_gifts_3",
+      "betel/anim/b08_gifts_3",
+      "betel/anim/b08_gifts_3",
+      "betel/anim/b08_gifts_3",
+      "betel/anim/b08_gifts_3",
+      "betel/anim/b08_gifts_3",
+      "betel/anim/b08_gifts_3",
+      "betel/anim/b08_gifts_3",
+      "betel/anim/b08_gifts_3",
+      "betel/anim/b08_gifts_3",
+      "betel/anim/b08_gifts_3",
+      "betel/anim/b08_gifts_3",
+      "betel/anim/b08_gifts_3",
+      "betel/anim/b08_gifts_3",
+      "betel/anim/b08_gifts_3",
+      "betel/anim/b08_gifts_3",
+      "betel/anim/b08_gifts_3",
+      "betel/anim/b08_gifts_3",
+      "betel/anim/b08_gifts_3",
+      "betel/anim/b08_gifts_3",
+      "betel/anim/b08_gifts_3",
+      "betel/anim/b08_gifts_3",
+      "betel/anim/b08_gifts_3",
+      "betel/anim/b08_gifts_3",
+      "betel/anim/b08_gifts_3",
+      "betel/anim/b08_gifts_3",
+      "betel/anim/b08_gifts_3",
+      "betel/anim/b08_gifts_3",
+      "betel/anim/b08_gifts_3"
+     ],
+     "start": 3.6
+    },
+    "pad": 1200,
+    "path": [
+     [
+      3.6,
+      -1100,
+      0
+     ],
+     [
+      3.7,
+      -1100,
+      0
+     ],
+     [
+      4.4,
+      0,
+      0
+     ],
+     [
+      11.03,
+      0,
+      0
+     ],
+     [
+      11.93,
+      -420,
+      0
+     ]
+    ],
+    "in": 3.6,
+    "out": 11.9667,
+    "hardIn": true,
+    "hardOut": true
+   },
+   {
+    "svg": "betel/anim/b08_bowl",
+    "pad": 1200,
+    "in": 3.6,
+    "out": 11.9667,
+    "path": [
+     [
+      3.6,
+      -1100,
+      0
+     ],
+     [
+      3.7,
+      -1100,
+      0
+     ],
+     [
+      4.4,
+      0,
+      0
+     ],
+     [
+      11.03,
+      0,
+      0
+     ],
+     [
+      11.93,
+      -420,
+      0
+     ]
+    ],
+    "hardIn": true,
+    "hardOut": true
+   },
+   {
+    "svg": "betel/anim/b08_over",
+    "pad": 1200,
+    "in": 3.6,
+    "out": 11.9667,
+    "path": [
+     [
+      3.6,
+      -1100,
+      0
+     ],
+     [
+      3.7,
+      -1100,
+      0
+     ],
+     [
+      4.4,
+      0,
+      0
+     ],
+     [
+      11.03,
+      0,
+      0
+     ],
+     [
+      11.93,
+      -420,
+      0
+     ]
+    ],
+    "hardIn": true,
+    "hardOut": true
+   },
+   {
+    "svg": "betel/anim/b08_guest0",
+    "pad": 1850,
+    "in": 3.6,
+    "out": 11.9667,
+    "path": [
+     [
+      3.6,
+      1750,
+      -60
+     ],
+     [
+      4.32,
+      1750,
+      -60
+     ],
+     [
+      4.87,
+      0,
+      0
+     ],
+     [
+      5.02,
+      0,
+      0
+     ],
+     [
+      5.67,
+      1750,
+      -80
+     ]
+    ],
+    "hardIn": true,
+    "hardOut": true
+   },
+   {
+    "svg": "betel/anim/b08_taken0",
+    "pad": 1850,
+    "in": 4.87,
+    "hardIn": true,
+    "out": 11.9667,
+    "path": [
+     [
+      3.6,
+      1750,
+      -60
+     ],
+     [
+      4.32,
+      1750,
+      -60
+     ],
+     [
+      4.87,
+      0,
+      0
+     ],
+     [
+      5.02,
+      0,
+      0
+     ],
+     [
+      5.67,
+      1750,
+      -80
+     ]
+    ],
+    "hardOut": true
+   },
+   {
+    "svg": "betel/anim/b08_guest1",
+    "pad": 1850,
+    "in": 3.6,
+    "out": 11.9667,
+    "path": [
+     [
+      3.6,
+      1750,
+      -60
+     ],
+     [
+      5.81,
+      1750,
+      -60
+     ],
+     [
+      6.36,
+      0,
+      0
+     ],
+     [
+      6.51,
+      0,
+      0
+     ],
+     [
+      7.16,
+      1750,
+      -80
+     ]
+    ],
+    "hardIn": true,
+    "hardOut": true
+   },
+   {
+    "svg": "betel/anim/b08_taken1",
+    "pad": 1850,
+    "in": 6.36,
+    "hardIn": true,
+    "out": 11.9667,
+    "path": [
+     [
+      3.6,
+      1750,
+      -60
+     ],
+     [
+      5.81,
+      1750,
+      -60
+     ],
+     [
+      6.36,
+      0,
+      0
+     ],
+     [
+      6.51,
+      0,
+      0
+     ],
+     [
+      7.16,
+      1750,
+      -80
+     ]
+    ],
+    "hardOut": true
+   },
+   {
+    "svg": "betel/anim/b08_guest2",
+    "pad": 1850,
+    "in": 3.6,
+    "out": 11.9667,
+    "path": [
+     [
+      3.6,
+      1750,
+      -60
+     ],
+     [
+      6.92,
+      1750,
+      -60
+     ],
+     [
+      7.47,
+      0,
+      0
+     ],
+     [
+      7.62,
+      0,
+      0
+     ],
+     [
+      8.27,
+      1750,
+      -80
+     ]
+    ],
+    "hardIn": true,
+    "hardOut": true
+   },
+   {
+    "svg": "betel/anim/b08_taken2",
+    "pad": 1850,
+    "in": 7.47,
+    "hardIn": true,
+    "out": 11.9667,
+    "path": [
+     [
+      3.6,
+      1750,
+      -60
+     ],
+     [
+      6.92,
+      1750,
+      -60
+     ],
+     [
+      7.47,
+      0,
+      0
+     ],
+     [
+      7.62,
+      0,
+      0
+     ],
+     [
+      8.27,
+      1750,
+      -80
+     ]
+    ],
+    "hardOut": true
+   },
+   {
+    "svg": "betel/anim/b08_palm",
+    "pad": 100,
+    "in": 3.6,
+    "out": 11.9667,
+    "path": [
+     [
+      3.6,
+      0,
+      1000
+     ],
+     [
+      8.71,
+      0,
+      1000
+     ],
+     [
+      9.31,
+      0,
+      0
+     ]
+    ],
+    "hardIn": true,
+    "hardOut": true
+   },
+   {
+    "svg": "betel/anim/b08_scroll_desk",
+    "in": 11.9667,
+    "out": 15.0,
+    "hardIn": true,
+    "hardOut": true
+   },
+   {
+    "svg": "betel/anim/b08_scroll_ink",
+    "cels": {
+     "order": [
+      "betel/anim/b08_scroll_ink_0",
+      "betel/anim/b08_scroll_ink_0",
+      "betel/anim/b08_scroll_ink_0",
+      "betel/anim/b08_scroll_ink_0",
+      "betel/anim/b08_scroll_ink_1",
+      "betel/anim/b08_scroll_ink_2",
+      "betel/anim/b08_scroll_ink_3",
+      "betel/anim/b08_scroll_ink_4",
+      "betel/anim/b08_scroll_ink_5",
+      "betel/anim/b08_scroll_ink_6",
+      "betel/anim/b08_scroll_ink_7",
+      "betel/anim/b08_scroll_ink_8",
+      "betel/anim/b08_scroll_ink_9",
+      "betel/anim/b08_scroll_ink_10",
+      "betel/anim/b08_scroll_ink_11",
+      "betel/anim/b08_scroll_ink_12",
+      "betel/anim/b08_scroll_ink_13",
+      "betel/anim/b08_scroll_ink_14",
+      "betel/anim/b08_scroll_ink_15",
+      "betel/anim/b08_scroll_ink_16",
+      "betel/anim/b08_scroll_ink_17",
+      "betel/anim/b08_scroll_ink_18",
+      "betel/anim/b08_scroll_ink_19",
+      "betel/anim/b08_scroll_ink_20",
+      "betel/anim/b08_scroll_ink_21",
+      "betel/anim/b08_scroll_ink_22",
+      "betel/anim/b08_scroll_ink_23",
+      "betel/anim/b08_scroll_ink_24",
+      "betel/anim/b08_scroll_ink_25",
+      "betel/anim/b08_scroll_ink_26",
+      "betel/anim/b08_scroll_ink_26",
+      "betel/anim/b08_scroll_ink_26"
+     ],
+     "start": 11.97
+    },
+    "in": 11.9667,
+    "out": 15.0,
+    "hardIn": true,
+    "hardOut": true
+   },
+   {
+    "svg": "betel/anim/b08_scroll_brush",
+    "pad": 1500,
+    "in": 11.9667,
+    "out": 15.0,
+    "path": [
+     [
+      11.9667,
+      1460,
+      280
+     ],
+     [
+      12.37,
+      1400,
+      220
+     ],
+     [
+      12.51,
+      1400,
+      442
+     ],
+     [
+      12.65,
+      1400,
+      664
+     ],
+     [
+      12.79,
+      1234,
+      220
+     ],
+     [
+      12.93,
+      1234,
+      442
+     ],
+     [
+      13.07,
+      1234,
+      664
+     ],
+     [
+      13.21,
+      1068,
+      220
+     ],
+     [
+      13.35,
+      1068,
+      442
+     ],
+     [
+      13.49,
+      1068,
+      664
+     ],
+     [
+      13.63,
+      902,
+      220
+     ],
+     [
+      13.77,
+      902,
+      442
+     ],
+     [
+      13.91,
+      902,
+      664
+     ],
+     [
+      14.06,
+      736,
+      220
+     ],
+     [
+      14.2,
+      736,
+      442
+     ],
+     [
+      14.34,
+      736,
+      664
+     ],
+     [
+      14.48,
+      570,
+      220
+     ],
+     [
+      14.62,
+      570,
+      442
+     ],
+     [
+      14.76,
+      570,
+      664
+     ],
+     [
+      15.0,
+      600,
+      822
+     ]
+    ],
+    "hardIn": true,
+    "hardOut": true
+   },
+   {
+    "svg": "betel/anim/b08_floor",
+    "in": 15.0,
+    "hardIn": true
+   },
+   {
+    "svg": "betel/anim/b08_host",
+    "in": 15.0,
+    "hardIn": true
+   },
+   {
+    "svg": "betel/anim/b08_guest",
+    "pad": 1100,
+    "in": 15.0,
+    "path": [
+     [
+      15.0,
+      -1050,
+      0
+     ],
+     [
+      15.67,
+      -1050,
+      0
+     ],
+     [
+      16.67,
+      0,
+      0
+     ]
+    ],
+    "hardIn": true
+   },
+   {
+    "svg": "betel/anim/b08_reach",
+    "cels": {
+     "order": [
+      "betel/anim/b08_reach_0",
+      "betel/anim/b08_reach_0",
+      "betel/anim/b08_reach_0",
+      "betel/anim/b08_reach_0",
+      "betel/anim/b08_reach_0",
+      "betel/anim/b08_reach_0",
+      "betel/anim/b08_reach_0",
+      "betel/anim/b08_reach_0",
+      "betel/anim/b08_reach_0",
+      "betel/anim/b08_reach_0",
+      "betel/anim/b08_reach_0",
+      "betel/anim/b08_reach_0",
+      "betel/anim/b08_reach_0",
+      "betel/anim/b08_reach_0",
+      "betel/anim/b08_reach_0",
+      "betel/anim/b08_reach_0",
+      "betel/anim/b08_reach_0",
+      "betel/anim/b08_reach_0",
+      "betel/anim/b08_reach_0",
+      "betel/anim/b08_reach_0",
+      "betel/anim/b08_reach_0",
+      "betel/anim/b08_reach_0",
+      "betel/anim/b08_reach_0",
+      "betel/anim/b08_reach_0",
+      "betel/anim/b08_reach_0",
+      "betel/anim/b08_reach_0",
+      "betel/anim/b08_reach_0",
+      "betel/anim/b08_reach_0",
+      "betel/anim/b08_reach_0",
+      "betel/anim/b08_reach_0",
+      "betel/anim/b08_reach_0",
+      "betel/anim/b08_reach_0",
+      "betel/anim/b08_reach_0",
+      "betel/anim/b08_reach_0",
+      "betel/anim/b08_reach_0",
+      "betel/anim/b08_reach_0",
+      "betel/anim/b08_reach_0",
+      "betel/anim/b08_reach_0",
+      "betel/anim/b08_reach_1",
+      "betel/anim/b08_reach_2",
+      "betel/anim/b08_reach_3",
+      "betel/anim/b08_reach_4",
+      "betel/anim/b08_reach_5",
+      "betel/anim/b08_reach_6",
+      "betel/anim/b08_reach_7",
+      "betel/anim/b08_reach_7",
+      "betel/anim/b08_reach_7",
+      "betel/anim/b08_reach_7",
+      "betel/anim/b08_reach_7",
+      "betel/anim/b08_reach_7",
+      "betel/anim/b08_reach_7",
+      "betel/anim/b08_reach_7",
+      "betel/anim/b08_reach_7",
+      "betel/anim/b08_reach_7",
+      "betel/anim/b08_reach_7",
+      "betel/anim/b08_reach_7",
+      "betel/anim/b08_reach_7",
+      "betel/anim/b08_reach_7",
+      "betel/anim/b08_reach_7",
+      "betel/anim/b08_reach_7",
+      "betel/anim/b08_reach_7",
+      "betel/anim/b08_reach_7",
+      "betel/anim/b08_reach_7",
+      "betel/anim/b08_reach_7"
+     ],
+     "start": 15.0
+    },
+    "in": 15.0,
+    "hardIn": true
+   }
+  ],
+  "labels": [
+   {
+    "id": "q",
+    "text": "?",
+    "x": 1290,
+    "y": 330,
+    "w": 110,
+    "h": 130,
+    "focal": true,
+    "size": 96,
+    "in": 2.78,
+    "out": 3.6,
+    "hardOut": true
+   },
+   {
+    "id": "when",
+    "text": "Java, early 1400s",
+    "x": 758,
+    "y": 60,
+    "w": 450,
+    "h": 76,
+    "in": 15.0,
+    "hardIn": true
+   }
+  ],
+  "camera": [
+   {
+    "at": 15.0,
+    "in": 15.0,
+    "out": 21.21,
+    "from": 1.0,
+    "scale": 1.04,
+    "focus": [
+     960,
+     700
+    ]
+   }
+  ]
+ },
+ {
+  "id": "BetelMove09",
+  "duration_sec": 11.7,
+  "layers": [
+   {
+    "svg": "betel/anim/b09_wall",
+    "out": 7.7,
+    "hardOut": true
+   },
+   {
+    "svg": "betel/anim/b09_giver",
+    "pad": 200,
+    "out": 7.7,
+    "path": [
+     [
+      0,
+      -60,
+      0
+     ],
+     [
+      0.9,
+      0,
+      0
+     ]
+    ],
+    "hardOut": true
+   },
+   {
+    "svg": "betel/anim/b09_taker",
+    "pad": 200,
+    "out": 7.7,
+    "path": [
+     [
+      0,
+      60,
+      0
+     ],
+     [
+      0.9,
+      0,
+      0
+     ]
+    ],
+    "hardOut": true
+   },
+   {
+    "svg": "betel/anim/b09_gift",
+    "pad": 300,
+    "out": 7.7,
+    "path": [
+     [
+      0,
+      -60,
+      0
+     ],
+     [
+      0.9,
+      0,
+      0
+     ],
+     [
+      2.32,
+      0,
+      0
+     ],
+     [
+      2.82,
+      450,
+      -120
+     ],
+     [
+      3.32,
+      905,
+      0
+     ]
+    ],
+    "hardOut": true
+   },
+   {
+    "svg": "betel/anim/b09_bond",
+    "cels": {
+     "order": [
+      "betel/anim/b09_bond_0",
+      "betel/anim/b09_bond_1",
+      "betel/anim/b09_bond_2",
+      "betel/anim/b09_bond_3",
+      "betel/anim/b09_bond_4",
+      "betel/anim/b09_bond_5",
+      "betel/anim/b09_bond_6",
+      "betel/anim/b09_bond_7",
+      "betel/anim/b09_bond_8",
+      "betel/anim/b09_bond_9",
+      "betel/anim/b09_bond_9",
+      "betel/anim/b09_bond_9",
+      "betel/anim/b09_bond_9",
+      "betel/anim/b09_bond_9",
+      "betel/anim/b09_bond_9",
+      "betel/anim/b09_bond_9",
+      "betel/anim/b09_bond_9",
+      "betel/anim/b09_bond_9",
+      "betel/anim/b09_bond_9",
+      "betel/anim/b09_bond_10",
+      "betel/anim/b09_bond_11",
+      "betel/anim/b09_bond_12",
+      "betel/anim/b09_bond_13",
+      "betel/anim/b09_bond_14",
+      "betel/anim/b09_bond_14",
+      "betel/anim/b09_bond_15",
+      "betel/anim/b09_bond_15",
+      "betel/anim/b09_bond_15",
+      "betel/anim/b09_bond_15",
+      "betel/anim/b09_bond_15",
+      "betel/anim/b09_bond_15",
+      "betel/anim/b09_bond_15",
+      "betel/anim/b09_bond_15",
+      "betel/anim/b09_bond_15",
+      "betel/anim/b09_bond_15",
+      "betel/anim/b09_bond_15",
+      "betel/anim/b09_bond_15",
+      "betel/anim/b09_bond_15",
+      "betel/anim/b09_bond_15",
+      "betel/anim/b09_bond_15",
+      "betel/anim/b09_bond_15"
+     ],
+     "start": 3.72
+    },
+    "in": 3.72,
+    "out": 7.7,
+    "hardOut": true
+   },
+   {
+    "svg": "betel/anim/b09_split",
+    "in": 7.7,
+    "hardIn": true
+   },
+   {
+    "svg": "betel/anim/b09_top",
+    "in": 7.7,
+    "hardIn": true
+   },
+   {
+    "svg": "betel/anim/b09_bond2",
+    "in": 7.7,
+    "hardIn": true
+   },
+   {
+    "svg": "betel/anim/b09_low",
+    "pad": 800,
+    "in": 7.7,
+    "path": [
+     [
+      7.7,
+      -700,
+      0
+     ],
+     [
+      7.8,
+      -700,
+      0
+     ],
+     [
+      8.6,
+      0,
+      0
+     ]
+    ],
+    "hardIn": true
+   },
+   {
+    "svg": "betel/anim/b09_palm",
+    "pad": 600,
+    "in": 7.7,
+    "path": [
+     [
+      7.7,
+      0,
+      520
+     ],
+     [
+      10.13,
+      0,
+      520
+     ],
+     [
+      10.58,
+      0,
+      0
+     ]
+    ],
+    "hardIn": true
+   },
+   {
+    "svg": "betel/anim/b09_string",
+    "cels": {
+     "order": [
+      "betel/anim/b09_string_0",
+      "betel/anim/b09_string_0",
+      "betel/anim/b09_string_0",
+      "betel/anim/b09_string_0",
+      "betel/anim/b09_string_0",
+      "betel/anim/b09_string_0",
+      "betel/anim/b09_string_0",
+      "betel/anim/b09_string_0",
+      "betel/anim/b09_string_0",
+      "betel/anim/b09_string_0",
+      "betel/anim/b09_string_0",
+      "betel/anim/b09_string_0",
+      "betel/anim/b09_string_0",
+      "betel/anim/b09_string_0",
+      "betel/anim/b09_string_0",
+      "betel/anim/b09_string_0",
+      "betel/anim/b09_string_0",
+      "betel/anim/b09_string_0",
+      "betel/anim/b09_string_0",
+      "betel/anim/b09_string_0",
+      "betel/anim/b09_string_1",
+      "betel/anim/b09_string_2",
+      "betel/anim/b09_string_3",
+      "betel/anim/b09_string_4",
+      "betel/anim/b09_string_5",
+      "betel/anim/b09_string_6",
+      "betel/anim/b09_string_6",
+      "betel/anim/b09_string_6",
+      "betel/anim/b09_string_6",
+      "betel/anim/b09_string_6",
+      "betel/anim/b09_string_6",
+      "betel/anim/b09_string_6",
+      "betel/anim/b09_string_6"
+     ],
+     "start": 8.6
+    },
+    "in": 8.6
+   },
+   {
+    "svg": "betel/anim/b09_divide",
+    "in": 7.7,
+    "hardIn": true
+   }
+  ],
+  "labels": [
+   {
+    "id": "a",
+    "text": "Accept: a bond",
+    "x": 750,
+    "y": 100,
+    "w": 420,
+    "h": 76,
+    "in": 4.62,
+    "out": 7.7,
+    "hardOut": true
+   },
+   {
+    "id": "a2",
+    "text": "Accept: a bond",
+    "x": 770,
+    "y": 40,
+    "w": 420,
+    "h": 76,
+    "in": 7.7,
+    "hardIn": true
+   },
+   {
+    "id": "r",
+    "text": "Refuse: a cold message",
+    "x": 680,
+    "y": 580,
+    "w": 590,
+    "h": 76,
+    "in": 9.5
+   }
+  ]
+ },
+ {
+  "id": "BetelMove10",
+  "duration_sec": 7.433333333333334,
+  "layers": [
+   {
+    "svg": "betel/anim/b10_box"
+   },
+   {
+    "svg": "betel/anim/b10_hand",
+    "pad": 1000,
+    "path": [
+     [
+      0,
+      -250,
+      -700
+     ],
+     [
+      0.35,
+      -250,
+      -700
+     ],
+     [
+      1.14,
+      -650,
+      130
+     ],
+     [
+      1.49,
+      -590,
+      130
+     ],
+     [
+      1.84,
+      -690,
+      130
+     ],
+     [
+      2.19,
+      -640,
+      130
+     ],
+     [
+      4.08,
+      -640,
+      110
+     ],
+     [
+      5.21,
+      -900,
+      190
+     ],
+     [
+      5.36,
+      -900,
+      190
+     ],
+     [
+      6.1,
+      0,
+      0
+     ]
+    ]
+   },
+   {
+    "svg": "betel/anim/b10_leaf",
+    "pad": 1000,
+    "in": 5.26,
+    "hardIn": true,
+    "path": [
+     [
+      0,
+      -250,
+      -700
+     ],
+     [
+      0.35,
+      -250,
+      -700
+     ],
+     [
+      1.14,
+      -650,
+      130
+     ],
+     [
+      1.49,
+      -590,
+      130
+     ],
+     [
+      1.84,
+      -690,
+      130
+     ],
+     [
+      2.19,
+      -640,
+      130
+     ],
+     [
+      4.08,
+      -640,
+      110
+     ],
+     [
+      5.21,
+      -900,
+      190
+     ],
+     [
+      5.36,
+      -900,
+      190
+     ],
+     [
+      6.1,
+      0,
+      0
+     ]
+    ]
+   },
+   {
+    "svg": "betel/anim/b10_thumb",
+    "pad": 1000,
+    "path": [
+     [
+      0,
+      -250,
+      -700
+     ],
+     [
+      0.35,
+      -250,
+      -700
+     ],
+     [
+      1.14,
+      -650,
+      130
+     ],
+     [
+      1.49,
+      -590,
+      130
+     ],
+     [
+      1.84,
+      -690,
+      130
+     ],
+     [
+      2.19,
+      -640,
+      130
+     ],
+     [
+      4.08,
+      -640,
+      110
+     ],
+     [
+      5.21,
+      -900,
+      190
+     ],
+     [
+      5.36,
+      -900,
+      190
+     ],
+     [
+      6.1,
+      0,
+      0
+     ]
+    ]
+   },
+   {
+    "svg": "betel/anim/b10_host",
+    "pad": 200,
+    "path": [
+     [
+      0,
+      -40,
+      0
+     ],
+     [
+      1.14,
+      -40,
+      0
+     ],
+     [
+      1.44,
+      30,
+      -26
+     ],
+     [
+      5.8,
+      30,
+      -26
+     ],
+     [
+      6.4,
+      0,
+      0
+     ]
+    ]
+   }
+  ],
+  "labels": [
+   {
+    "id": "s",
+    "text": "Singapore",
+    "x": 60,
+    "y": 60,
+    "w": 300,
+    "h": 76,
+    "in": 2.96
+   },
+   {
+    "id": "j",
+    "text": "Just the leaf",
+    "x": 1450,
+    "y": 690,
+    "w": 360,
+    "h": 76,
+    "focal": true,
+    "in": 6.1
+   }
+  ]
+ },
+ {
+  "id": "BetelMove11",
+  "duration_sec": 14.866666666666667,
+  "layers": [
+   {
+    "svg": "betel/anim/b11_rooma",
+    "out": 3.4333,
+    "hardOut": true
+   },
+   {
+    "svg": "betel/anim/b11_hosta",
+    "cels": {
+     "order": [
+      "betel/anim/b11_hosta_0",
+      "betel/anim/b11_hosta_0",
+      "betel/anim/b11_hosta_0",
+      "betel/anim/b11_hosta_0",
+      "betel/anim/b11_hosta_1",
+      "betel/anim/b11_hosta_1",
+      "betel/anim/b11_hosta_1",
+      "betel/anim/b11_hosta_1",
+      "betel/anim/b11_hosta_1",
+      "betel/anim/b11_hosta_1",
+      "betel/anim/b11_hosta_1",
+      "betel/anim/b11_hosta_1",
+      "betel/anim/b11_hosta_1",
+      "betel/anim/b11_hosta_1",
+      "betel/anim/b11_hosta_1",
+      "betel/anim/b11_hosta_1",
+      "betel/anim/b11_hosta_1",
+      "betel/anim/b11_hosta_1",
+      "betel/anim/b11_hosta_1",
+      "betel/anim/b11_hosta_1",
+      "betel/anim/b11_hosta_1",
+      "betel/anim/b11_hosta_1",
+      "betel/anim/b11_hosta_1",
+      "betel/anim/b11_hosta_1",
+      "betel/anim/b11_hosta_1",
+      "betel/anim/b11_hosta_0",
+      "betel/anim/b11_hosta_0",
+      "betel/anim/b11_hosta_0",
+      "betel/anim/b11_hosta_0",
+      "betel/anim/b11_hosta_0",
+      "betel/anim/b11_hosta_0",
+      "betel/anim/b11_hosta_0",
+      "betel/anim/b11_hosta_0",
+      "betel/anim/b11_hosta_0",
+      "betel/anim/b11_hosta_0",
+      "betel/anim/b11_hosta_0"
+     ],
+     "start": 0
+    },
+    "out": 3.4333,
+    "hardOut": true
+   },
+   {
+    "svg": "betel/anim/b11_roomb",
+    "in": 8.3667,
+    "hardIn": true
+   },
+   {
+    "svg": "betel/anim/b11_hostb",
+    "cels": {
+     "order": [
+      "betel/anim/b11_hostb_0",
+      "betel/anim/b11_hostb_0",
+      "betel/anim/b11_hostb_0",
+      "betel/anim/b11_hostb_0",
+      "betel/anim/b11_hostb_1",
+      "betel/anim/b11_hostb_1",
+      "betel/anim/b11_hostb_1",
+      "betel/anim/b11_hostb_1",
+      "betel/anim/b11_hostb_1",
+      "betel/anim/b11_hostb_1",
+      "betel/anim/b11_hostb_1",
+      "betel/anim/b11_hostb_1",
+      "betel/anim/b11_hostb_1",
+      "betel/anim/b11_hostb_1",
+      "betel/anim/b11_hostb_0",
+      "betel/anim/b11_hostb_0",
+      "betel/anim/b11_hostb_0",
+      "betel/anim/b11_hostb_0",
+      "betel/anim/b11_hostb_0",
+      "betel/anim/b11_hostb_0",
+      "betel/anim/b11_hostb_0",
+      "betel/anim/b11_hostb_0",
+      "betel/anim/b11_hostb_0",
+      "betel/anim/b11_hostb_0",
+      "betel/anim/b11_hostb_0",
+      "betel/anim/b11_hostb_0",
+      "betel/anim/b11_hostb_0",
+      "betel/anim/b11_hostb_0",
+      "betel/anim/b11_hostb_0",
+      "betel/anim/b11_hostb_0",
+      "betel/anim/b11_hostb_0",
+      "betel/anim/b11_hostb_0",
+      "betel/anim/b11_hostb_0",
+      "betel/anim/b11_hostb_0",
+      "betel/anim/b11_hostb_0",
+      "betel/anim/b11_hostb_1",
+      "betel/anim/b11_hostb_1",
+      "betel/anim/b11_hostb_1",
+      "betel/anim/b11_hostb_1",
+      "betel/anim/b11_hostb_1",
+      "betel/anim/b11_hostb_1",
+      "betel/anim/b11_hostb_1",
+      "betel/anim/b11_hostb_1",
+      "betel/anim/b11_hostb_1",
+      "betel/anim/b11_hostb_2",
+      "betel/anim/b11_hostb_2",
+      "betel/anim/b11_hostb_2",
+      "betel/anim/b11_hostb_2",
+      "betel/anim/b11_hostb_2",
+      "betel/anim/b11_hostb_2",
+      "betel/anim/b11_hostb_2",
+      "betel/anim/b11_hostb_2",
+      "betel/anim/b11_hostb_2",
+      "betel/anim/b11_hostb_2",
+      "betel/anim/b11_hostb_2",
+      "betel/anim/b11_hostb_2",
+      "betel/anim/b11_hostb_2",
+      "betel/anim/b11_hostb_2",
+      "betel/anim/b11_hostb_2",
+      "betel/anim/b11_hostb_2",
+      "betel/anim/b11_hostb_2",
+      "betel/anim/b11_hostb_2",
+      "betel/anim/b11_hostb_2",
+      "betel/anim/b11_hostb_2",
+      "betel/anim/b11_hostb_2",
+      "betel/anim/b11_hostb_2",
+      "betel/anim/b11_hostb_2"
+     ],
+     "start": 8.37
+    },
+    "in": 8.3667,
+    "hardIn": true
+   },
+   {
+    "svg": "betel/anim/b11_guesta",
+    "cels": {
+     "order": [
+      "betel/anim/b11_guesta_0",
+      "betel/anim/b11_guesta_0",
+      "betel/anim/b11_guesta_0",
+      "betel/anim/b11_guesta_0",
+      "betel/anim/b11_guesta_0",
+      "betel/anim/b11_guesta_0",
+      "betel/anim/b11_guesta_0",
+      "betel/anim/b11_guesta_0",
+      "betel/anim/b11_guesta_0",
+      "betel/anim/b11_guesta_1",
+      "betel/anim/b11_guesta_1",
+      "betel/anim/b11_guesta_1",
+      "betel/anim/b11_guesta_1",
+      "betel/anim/b11_guesta_1",
+      "betel/anim/b11_guesta_1",
+      "betel/anim/b11_guesta_1",
+      "betel/anim/b11_guesta_1",
+      "betel/anim/b11_guesta_1",
+      "betel/anim/b11_guesta_1",
+      "betel/anim/b11_guesta_0",
+      "betel/anim/b11_guesta_0",
+      "betel/anim/b11_guesta_0",
+      "betel/anim/b11_guesta_0",
+      "betel/anim/b11_guesta_0",
+      "betel/anim/b11_guesta_0",
+      "betel/anim/b11_guesta_0",
+      "betel/anim/b11_guesta_0",
+      "betel/anim/b11_guesta_0",
+      "betel/anim/b11_guesta_0",
+      "betel/anim/b11_guesta_1",
+      "betel/anim/b11_guesta_1",
+      "betel/anim/b11_guesta_1",
+      "betel/anim/b11_guesta_1",
+      "betel/anim/b11_guesta_1",
+      "betel/anim/b11_guesta_1",
+      "betel/anim/b11_guesta_1"
+     ],
+     "start": 0
+    },
+    "out": 3.4333,
+    "hardOut": true
+   },
+   {
+    "svg": "betel/anim/b11_traya",
+    "cels": {
+     "order": [
+      "betel/anim/b11_traya_0",
+      "betel/anim/b11_traya_1",
+      "betel/anim/b11_traya_2",
+      "betel/anim/b11_traya_2",
+      "betel/anim/b11_traya_2",
+      "betel/anim/b11_traya_2",
+      "betel/anim/b11_traya_2",
+      "betel/anim/b11_traya_2",
+      "betel/anim/b11_traya_2",
+      "betel/anim/b11_traya_2",
+      "betel/anim/b11_traya_2",
+      "betel/anim/b11_traya_2",
+      "betel/anim/b11_traya_2",
+      "betel/anim/b11_traya_2",
+      "betel/anim/b11_traya_2",
+      "betel/anim/b11_traya_2",
+      "betel/anim/b11_traya_2",
+      "betel/anim/b11_traya_2",
+      "betel/anim/b11_traya_2",
+      "betel/anim/b11_traya_2",
+      "betel/anim/b11_traya_2",
+      "betel/anim/b11_traya_2",
+      "betel/anim/b11_traya_2",
+      "betel/anim/b11_traya_2",
+      "betel/anim/b11_traya_2",
+      "betel/anim/b11_traya_2",
+      "betel/anim/b11_traya_2",
+      "betel/anim/b11_traya_2"
+     ],
+     "start": 0.8
+    },
+    "in": 0.8,
+    "out": 3.4333,
+    "hardOut": true
+   },
+   {
+    "svg": "betel/anim/b11_trayb",
+    "in": 8.3667,
+    "hardIn": true
+   },
+   {
+    "svg": "betel/anim/b11_guestb",
+    "cels": {
+     "order": [
+      "betel/anim/b11_guestb_0",
+      "betel/anim/b11_guestb_0",
+      "betel/anim/b11_guestb_0",
+      "betel/anim/b11_guestb_0",
+      "betel/anim/b11_guestb_0",
+      "betel/anim/b11_guestb_0",
+      "betel/anim/b11_guestb_0",
+      "betel/anim/b11_guestb_0",
+      "betel/anim/b11_guestb_0",
+      "betel/anim/b11_guestb_0",
+      "betel/anim/b11_guestb_0",
+      "betel/anim/b11_guestb_0",
+      "betel/anim/b11_guestb_0",
+      "betel/anim/b11_guestb_0",
+      "betel/anim/b11_guestb_0",
+      "betel/anim/b11_guestb_0",
+      "betel/anim/b11_guestb_0",
+      "betel/anim/b11_guestb_0",
+      "betel/anim/b11_guestb_0",
+      "betel/anim/b11_guestb_0",
+      "betel/anim/b11_guestb_0",
+      "betel/anim/b11_guestb_0",
+      "betel/anim/b11_guestb_0",
+      "betel/anim/b11_guestb_0",
+      "betel/anim/b11_guestb_0",
+      "betel/anim/b11_guestb_0",
+      "betel/anim/b11_guestb_0",
+      "betel/anim/b11_guestb_0",
+      "betel/anim/b11_guestb_0",
+      "betel/anim/b11_guestb_0",
+      "betel/anim/b11_guestb_0",
+      "betel/anim/b11_guestb_0",
+      "betel/anim/b11_guestb_0",
+      "betel/anim/b11_guestb_0",
+      "betel/anim/b11_guestb_0",
+      "betel/anim/b11_guestb_0",
+      "betel/anim/b11_guestb_0",
+      "betel/anim/b11_guestb_0",
+      "betel/anim/b11_guestb_0",
+      "betel/anim/b11_guestb_0",
+      "betel/anim/b11_guestb_0",
+      "betel/anim/b11_guestb_0",
+      "betel/anim/b11_guestb_0",
+      "betel/anim/b11_guestb_0",
+      "betel/anim/b11_guestb_0",
+      "betel/anim/b11_guestb_0",
+      "betel/anim/b11_guestb_0",
+      "betel/anim/b11_guestb_0",
+      "betel/anim/b11_guestb_1",
+      "betel/anim/b11_guestb_1",
+      "betel/anim/b11_guestb_2",
+      "betel/anim/b11_guestb_2",
+      "betel/anim/b11_guestb_2",
+      "betel/anim/b11_guestb_2",
+      "betel/anim/b11_guestb_2",
+      "betel/anim/b11_guestb_2",
+      "betel/anim/b11_guestb_2",
+      "betel/anim/b11_guestb_2",
+      "betel/anim/b11_guestb_2",
+      "betel/anim/b11_guestb_2",
+      "betel/anim/b11_guestb_2",
+      "betel/anim/b11_guestb_2",
+      "betel/anim/b11_guestb_2",
+      "betel/anim/b11_guestb_2",
+      "betel/anim/b11_guestb_2",
+      "betel/anim/b11_guestb_2",
+      "betel/anim/b11_guestb_2"
+     ],
+     "start": 8.37
+    },
+    "pad": 200,
+    "path": [
+     [
+      8.37,
+      0,
+      0
+     ],
+     [
+      13.36,
+      0,
+      0
+     ],
+     [
+      14.06,
+      90,
+      0
+     ]
+    ],
+    "in": 8.3667,
+    "hardIn": true
+   },
+   {
+    "svg": "betel/anim/b11_desk",
+    "in": 3.4333,
+    "out": 8.3667,
+    "hardIn": true,
+    "hardOut": true
+   },
+   {
+    "svg": "betel/anim/b11_book",
+    "pad": 300,
+    "in": 3.4333,
+    "out": 4.76,
+    "hardOut": true,
+    "path": [
+     [
+      3.43,
+      0,
+      420
+     ],
+     [
+      3.93,
+      0,
+      0
+     ]
+    ],
+    "hardIn": true
+   },
+   {
+    "svg": "betel/anim/b11_spread",
+    "in": 4.76,
+    "hardIn": true,
+    "out": 8.3667,
+    "hardOut": true
+   },
+   {
+    "svg": "betel/anim/b11_ghost",
+    "cels": {
+     "order": [
+      "betel/anim/b11_ghost_0",
+      "betel/anim/b11_ghost_1",
+      "betel/anim/b11_ghost_2",
+      "betel/anim/b11_ghost_2",
+      "betel/anim/b11_ghost_2",
+      "betel/anim/b11_ghost_2",
+      "betel/anim/b11_ghost_2",
+      "betel/anim/b11_ghost_2",
+      "betel/anim/b11_ghost_2",
+      "betel/anim/b11_ghost_2",
+      "betel/anim/b11_ghost_2",
+      "betel/anim/b11_ghost_2",
+      "betel/anim/b11_ghost_2",
+      "betel/anim/b11_ghost_2",
+      "betel/anim/b11_ghost_2",
+      "betel/anim/b11_ghost_2",
+      "betel/anim/b11_ghost_2",
+      "betel/anim/b11_ghost_2",
+      "betel/anim/b11_ghost_2",
+      "betel/anim/b11_ghost_3",
+      "betel/anim/b11_ghost_4",
+      "betel/anim/b11_ghost_5",
+      "betel/anim/b11_ghost_5",
+      "betel/anim/b11_ghost_5"
+     ],
+     "start": 10.78
+    },
+    "in": 10.78,
+    "out": 12.98
+   }
+  ],
+  "labels": [
+   {
+    "id": "d",
+    "text": "Book’s date disputed",
+    "x": 1320,
+    "y": 60,
+    "w": 540,
+    "h": 76,
+    "in": 4.8,
+    "out": 8.3667,
+    "hardOut": true
+   },
+   {
+    "id": "w",
+    "text": "Partly in today’s Vietnam",
+    "x": 60,
+    "y": 60,
+    "w": 620,
+    "h": 76,
+    "in": 6.11
+   }
+  ],
+  "camera": [
+   {
+    "at": 3.4333,
+    "in": 3.43,
+    "out": 8.37,
+    "from": 1.0,
+    "scale": 1.06,
+    "focus": [
+     960,
+     560
+    ]
+   },
+   {
+    "at": 8.3667,
+    "in": 8.37,
+    "out": 14.87,
+    "from": 1.0,
+    "scale": 1.04,
+    "focus": [
+     960,
+     260
+    ]
+   }
+  ]
+ },
+ {
+  "id": "BetelMove12",
+  "duration_sec": 16.733333333333334,
+  "layers": [
+   {
+    "svg": "betel/anim/b12_mat",
+    "out": 1.8333,
+    "hardOut": true
+   },
+   {
+    "svg": "betel/anim/b12_near",
+    "out": 1.8333,
+    "hardOut": true
+   },
+   {
+    "svg": "betel/anim/b12_gap0",
+    "cels": {
+     "order": [
+      "betel/anim/b12_gap0_0",
+      "betel/anim/b12_gap0_0",
+      "betel/anim/b12_gap0_1",
+      "betel/anim/b12_gap0_1",
+      "betel/anim/b12_gap0_1",
+      "betel/anim/b12_gap0_0",
+      "betel/anim/b12_gap0_0",
+      "betel/anim/b12_gap0_0",
+      "betel/anim/b12_gap0_0",
+      "betel/anim/b12_gap0_1",
+      "betel/anim/b12_gap0_1",
+      "betel/anim/b12_gap0_1",
+      "betel/anim/b12_gap0_0",
+      "betel/anim/b12_gap0_0",
+      "betel/anim/b12_gap0_0"
+     ],
+     "start": 0.5
+    },
+    "in": 0.5,
+    "out": 1.8333,
+    "hardOut": true
+   },
+   {
+    "svg": "betel/anim/b12_page_desk",
+    "in": 1.8333,
+    "out": 6.6667,
+    "hardIn": true,
+    "hardOut": true
+   },
+   {
+    "svg": "betel/anim/b12_page_ink",
+    "cels": {
+     "order": [
+      "betel/anim/b12_page_ink_0",
+      "betel/anim/b12_page_ink_0",
+      "betel/anim/b12_page_ink_0",
+      "betel/anim/b12_page_ink_0",
+      "betel/anim/b12_page_ink_0",
+      "betel/anim/b12_page_ink_1",
+      "betel/anim/b12_page_ink_2",
+      "betel/anim/b12_page_ink_3",
+      "betel/anim/b12_page_ink_4",
+      "betel/anim/b12_page_ink_5",
+      "betel/anim/b12_page_ink_6",
+      "betel/anim/b12_page_ink_7",
+      "betel/anim/b12_page_ink_8",
+      "betel/anim/b12_page_ink_9",
+      "betel/anim/b12_page_ink_10",
+      "betel/anim/b12_page_ink_11",
+      "betel/anim/b12_page_ink_12",
+      "betel/anim/b12_page_ink_13",
+      "betel/anim/b12_page_ink_14",
+      "betel/anim/b12_page_ink_15",
+      "betel/anim/b12_page_ink_16",
+      "betel/anim/b12_page_ink_17",
+      "betel/anim/b12_page_ink_18",
+      "betel/anim/b12_page_ink_19",
+      "betel/anim/b12_page_ink_20",
+      "betel/anim/b12_page_ink_21",
+      "betel/anim/b12_page_ink_22",
+      "betel/anim/b12_page_ink_23",
+      "betel/anim/b12_page_ink_24",
+      "betel/anim/b12_page_ink_25",
+      "betel/anim/b12_page_ink_26",
+      "betel/anim/b12_page_ink_27",
+      "betel/anim/b12_page_ink_28",
+      "betel/anim/b12_page_ink_29",
+      "betel/anim/b12_page_ink_30",
+      "betel/anim/b12_page_ink_31",
+      "betel/anim/b12_page_ink_32",
+      "betel/anim/b12_page_ink_33",
+      "betel/anim/b12_page_ink_34",
+      "betel/anim/b12_page_ink_35",
+      "betel/anim/b12_page_ink_36",
+      "betel/anim/b12_page_ink_37",
+      "betel/anim/b12_page_ink_38",
+      "betel/anim/b12_page_ink_39",
+      "betel/anim/b12_page_ink_40",
+      "betel/anim/b12_page_ink_41",
+      "betel/anim/b12_page_ink_42",
+      "betel/anim/b12_page_ink_43",
+      "betel/anim/b12_page_ink_43",
+      "betel/anim/b12_page_ink_43"
+     ],
+     "start": 1.83
+    },
+    "in": 1.8333,
+    "out": 6.6667,
+    "hardIn": true,
+    "hardOut": true
+   },
+   {
+    "svg": "betel/anim/b12_page_brush",
+    "pad": 1500,
+    "in": 1.8333,
+    "out": 6.6667,
+    "path": [
+     [
+      1.8333,
+      590,
+      320
+     ],
+     [
+      2.23,
+      530,
+      260
+     ],
+     [
+      2.47,
+      820,
+      260
+     ],
+     [
+      2.71,
+      1110,
+      260
+     ],
+     [
+      2.95,
+      530,
+      380
+     ],
+     [
+      3.19,
+      820,
+      380
+     ],
+     [
+      3.42,
+      1110,
+      380
+     ],
+     [
+      3.66,
+      530,
+      500
+     ],
+     [
+      3.9,
+      760,
+      500
+     ],
+     [
+      4.14,
+      990,
+      500
+     ],
+     [
+      4.38,
+      530,
+      620
+     ],
+     [
+      4.61,
+      820,
+      620
+     ],
+     [
+      4.85,
+      1110,
+      620
+     ],
+     [
+      5.09,
+      530,
+      740
+     ],
+     [
+      5.33,
+      820,
+      740
+     ],
+     [
+      5.56,
+      1110,
+      740
+     ],
+     [
+      5.8,
+      530,
+      860
+     ],
+     [
+      6.04,
+      760,
+      860
+     ],
+     [
+      6.28,
+      990,
+      860
+     ],
+     [
+      6.62,
+      1204,
+      870
+     ]
+    ],
+    "hardIn": true,
+    "hardOut": true
+   },
+   {
+    "svg": "betel/anim/b12_mat2",
+    "in": 6.6667,
+    "hardIn": true
+   },
+   {
+    "svg": "betel/anim/b12_left_plate",
+    "in": 6.6667,
+    "hardIn": true
+   },
+   {
+    "svg": "betel/anim/b12_left_rolls",
+    "cels": {
+     "order": [
+      "betel/anim/b12_left_rolls_0",
+      "betel/anim/b12_left_rolls_0",
+      "betel/anim/b12_left_rolls_0",
+      "betel/anim/b12_left_rolls_1",
+      "betel/anim/b12_left_rolls_2",
+      "betel/anim/b12_left_rolls_2",
+      "betel/anim/b12_left_rolls_3",
+      "betel/anim/b12_left_rolls_4",
+      "betel/anim/b12_left_rolls_4",
+      "betel/anim/b12_left_rolls_5",
+      "betel/anim/b12_left_rolls_6",
+      "betel/anim/b12_left_rolls_7",
+      "betel/anim/b12_left_rolls_7",
+      "betel/anim/b12_left_rolls_8",
+      "betel/anim/b12_left_rolls_9",
+      "betel/anim/b12_left_rolls_10",
+      "betel/anim/b12_left_rolls_10",
+      "betel/anim/b12_left_rolls_10",
+      "betel/anim/b12_left_rolls_10",
+      "betel/anim/b12_left_rolls_10",
+      "betel/anim/b12_left_rolls_10",
+      "betel/anim/b12_left_rolls_10",
+      "betel/anim/b12_left_rolls_10",
+      "betel/anim/b12_left_rolls_10",
+      "betel/anim/b12_left_rolls_10",
+      "betel/anim/b12_left_rolls_10",
+      "betel/anim/b12_left_rolls_10",
+      "betel/anim/b12_left_rolls_10",
+      "betel/anim/b12_left_rolls_10",
+      "betel/anim/b12_left_rolls_10",
+      "betel/anim/b12_left_rolls_10",
+      "betel/anim/b12_left_rolls_10",
+      "betel/anim/b12_left_rolls_10",
+      "betel/anim/b12_left_rolls_10",
+      "betel/anim/b12_left_rolls_10",
+      "betel/anim/b12_left_rolls_10",
+      "betel/anim/b12_left_rolls_10",
+      "betel/anim/b12_left_rolls_10",
+      "betel/anim/b12_left_rolls_10",
+      "betel/anim/b12_left_rolls_10",
+      "betel/anim/b12_left_rolls_10",
+      "betel/anim/b12_left_rolls_10",
+      "betel/anim/b12_left_rolls_10",
+      "betel/anim/b12_left_rolls_10",
+      "betel/anim/b12_left_rolls_10",
+      "betel/anim/b12_left_rolls_10",
+      "betel/anim/b12_left_rolls_10",
+      "betel/anim/b12_left_rolls_10",
+      "betel/anim/b12_left_rolls_10",
+      "betel/anim/b12_left_rolls_10",
+      "betel/anim/b12_left_rolls_10",
+      "betel/anim/b12_left_rolls_10",
+      "betel/anim/b12_left_rolls_10",
+      "betel/anim/b12_left_rolls_10",
+      "betel/anim/b12_left_rolls_10",
+      "betel/anim/b12_left_rolls_10",
+      "betel/anim/b12_left_rolls_10",
+      "betel/anim/b12_left_rolls_10",
+      "betel/anim/b12_left_rolls_10",
+      "betel/anim/b12_left_rolls_10",
+      "betel/anim/b12_left_rolls_10",
+      "betel/anim/b12_left_rolls_10",
+      "betel/anim/b12_left_rolls_10",
+      "betel/anim/b12_left_rolls_10",
+      "betel/anim/b12_left_rolls_10",
+      "betel/anim/b12_left_rolls_10",
+      "betel/anim/b12_left_rolls_10",
+      "betel/anim/b12_left_rolls_10",
+      "betel/anim/b12_left_rolls_10",
+      "betel/anim/b12_left_rolls_10",
+      "betel/anim/b12_left_rolls_10",
+      "betel/anim/b12_left_rolls_10",
+      "betel/anim/b12_left_rolls_10",
+      "betel/anim/b12_left_rolls_10",
+      "betel/anim/b12_left_rolls_10",
+      "betel/anim/b12_left_rolls_10",
+      "betel/anim/b12_left_rolls_10",
+      "betel/anim/b12_left_rolls_10",
+      "betel/anim/b12_left_rolls_10",
+      "betel/anim/b12_left_rolls_10",
+      "betel/anim/b12_left_rolls_10",
+      "betel/anim/b12_left_rolls_10",
+      "betel/anim/b12_left_rolls_10",
+      "betel/anim/b12_left_rolls_10",
+      "betel/anim/b12_left_rolls_10",
+      "betel/anim/b12_left_rolls_10",
+      "betel/anim/b12_left_rolls_10",
+      "betel/anim/b12_left_rolls_10",
+      "betel/anim/b12_left_rolls_10",
+      "betel/anim/b12_left_rolls_10",
+      "betel/anim/b12_left_rolls_10",
+      "betel/anim/b12_left_rolls_10",
+      "betel/anim/b12_left_rolls_10",
+      "betel/anim/b12_left_rolls_10",
+      "betel/anim/b12_left_rolls_10",
+      "betel/anim/b12_left_rolls_10",
+      "betel/anim/b12_left_rolls_10",
+      "betel/anim/b12_left_rolls_10",
+      "betel/anim/b12_left_rolls_10",
+      "betel/anim/b12_left_rolls_10",
+      "betel/anim/b12_left_rolls_10",
+      "betel/anim/b12_left_rolls_10",
+      "betel/anim/b12_left_rolls_10"
+     ],
+     "start": 6.62
+    },
+    "in": 6.62
+   },
+   {
+    "svg": "betel/anim/b12_mine_plate",
+    "in": 6.6667,
+    "hardIn": true
+   },
+   {
+    "svg": "betel/anim/b12_mine_rolls",
+    "cels": {
+     "order": [
+      "betel/anim/b12_mine_rolls_0",
+      "betel/anim/b12_mine_rolls_0",
+      "betel/anim/b12_mine_rolls_0",
+      "betel/anim/b12_mine_rolls_1",
+      "betel/anim/b12_mine_rolls_2",
+      "betel/anim/b12_mine_rolls_3",
+      "betel/anim/b12_mine_rolls_3",
+      "betel/anim/b12_mine_rolls_4",
+      "betel/anim/b12_mine_rolls_5",
+      "betel/anim/b12_mine_rolls_5",
+      "betel/anim/b12_mine_rolls_5",
+      "betel/anim/b12_mine_rolls_5",
+      "betel/anim/b12_mine_rolls_5",
+      "betel/anim/b12_mine_rolls_5",
+      "betel/anim/b12_mine_rolls_5",
+      "betel/anim/b12_mine_rolls_5",
+      "betel/anim/b12_mine_rolls_5",
+      "betel/anim/b12_mine_rolls_5",
+      "betel/anim/b12_mine_rolls_5",
+      "betel/anim/b12_mine_rolls_5",
+      "betel/anim/b12_mine_rolls_5",
+      "betel/anim/b12_mine_rolls_5",
+      "betel/anim/b12_mine_rolls_5",
+      "betel/anim/b12_mine_rolls_5",
+      "betel/anim/b12_mine_rolls_5",
+      "betel/anim/b12_mine_rolls_5",
+      "betel/anim/b12_mine_rolls_5",
+      "betel/anim/b12_mine_rolls_5",
+      "betel/anim/b12_mine_rolls_5",
+      "betel/anim/b12_mine_rolls_5",
+      "betel/anim/b12_mine_rolls_5",
+      "betel/anim/b12_mine_rolls_5",
+      "betel/anim/b12_mine_rolls_5",
+      "betel/anim/b12_mine_rolls_5",
+      "betel/anim/b12_mine_rolls_5",
+      "betel/anim/b12_mine_rolls_5",
+      "betel/anim/b12_mine_rolls_5",
+      "betel/anim/b12_mine_rolls_5",
+      "betel/anim/b12_mine_rolls_5",
+      "betel/anim/b12_mine_rolls_5",
+      "betel/anim/b12_mine_rolls_5",
+      "betel/anim/b12_mine_rolls_5",
+      "betel/anim/b12_mine_rolls_5",
+      "betel/anim/b12_mine_rolls_5",
+      "betel/anim/b12_mine_rolls_5",
+      "betel/anim/b12_mine_rolls_5",
+      "betel/anim/b12_mine_rolls_5",
+      "betel/anim/b12_mine_rolls_5",
+      "betel/anim/b12_mine_rolls_5",
+      "betel/anim/b12_mine_rolls_5",
+      "betel/anim/b12_mine_rolls_5",
+      "betel/anim/b12_mine_rolls_5",
+      "betel/anim/b12_mine_rolls_5",
+      "betel/anim/b12_mine_rolls_5",
+      "betel/anim/b12_mine_rolls_5",
+      "betel/anim/b12_mine_rolls_5",
+      "betel/anim/b12_mine_rolls_5",
+      "betel/anim/b12_mine_rolls_5",
+      "betel/anim/b12_mine_rolls_5",
+      "betel/anim/b12_mine_rolls_5",
+      "betel/anim/b12_mine_rolls_5",
+      "betel/anim/b12_mine_rolls_5",
+      "betel/anim/b12_mine_rolls_5",
+      "betel/anim/b12_mine_rolls_5",
+      "betel/anim/b12_mine_rolls_5",
+      "betel/anim/b12_mine_rolls_5",
+      "betel/anim/b12_mine_rolls_5",
+      "betel/anim/b12_mine_rolls_5",
+      "betel/anim/b12_mine_rolls_5",
+      "betel/anim/b12_mine_rolls_5",
+      "betel/anim/b12_mine_rolls_5",
+      "betel/anim/b12_mine_rolls_5",
+      "betel/anim/b12_mine_rolls_5",
+      "betel/anim/b12_mine_rolls_5",
+      "betel/anim/b12_mine_rolls_5",
+      "betel/anim/b12_mine_rolls_5",
+      "betel/anim/b12_mine_rolls_5",
+      "betel/anim/b12_mine_rolls_5",
+      "betel/anim/b12_mine_rolls_5",
+      "betel/anim/b12_mine_rolls_5",
+      "betel/anim/b12_mine_rolls_5",
+      "betel/anim/b12_mine_rolls_5",
+      "betel/anim/b12_mine_rolls_5",
+      "betel/anim/b12_mine_rolls_5"
+     ],
+     "start": 8.48
+    },
+    "in": 8.48
+   },
+   {
+    "svg": "betel/anim/b12_right_plate",
+    "in": 6.6667,
+    "hardIn": true
+   },
+   {
+    "svg": "betel/anim/b12_right_rolls",
+    "cels": {
+     "order": [
+      "betel/anim/b12_right_rolls_0",
+      "betel/anim/b12_right_rolls_0",
+      "betel/anim/b12_right_rolls_0",
+      "betel/anim/b12_right_rolls_1",
+      "betel/anim/b12_right_rolls_1",
+      "betel/anim/b12_right_rolls_1",
+      "betel/anim/b12_right_rolls_1",
+      "betel/anim/b12_right_rolls_2",
+      "betel/anim/b12_right_rolls_2",
+      "betel/anim/b12_right_rolls_2",
+      "betel/anim/b12_right_rolls_2",
+      "betel/anim/b12_right_rolls_2",
+      "betel/anim/b12_right_rolls_3",
+      "betel/anim/b12_right_rolls_3",
+      "betel/anim/b12_right_rolls_3",
+      "betel/anim/b12_right_rolls_3",
+      "betel/anim/b12_right_rolls_3",
+      "betel/anim/b12_right_rolls_3",
+      "betel/anim/b12_right_rolls_3",
+      "betel/anim/b12_right_rolls_3",
+      "betel/anim/b12_right_rolls_3",
+      "betel/anim/b12_right_rolls_3",
+      "betel/anim/b12_right_rolls_3",
+      "betel/anim/b12_right_rolls_3",
+      "betel/anim/b12_right_rolls_3",
+      "betel/anim/b12_right_rolls_3",
+      "betel/anim/b12_right_rolls_3",
+      "betel/anim/b12_right_rolls_3",
+      "betel/anim/b12_right_rolls_3",
+      "betel/anim/b12_right_rolls_3",
+      "betel/anim/b12_right_rolls_3",
+      "betel/anim/b12_right_rolls_3",
+      "betel/anim/b12_right_rolls_3",
+      "betel/anim/b12_right_rolls_3",
+      "betel/anim/b12_right_rolls_3",
+      "betel/anim/b12_right_rolls_3",
+      "betel/anim/b12_right_rolls_3",
+      "betel/anim/b12_right_rolls_3",
+      "betel/anim/b12_right_rolls_3",
+      "betel/anim/b12_right_rolls_3",
+      "betel/anim/b12_right_rolls_3",
+      "betel/anim/b12_right_rolls_3",
+      "betel/anim/b12_right_rolls_3",
+      "betel/anim/b12_right_rolls_3",
+      "betel/anim/b12_right_rolls_3",
+      "betel/anim/b12_right_rolls_3",
+      "betel/anim/b12_right_rolls_3",
+      "betel/anim/b12_right_rolls_3",
+      "betel/anim/b12_right_rolls_3",
+      "betel/anim/b12_right_rolls_3",
+      "betel/anim/b12_right_rolls_3",
+      "betel/anim/b12_right_rolls_3",
+      "betel/anim/b12_right_rolls_3",
+      "betel/anim/b12_right_rolls_3",
+      "betel/anim/b12_right_rolls_3",
+      "betel/anim/b12_right_rolls_3",
+      "betel/anim/b12_right_rolls_3",
+      "betel/anim/b12_right_rolls_3",
+      "betel/anim/b12_right_rolls_3",
+      "betel/anim/b12_right_rolls_3",
+      "betel/anim/b12_right_rolls_3",
+      "betel/anim/b12_right_rolls_3",
+      "betel/anim/b12_right_rolls_3",
+      "betel/anim/b12_right_rolls_3",
+      "betel/anim/b12_right_rolls_3",
+      "betel/anim/b12_right_rolls_3",
+      "betel/anim/b12_right_rolls_3",
+      "betel/anim/b12_right_rolls_3",
+      "betel/anim/b12_right_rolls_3",
+      "betel/anim/b12_right_rolls_3",
+      "betel/anim/b12_right_rolls_3",
+      "betel/anim/b12_right_rolls_3",
+      "betel/anim/b12_right_rolls_3",
+      "betel/anim/b12_right_rolls_3"
+     ],
+     "start": 9.46
+    },
+    "in": 9.46
+   },
+   {
+    "svg": "betel/anim/b12_rest",
+    "pad": 200,
+    "in": 6.6667,
+    "path": [
+     [
+      6.67,
+      -40,
+      700
+     ],
+     [
+      9.74,
+      -40,
+      700
+     ],
+     [
+      10.34,
+      0,
+      0
+     ]
+    ],
+    "hardIn": true
+   },
+   {
+    "svg": "betel/anim/b12_finger",
+    "pad": 1000,
+    "in": 6.6667,
+    "path": [
+     [
+      6.6667,
+      300,
+      900
+     ],
+     [
+      10.04,
+      300,
+      900
+     ],
+     [
+      10.54,
+      -267.12,
+      5.999999999999886
+     ],
+     [
+      10.66,
+      -267.12,
+      37.999999999999886
+     ],
+     [
+      10.84,
+      -133.99999999999977,
+      5.999999999999773
+     ],
+     [
+      10.96,
+      -133.99999999999977,
+      37.99999999999977
+     ],
+     [
+      11.14,
+      -0.8800000000001091,
+      5.999999999999659
+     ],
+     [
+      11.26,
+      -0.8800000000001091,
+      37.99999999999966
+     ],
+     [
+      11.44,
+      -200.5600000000003,
+      -108.48319999999927
+     ],
+     [
+      11.56,
+      -200.5600000000003,
+      -76.48319999999927
+     ],
+     [
+      11.74,
+      -67.43999999999892,
+      -108.48319999999882
+     ],
+     [
+      11.86,
+      -67.43999999999892,
+      -76.48319999999882
+     ],
+     [
+      12.09,
+      -84.51061544791582,
+      -226.56857996068436
+     ],
+     [
+      12.99,
+      -84.51061544791582,
+      -226.56857996068436
+     ],
+     [
+      13.49,
+      0,
+      90
+     ],
+     [
+      13.58,
+      -267.12,
+      5.999999999999886
+     ],
+     [
+      13.7,
+      -267.12,
+      37.999999999999886
+     ],
+     [
+      13.88,
+      -133.99999999999977,
+      5.999999999999773
+     ],
+     [
+      14.0,
+      -133.99999999999977,
+      37.99999999999977
+     ],
+     [
+      14.18,
+      -0.8800000000001091,
+      5.999999999999659
+     ],
+     [
+      14.3,
+      -0.8800000000001091,
+      37.99999999999966
+     ],
+     [
+      14.48,
+      -200.5600000000003,
+      -108.48319999999927
+     ],
+     [
+      14.6,
+      -200.5600000000003,
+      -76.48319999999927
+     ],
+     [
+      14.78,
+      -67.43999999999892,
+      -108.48319999999882
+     ],
+     [
+      14.9,
+      -67.43999999999892,
+      -76.48319999999882
+     ],
+     [
+      15.58,
+      0,
+      90
+     ]
+    ],
+    "hardIn": true
+   },
+   {
+    "svg": "betel/anim/b12_gap",
+    "cels": {
+     "order": [
+      "betel/anim/b12_gap_0",
+      "betel/anim/b12_gap_0",
+      "betel/anim/b12_gap_0",
+      "betel/anim/b12_gap_0",
+      "betel/anim/b12_gap_1",
+      "betel/anim/b12_gap_1",
+      "betel/anim/b12_gap_1",
+      "betel/anim/b12_gap_0",
+      "betel/anim/b12_gap_0",
+      "betel/anim/b12_gap_0",
+      "betel/anim/b12_gap_1",
+      "betel/anim/b12_gap_1",
+      "betel/anim/b12_gap_1",
+      "betel/anim/b12_gap_1",
+      "betel/anim/b12_gap_0",
+      "betel/anim/b12_gap_0",
+      "betel/anim/b12_gap_0",
+      "betel/anim/b12_gap_0",
+      "betel/anim/b12_gap_0",
+      "betel/anim/b12_gap_0",
+      "betel/anim/b12_gap_0",
+      "betel/anim/b12_gap_0",
+      "betel/anim/b12_gap_0",
+      "betel/anim/b12_gap_0",
+      "betel/anim/b12_gap_0",
+      "betel/anim/b12_gap_0",
+      "betel/anim/b12_gap_0",
+      "betel/anim/b12_gap_0",
+      "betel/anim/b12_gap_0",
+      "betel/anim/b12_gap_0",
+      "betel/anim/b12_gap_0",
+      "betel/anim/b12_gap_0",
+      "betel/anim/b12_gap_0",
+      "betel/anim/b12_gap_0",
+      "betel/anim/b12_gap_0",
+      "betel/anim/b12_gap_0",
+      "betel/anim/b12_gap_0",
+      "betel/anim/b12_gap_0",
+      "betel/anim/b12_gap_0",
+      "betel/anim/b12_gap_0",
+      "betel/anim/b12_gap_0",
+      "betel/anim/b12_gap_0",
+      "betel/anim/b12_gap_0",
+      "betel/anim/b12_gap_0",
+      "betel/anim/b12_gap_0",
+      "betel/anim/b12_gap_0",
+      "betel/anim/b12_gap_0",
+      "betel/anim/b12_gap_0"
+     ],
+     "start": 12.09
+    },
+    "in": 12.09
+   }
+  ],
+  "labels": [
+   {
+    "id": "rank",
+    "text": "By rank",
+    "x": 60,
+    "y": 60,
+    "w": 240,
+    "h": 76,
+    "in": 8.25
+   },
+   {
+    "id": "short",
+    "text": "One short",
+    "x": 560,
+    "y": 150,
+    "w": 260,
+    "h": 76,
+    "focal": true,
+    "to": [
+     826,
+     262
+    ],
+    "dot": false,
+    "in": 12.24
+   }
+  ],
+  "camera": [
+   {
+    "at": 0.0,
+    "in": 0,
+    "out": 1.83,
+    "from": 1.5,
+    "scale": 1.75,
+    "focus": [
+     969.4893845520842,
+     429.43142003931564
+    ]
+   },
+   {
+    "at": 1.8333,
+    "in": 1.83,
+    "out": 6.67,
+    "from": 1.0,
+    "scale": 1.03,
+    "focus": [
+     960,
+     540
+    ]
+   },
+   {
+    "at": 6.6667,
+    "in": 13.58,
+    "out": 16.72,
+    "from": 1.0,
+    "scale": 1.03,
+    "focus": [
+     969.4893845520842,
+     600
+    ]
+   }
+  ]
+ },
+ {
+  "id": "BetelMove13",
+  "duration_sec": 11.866666666666667,
+  "layers": [
+   {
+    "svg": "betel/anim/b13_wall"
+   },
+   {
+    "svg": "betel/anim/b13_scales",
+    "cels": {
+     "order": [
+      "betel/anim/b13_scales_0",
+      "betel/anim/b13_scales_1",
+      "betel/anim/b13_scales_2",
+      "betel/anim/b13_scales_3",
+      "betel/anim/b13_scales_4",
+      "betel/anim/b13_scales_4",
+      "betel/anim/b13_scales_3",
+      "betel/anim/b13_scales_2",
+      "betel/anim/b13_scales_5",
+      "betel/anim/b13_scales_6",
+      "betel/anim/b13_scales_7",
+      "betel/anim/b13_scales_8",
+      "betel/anim/b13_scales_9",
+      "betel/anim/b13_scales_9",
+      "betel/anim/b13_scales_8",
+      "betel/anim/b13_scales_7",
+      "betel/anim/b13_scales_10",
+      "betel/anim/b13_scales_0",
+      "betel/anim/b13_scales_1",
+      "betel/anim/b13_scales_2",
+      "betel/anim/b13_scales_3",
+      "betel/anim/b13_scales_4",
+      "betel/anim/b13_scales_4",
+      "betel/anim/b13_scales_3",
+      "betel/anim/b13_scales_2",
+      "betel/anim/b13_scales_5",
+      "betel/anim/b13_scales_6",
+      "betel/anim/b13_scales_7",
+      "betel/anim/b13_scales_8",
+      "betel/anim/b13_scales_9",
+      "betel/anim/b13_scales_9",
+      "betel/anim/b13_scales_8",
+      "betel/anim/b13_scales_7",
+      "betel/anim/b13_scales_10",
+      "betel/anim/b13_scales_0",
+      "betel/anim/b13_scales_1",
+      "betel/anim/b13_scales_2",
+      "betel/anim/b13_scales_3",
+      "betel/anim/b13_scales_4",
+      "betel/anim/b13_scales_4",
+      "betel/anim/b13_scales_3",
+      "betel/anim/b13_scales_2",
+      "betel/anim/b13_scales_5",
+      "betel/anim/b13_scales_6",
+      "betel/anim/b13_scales_7",
+      "betel/anim/b13_scales_8",
+      "betel/anim/b13_scales_9",
+      "betel/anim/b13_scales_9",
+      "betel/anim/b13_scales_8",
+      "betel/anim/b13_scales_7",
+      "betel/anim/b13_scales_10",
+      "betel/anim/b13_scales_0",
+      "betel/anim/b13_scales_1",
+      "betel/anim/b13_scales_2",
+      "betel/anim/b13_scales_3",
+      "betel/anim/b13_scales_4",
+      "betel/anim/b13_scales_4",
+      "betel/anim/b13_scales_3",
+      "betel/anim/b13_scales_2",
+      "betel/anim/b13_scales_5",
+      "betel/anim/b13_scales_6",
+      "betel/anim/b13_scales_7",
+      "betel/anim/b13_scales_8",
+      "betel/anim/b13_scales_9",
+      "betel/anim/b13_scales_9",
+      "betel/anim/b13_scales_8",
+      "betel/anim/b13_scales_7",
+      "betel/anim/b13_scales_10",
+      "betel/anim/b13_scales_0",
+      "betel/anim/b13_scales_1",
+      "betel/anim/b13_scales_2",
+      "betel/anim/b13_scales_3",
+      "betel/anim/b13_scales_4",
+      "betel/anim/b13_scales_4",
+      "betel/anim/b13_scales_3",
+      "betel/anim/b13_scales_2",
+      "betel/anim/b13_scales_5",
+      "betel/anim/b13_scales_6",
+      "betel/anim/b13_scales_7",
+      "betel/anim/b13_scales_8",
+      "betel/anim/b13_scales_9",
+      "betel/anim/b13_scales_9",
+      "betel/anim/b13_scales_8",
+      "betel/anim/b13_scales_7",
+      "betel/anim/b13_scales_10",
+      "betel/anim/b13_scales_0",
+      "betel/anim/b13_scales_1",
+      "betel/anim/b13_scales_2",
+      "betel/anim/b13_scales_3",
+      "betel/anim/b13_scales_4",
+      "betel/anim/b13_scales_4",
+      "betel/anim/b13_scales_3",
+      "betel/anim/b13_scales_2",
+      "betel/anim/b13_scales_5",
+      "betel/anim/b13_scales_6",
+      "betel/anim/b13_scales_7",
+      "betel/anim/b13_scales_8",
+      "betel/anim/b13_scales_9",
+      "betel/anim/b13_scales_9",
+      "betel/anim/b13_scales_8",
+      "betel/anim/b13_scales_11",
+      "betel/anim/b13_scales_12",
+      "betel/anim/b13_scales_13",
+      "betel/anim/b13_scales_14",
+      "betel/anim/b13_scales_15",
+      "betel/anim/b13_scales_16",
+      "betel/anim/b13_scales_17",
+      "betel/anim/b13_scales_16",
+      "betel/anim/b13_scales_16",
+      "betel/anim/b13_scales_16",
+      "betel/anim/b13_scales_16",
+      "betel/anim/b13_scales_16",
+      "betel/anim/b13_scales_16",
+      "betel/anim/b13_scales_16",
+      "betel/anim/b13_scales_16",
+      "betel/anim/b13_scales_16",
+      "betel/anim/b13_scales_16",
+      "betel/anim/b13_scales_16",
+      "betel/anim/b13_scales_16",
+      "betel/anim/b13_scales_16"
+     ],
+     "start": 0.0
+    },
+    "pad": 100
+   },
+   {
+    "svg": "betel/anim/b13_plate",
+    "cels": {
+     "order": [
+      "betel/anim/b13_plate_0",
+      "betel/anim/b13_plate_0",
+      "betel/anim/b13_plate_0",
+      "betel/anim/b13_plate_0",
+      "betel/anim/b13_plate_0",
+      "betel/anim/b13_plate_0",
+      "betel/anim/b13_plate_0",
+      "betel/anim/b13_plate_0",
+      "betel/anim/b13_plate_0",
+      "betel/anim/b13_plate_0",
+      "betel/anim/b13_plate_0",
+      "betel/anim/b13_plate_0",
+      "betel/anim/b13_plate_0",
+      "betel/anim/b13_plate_0",
+      "betel/anim/b13_plate_0",
+      "betel/anim/b13_plate_0",
+      "betel/anim/b13_plate_0",
+      "betel/anim/b13_plate_0",
+      "betel/anim/b13_plate_0",
+      "betel/anim/b13_plate_0",
+      "betel/anim/b13_plate_0",
+      "betel/anim/b13_plate_0",
+      "betel/anim/b13_plate_0",
+      "betel/anim/b13_plate_0",
+      "betel/anim/b13_plate_0",
+      "betel/anim/b13_plate_0",
+      "betel/anim/b13_plate_0",
+      "betel/anim/b13_plate_0",
+      "betel/anim/b13_plate_0",
+      "betel/anim/b13_plate_0",
+      "betel/anim/b13_plate_0",
+      "betel/anim/b13_plate_0",
+      "betel/anim/b13_plate_0",
+      "betel/anim/b13_plate_0",
+      "betel/anim/b13_plate_0",
+      "betel/anim/b13_plate_0",
+      "betel/anim/b13_plate_0",
+      "betel/anim/b13_plate_0",
+      "betel/anim/b13_plate_0",
+      "betel/anim/b13_plate_0",
+      "betel/anim/b13_plate_0",
+      "betel/anim/b13_plate_0",
+      "betel/anim/b13_plate_0",
+      "betel/anim/b13_plate_0",
+      "betel/anim/b13_plate_0",
+      "betel/anim/b13_plate_0",
+      "betel/anim/b13_plate_0",
+      "betel/anim/b13_plate_0",
+      "betel/anim/b13_plate_0",
+      "betel/anim/b13_plate_1",
+      "betel/anim/b13_plate_1",
+      "betel/anim/b13_plate_1",
+      "betel/anim/b13_plate_1",
+      "betel/anim/b13_plate_1",
+      "betel/anim/b13_plate_1",
+      "betel/anim/b13_plate_2",
+      "betel/anim/b13_plate_2",
+      "betel/anim/b13_plate_2",
+      "betel/anim/b13_plate_2",
+      "betel/anim/b13_plate_2",
+      "betel/anim/b13_plate_2",
+      "betel/anim/b13_plate_2",
+      "betel/anim/b13_plate_2",
+      "betel/anim/b13_plate_2",
+      "betel/anim/b13_plate_2",
+      "betel/anim/b13_plate_2",
+      "betel/anim/b13_plate_2",
+      "betel/anim/b13_plate_2",
+      "betel/anim/b13_plate_2",
+      "betel/anim/b13_plate_2",
+      "betel/anim/b13_plate_2",
+      "betel/anim/b13_plate_2",
+      "betel/anim/b13_plate_2",
+      "betel/anim/b13_plate_2",
+      "betel/anim/b13_plate_2",
+      "betel/anim/b13_plate_2",
+      "betel/anim/b13_plate_2",
+      "betel/anim/b13_plate_2",
+      "betel/anim/b13_plate_2",
+      "betel/anim/b13_plate_2",
+      "betel/anim/b13_plate_2",
+      "betel/anim/b13_plate_2",
+      "betel/anim/b13_plate_2",
+      "betel/anim/b13_plate_2",
+      "betel/anim/b13_plate_2",
+      "betel/anim/b13_plate_2",
+      "betel/anim/b13_plate_2",
+      "betel/anim/b13_plate_2",
+      "betel/anim/b13_plate_2",
+      "betel/anim/b13_plate_2",
+      "betel/anim/b13_plate_2",
+      "betel/anim/b13_plate_2",
+      "betel/anim/b13_plate_2",
+      "betel/anim/b13_plate_2",
+      "betel/anim/b13_plate_2",
+      "betel/anim/b13_plate_2",
+      "betel/anim/b13_plate_2",
+      "betel/anim/b13_plate_2",
+      "betel/anim/b13_plate_2",
+      "betel/anim/b13_plate_2",
+      "betel/anim/b13_plate_2",
+      "betel/anim/b13_plate_2",
+      "betel/anim/b13_plate_2",
+      "betel/anim/b13_plate_2",
+      "betel/anim/b13_plate_2",
+      "betel/anim/b13_plate_2",
+      "betel/anim/b13_plate_2",
+      "betel/anim/b13_plate_2",
+      "betel/anim/b13_plate_2",
+      "betel/anim/b13_plate_2",
+      "betel/anim/b13_plate_2",
+      "betel/anim/b13_plate_2",
+      "betel/anim/b13_plate_2",
+      "betel/anim/b13_plate_2",
+      "betel/anim/b13_plate_2",
+      "betel/anim/b13_plate_2",
+      "betel/anim/b13_plate_2",
+      "betel/anim/b13_plate_2",
+      "betel/anim/b13_plate_2",
+      "betel/anim/b13_plate_2"
+     ],
+     "start": 0.0
+    }
+   },
+   {
+    "svg": "betel/anim/b13_a_hand",
+    "pad": 900,
+    "path": [
+     [
+      0,
+      -800,
+      60
+     ],
+     [
+      4.18,
+      -800,
+      60
+     ],
+     [
+      4.88,
+      400,
+      -40
+     ],
+     [
+      4.98,
+      400,
+      -40
+     ],
+     [
+      5.58,
+      0,
+      0
+     ]
+    ]
+   },
+   {
+    "svg": "betel/anim/b13_a_roll",
+    "pad": 900,
+    "in": 4.88,
+    "hardIn": true,
+    "path": [
+     [
+      0,
+      -800,
+      60
+     ],
+     [
+      4.18,
+      -800,
+      60
+     ],
+     [
+      4.88,
+      400,
+      -40
+     ],
+     [
+      4.98,
+      400,
+      -40
+     ],
+     [
+      5.58,
+      0,
+      0
+     ]
+    ]
+   },
+   {
+    "svg": "betel/anim/b13_b_hand",
+    "pad": 900,
+    "path": [
+     [
+      0,
+      800,
+      60
+     ],
+     [
+      4.81,
+      800,
+      60
+     ],
+     [
+      5.51,
+      -400,
+      -40
+     ],
+     [
+      5.61,
+      -400,
+      -40
+     ],
+     [
+      6.21,
+      0,
+      0
+     ]
+    ]
+   },
+   {
+    "svg": "betel/anim/b13_b_roll",
+    "pad": 900,
+    "in": 5.51,
+    "hardIn": true,
+    "path": [
+     [
+      0,
+      800,
+      60
+     ],
+     [
+      4.81,
+      800,
+      60
+     ],
+     [
+      5.51,
+      -400,
+      -40
+     ],
+     [
+      5.61,
+      -400,
+      -40
+     ],
+     [
+      6.21,
+      0,
+      0
+     ]
+    ]
+   }
+  ],
+  "labels": [
+   {
+    "id": "q",
+    "text": "Keeps you quiet",
+    "x": 755,
+    "y": 50,
+    "w": 410,
+    "h": 76,
+    "in": 6.21
+   }
+  ],
+  "camera": [
+   {
+    "at": 0.0,
+    "in": 7.86,
+    "out": 11.86,
+    "from": 1.0,
+    "scale": 1.03,
+    "focus": [
+     960,
+     540
+    ]
+   }
+  ]
+ },
+ {
+  "id": "BetelMove14",
+  "duration_sec": 11.2,
+  "layers": [
+   {
+    "svg": "betel/anim/b14_wall"
+   },
+   {
+    "svg": "betel/anim/b14_r_under",
+    "pad": 1000,
+    "path": [
+     [
+      0,
+      900,
+      0
+     ],
+     [
+      6.35,
+      900,
+      0
+     ],
+     [
+      7.15,
+      0,
+      0
+     ],
+     [
+      9.85,
+      0,
+      0
+     ],
+     [
+      10.55,
+      110,
+      0
+     ]
+    ]
+   },
+   {
+    "svg": "betel/anim/b14_l_under",
+    "pad": 1000,
+    "path": [
+     [
+      0,
+      -700,
+      0
+     ],
+     [
+      0.2,
+      -700,
+      0
+     ],
+     [
+      2.7,
+      0,
+      0
+     ],
+     [
+      9.85,
+      0,
+      0
+     ],
+     [
+      10.55,
+      -170,
+      0
+     ]
+    ]
+   },
+   {
+    "svg": "betel/anim/b14_tray",
+    "pad": 1000,
+    "path": [
+     [
+      0,
+      -700,
+      0
+     ],
+     [
+      0.2,
+      -700,
+      0
+     ],
+     [
+      2.7,
+      0,
+      0
+     ],
+     [
+      9.85,
+      0,
+      0
+     ],
+     [
+      10.55,
+      110,
+      0
+     ]
+    ]
+   },
+   {
+    "svg": "betel/anim/b14_r_over",
+    "pad": 1000,
+    "path": [
+     [
+      0,
+      900,
+      0
+     ],
+     [
+      6.35,
+      900,
+      0
+     ],
+     [
+      7.15,
+      0,
+      0
+     ],
+     [
+      9.85,
+      0,
+      0
+     ],
+     [
+      10.55,
+      110,
+      0
+     ]
+    ]
+   },
+   {
+    "svg": "betel/anim/b14_l_over",
+    "pad": 1000,
+    "path": [
+     [
+      0,
+      -700,
+      0
+     ],
+     [
+      0.2,
+      -700,
+      0
+     ],
+     [
+      2.7,
+      0,
+      0
+     ],
+     [
+      9.85,
+      0,
+      0
+     ],
+     [
+      10.55,
+      -170,
+      0
+     ]
+    ]
+   },
+   {
+    "svg": "betel/anim/b14_drape",
+    "pad": 1000,
+    "out": 5.55,
+    "hardOut": true,
+    "path": [
+     [
+      0,
+      -700,
+      0
+     ],
+     [
+      0.2,
+      -700,
+      0
+     ],
+     [
+      2.7,
+      0,
+      0
+     ],
+     [
+      9.85,
+      0,
+      0
+     ],
+     [
+      10.55,
+      110,
+      0
+     ]
+    ]
+   },
+   {
+    "svg": "betel/anim/b14_pinch_back",
+    "pad": 1400,
+    "path": [
+     [
+      0,
+      160,
+      -700
+     ],
+     [
+      2.95,
+      160,
+      -700
+     ],
+     [
+      3.95,
+      160,
+      90
+     ],
+     [
+      5.0,
+      160,
+      90
+     ],
+     [
+      5.4,
+      160,
+      215
+     ],
+     [
+      5.55,
+      160,
+      215
+     ],
+     [
+      6.55,
+      0,
+      0
+     ],
+     [
+      8.99,
+      0,
+      0
+     ],
+     [
+      9.69,
+      -60,
+      -900
+     ]
+    ]
+   },
+   {
+    "svg": "betel/anim/b14_cloth",
+    "cels": {
+     "order": [
+      "betel/anim/b14_cloth_0",
+      "betel/anim/b14_cloth_1",
+      "betel/anim/b14_cloth_1",
+      "betel/anim/b14_cloth_2",
+      "betel/anim/b14_cloth_2",
+      "betel/anim/b14_cloth_2",
+      "betel/anim/b14_cloth_2",
+      "betel/anim/b14_cloth_2",
+      "betel/anim/b14_cloth_2",
+      "betel/anim/b14_cloth_2",
+      "betel/anim/b14_cloth_2",
+      "betel/anim/b14_cloth_2",
+      "betel/anim/b14_cloth_2",
+      "betel/anim/b14_cloth_2",
+      "betel/anim/b14_cloth_2",
+      "betel/anim/b14_cloth_2",
+      "betel/anim/b14_cloth_2",
+      "betel/anim/b14_cloth_2",
+      "betel/anim/b14_cloth_2",
+      "betel/anim/b14_cloth_2",
+      "betel/anim/b14_cloth_2",
+      "betel/anim/b14_cloth_2",
+      "betel/anim/b14_cloth_2",
+      "betel/anim/b14_cloth_2",
+      "betel/anim/b14_cloth_2",
+      "betel/anim/b14_cloth_2",
+      "betel/anim/b14_cloth_2",
+      "betel/anim/b14_cloth_2",
+      "betel/anim/b14_cloth_2",
+      "betel/anim/b14_cloth_2",
+      "betel/anim/b14_cloth_2",
+      "betel/anim/b14_cloth_2",
+      "betel/anim/b14_cloth_2",
+      "betel/anim/b14_cloth_2",
+      "betel/anim/b14_cloth_2",
+      "betel/anim/b14_cloth_2",
+      "betel/anim/b14_cloth_2",
+      "betel/anim/b14_cloth_2",
+      "betel/anim/b14_cloth_2",
+      "betel/anim/b14_cloth_2",
+      "betel/anim/b14_cloth_2",
+      "betel/anim/b14_cloth_2",
+      "betel/anim/b14_cloth_2",
+      "betel/anim/b14_cloth_2",
+      "betel/anim/b14_cloth_2",
+      "betel/anim/b14_cloth_2",
+      "betel/anim/b14_cloth_2",
+      "betel/anim/b14_cloth_2",
+      "betel/anim/b14_cloth_2",
+      "betel/anim/b14_cloth_2",
+      "betel/anim/b14_cloth_2",
+      "betel/anim/b14_cloth_2",
+      "betel/anim/b14_cloth_2",
+      "betel/anim/b14_cloth_2",
+      "betel/anim/b14_cloth_2",
+      "betel/anim/b14_cloth_2",
+      "betel/anim/b14_cloth_2",
+      "betel/anim/b14_cloth_2"
+     ],
+     "start": 5.55
+    },
+    "pad": 1000,
+    "hardIn": true,
+    "path": [
+     [
+      0,
+      160,
+      -700
+     ],
+     [
+      2.95,
+      160,
+      -700
+     ],
+     [
+      3.95,
+      160,
+      90
+     ],
+     [
+      5.0,
+      160,
+      90
+     ],
+     [
+      5.4,
+      160,
+      215
+     ],
+     [
+      5.55,
+      160,
+      215
+     ],
+     [
+      6.55,
+      0,
+      0
+     ],
+     [
+      8.99,
+      0,
+      0
+     ],
+     [
+      9.69,
+      -60,
+      -900
+     ]
+    ],
+    "in": 5.55
+   },
+   {
+    "svg": "betel/anim/b14_pinch_front",
+    "pad": 1400,
+    "path": [
+     [
+      0,
+      160,
+      -700
+     ],
+     [
+      2.95,
+      160,
+      -700
+     ],
+     [
+      3.95,
+      160,
+      90
+     ],
+     [
+      5.0,
+      160,
+      90
+     ],
+     [
+      5.4,
+      160,
+      215
+     ],
+     [
+      5.55,
+      160,
+      215
+     ],
+     [
+      6.55,
+      0,
+      0
+     ],
+     [
+      8.99,
+      0,
+      0
+     ],
+     [
+      9.69,
+      -60,
+      -900
+     ]
+    ]
+   }
+  ],
+  "labels": [
+   {
+    "id": "y",
+    "text": "Yes: a promise",
+    "x": 60,
+    "y": 60,
+    "w": 410,
+    "h": 76,
+    "in": 9.45
+   }
+  ]
+ },
+ {
+  "id": "BetelMove15",
+  "duration_sec": 16.933333333333334,
+  "layers": [
+   {
+    "svg": "betel/anim/b15_shelf"
+   },
+   {
+    "svg": "betel/anim/b15_tray1",
+    "cels": {
+     "order": [
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_1",
+      "betel/anim/b15_tray1_1",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_1",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0",
+      "betel/anim/b15_tray1_0"
+     ],
+     "start": 0.0
+    },
+    "pad": 300,
+    "path": [
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      5.38,
+      0,
+      0
+     ],
+     [
+      5.68,
+      0,
+      0
+     ],
+     [
+      6.88,
+      -900,
+      0
+     ],
+     [
+      6.98,
+      -1500,
+      0
+     ]
+    ]
+   },
+   {
+    "svg": "betel/anim/b15_packet",
+    "cels": {
+     "order": [
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_1",
+      "betel/anim/b15_packet_2",
+      "betel/anim/b15_packet_1",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0",
+      "betel/anim/b15_packet_0"
+     ],
+     "start": 0.0
+    },
+    "pad": 300,
+    "path": [
+     [
+      0,
+      1300,
+      0
+     ],
+     [
+      5.38,
+      1300,
+      0
+     ],
+     [
+      6.88,
+      0,
+      0
+     ],
+     [
+      9.79,
+      0,
+      0
+     ],
+     [
+      10.49,
+      -1400,
+      0
+     ]
+    ]
+   },
+   {
+    "svg": "betel/anim/b15_man",
+    "pad": 900,
+    "path": [
+     [
+      0,
+      1300,
+      0
+     ],
+     [
+      6.88,
+      1300,
+      0
+     ],
+     [
+      7.58,
+      0,
+      0
+     ],
+     [
+      9.79,
+      0,
+      0
+     ],
+     [
+      10.39,
+      1300,
+      0
+     ]
+    ]
+   },
+   {
+    "svg": "betel/anim/b15_man0",
+    "pad": 900,
+    "path": [
+     [
+      0,
+      1300,
+      0
+     ],
+     [
+      0.3,
+      1300,
+      0
+     ],
+     [
+      1.3,
+      -40,
+      0
+     ],
+     [
+      2.37,
+      -40,
+      0
+     ],
+     [
+      3.17,
+      1300,
+      0
+     ]
+    ]
+   },
+   {
+    "svg": "betel/anim/b15_box",
+    "cels": {
+     "order": [
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_1",
+      "betel/anim/b15_box_2",
+      "betel/anim/b15_box_2",
+      "betel/anim/b15_box_3",
+      "betel/anim/b15_box_3",
+      "betel/anim/b15_box_3",
+      "betel/anim/b15_box_3",
+      "betel/anim/b15_box_3",
+      "betel/anim/b15_box_2",
+      "betel/anim/b15_box_2",
+      "betel/anim/b15_box_1",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0",
+      "betel/anim/b15_box_0"
+     ],
+     "start": 0.0
+    },
+    "pad": 300,
+    "path": [
+     [
+      0,
+      1500,
+      0
+     ],
+     [
+      9.79,
+      1500,
+      0
+     ],
+     [
+      10.49,
+      0,
+      0
+     ],
+     [
+      13.04,
+      0,
+      0
+     ],
+     [
+      13.74,
+      -1700,
+      0
+     ]
+    ]
+   },
+   {
+    "svg": "betel/anim/b15_tray3",
+    "pad": 300,
+    "path": [
+     [
+      0,
+      1700,
+      0
+     ],
+     [
+      13.04,
+      1700,
+      0
+     ],
+     [
+      13.84,
+      0,
+      0
+     ]
+    ]
+   },
+   {
+    "svg": "betel/anim/b15_east_hand",
+    "pad": 1100,
+    "path": [
+     [
+      0,
+      1200,
+      0
+     ],
+     [
+      14.82,
+      1200,
+      0
+     ],
+     [
+      15.42,
+      -300,
+      -20
+     ],
+     [
+      15.62,
+      -300,
+      -20
+     ],
+     [
+      16.32,
+      0,
+      0
+     ]
+    ]
+   },
+   {
+    "svg": "betel/anim/b15_east_leaf",
+    "pad": 1100,
+    "in": 15.52,
+    "hardIn": true,
+    "path": [
+     [
+      15.42,
+      -300,
+      -20
+     ],
+     [
+      15.62,
+      -300,
+      -20
+     ],
+     [
+      16.32,
+      0,
+      0
+     ]
+    ]
+   }
+  ],
+  "labels": [
+   {
+    "id": "q",
+    "text": "?",
+    "x": 905,
+    "y": 110,
+    "w": 110,
+    "h": 130,
+    "focal": true,
+    "size": 96,
+    "in": 2.37,
+    "out": 5.38
+   },
+   {
+    "id": "i",
+    "text": "Indonesia",
+    "x": 1560,
+    "y": 60,
+    "w": 300,
+    "h": 76,
+    "in": 4.69
+   },
+   {
+    "id": "m",
+    "text": "Men stopped first",
+    "x": 735,
+    "y": 880,
+    "w": 450,
+    "h": 76,
+    "in": 5.68,
+    "out": 9.79
+   },
+   {
+    "id": "e",
+    "text": "Still chewed\nin the east",
+    "x": 690,
+    "y": 860,
+    "w": 350,
+    "h": 130,
+    "in": 14.07
+   }
+  ],
+  "camera": [
+   {
+    "at": 0.0,
+    "in": 0,
+    "out": 5.38,
+    "from": 1.0,
+    "scale": 1.05,
+    "focus": [
+     960,
+     620
+    ]
+   },
+   {
+    "at": 5.38,
+    "in": 5.38,
+    "out": 5.98,
+    "from": 1.05,
+    "scale": 1.0,
+    "focus": [
+     960,
+     620
+    ]
+   }
+  ]
+ },
+ {
+  "id": "BetelMove16",
+  "duration_sec": 10.633333333333333,
+  "layers": [
+   {
+    "svg": "betel/anim/b16_room"
+   },
+   {
+    "svg": "betel/anim/b16_quid",
+    "pad": 100
+   },
+   {
+    "svg": "betel/anim/b16_pupil",
+    "pad": 900,
+    "path": [
+     [
+      0,
+      -900,
+      360
+     ],
+     [
+      0.4,
+      -900,
+      360
+     ],
+     [
+      1.7,
+      20,
+      0
+     ],
+     [
+      3.86,
+      60,
+      -10
+     ],
+     [
+      4.21,
+      -240,
+      130
+     ],
+     [
+      5.95,
+      -240,
+      130
+     ],
+     [
+      6.65,
+      -1000,
+      420
+     ]
+    ]
+   },
+   {
+    "svg": "betel/anim/b16_finger",
+    "pad": 900,
+    "path": [
+     [
+      0,
+      620,
+      -760
+     ],
+     [
+      3.36,
+      620,
+      -760
+     ],
+     [
+      3.86,
+      0,
+      0
+     ],
+     [
+      4.06,
+      26,
+      -40
+     ],
+     [
+      4.26,
+      0,
+      0
+     ],
+     [
+      4.46,
+      26,
+      -40
+     ],
+     [
+      4.66,
+      0,
+      0
+     ],
+     [
+      6.27,
+      0,
+      0
+     ],
+     [
+      6.97,
+      620,
+      -760
+     ]
+    ]
+   },
+   {
+    "svg": "betel/anim/b16_chalk",
+    "cels": {
+     "order": [
+      "betel/anim/b16_chalk_0",
+      "betel/anim/b16_chalk_0",
+      "betel/anim/b16_chalk_0",
+      "betel/anim/b16_chalk_0",
+      "betel/anim/b16_chalk_0",
+      "betel/anim/b16_chalk_0",
+      "betel/anim/b16_chalk_0",
+      "betel/anim/b16_chalk_1",
+      "betel/anim/b16_chalk_1",
+      "betel/anim/b16_chalk_2",
+      "betel/anim/b16_chalk_3",
+      "betel/anim/b16_chalk_3",
+      "betel/anim/b16_chalk_4",
+      "betel/anim/b16_chalk_5",
+      "betel/anim/b16_chalk_5",
+      "betel/anim/b16_chalk_6",
+      "betel/anim/b16_chalk_6",
+      "betel/anim/b16_chalk_7",
+      "betel/anim/b16_chalk_8",
+      "betel/anim/b16_chalk_8",
+      "betel/anim/b16_chalk_8",
+      "betel/anim/b16_chalk_8",
+      "betel/anim/b16_chalk_8",
+      "betel/anim/b16_chalk_8",
+      "betel/anim/b16_chalk_8",
+      "betel/anim/b16_chalk_8",
+      "betel/anim/b16_chalk_8",
+      "betel/anim/b16_chalk_8",
+      "betel/anim/b16_chalk_8",
+      "betel/anim/b16_chalk_8",
+      "betel/anim/b16_chalk_8",
+      "betel/anim/b16_chalk_8",
+      "betel/anim/b16_chalk_9",
+      "betel/anim/b16_chalk_10",
+      "betel/anim/b16_chalk_11",
+      "betel/anim/b16_chalk_12",
+      "betel/anim/b16_chalk_8",
+      "betel/anim/b16_chalk_8",
+      "betel/anim/b16_chalk_8",
+      "betel/anim/b16_chalk_8",
+      "betel/anim/b16_chalk_8",
+      "betel/anim/b16_chalk_8",
+      "betel/anim/b16_chalk_8",
+      "betel/anim/b16_chalk_8",
+      "betel/anim/b16_chalk_8",
+      "betel/anim/b16_chalk_8"
+     ],
+     "start": 6.22
+    },
+    "in": 6.22
+   }
+  ],
+  "labels": [
+   {
+    "id": "v",
+    "text": "Vietnam, before 1928",
+    "x": 60,
+    "y": 960,
+    "w": 560,
+    "h": 76,
+    "in": 0.68
+   }
+  ],
+  "camera": [
+   {
+    "at": 0.0,
+    "in": 0.0,
+    "out": 10.63,
+    "from": 1.0,
+    "scale": 1.03,
+    "focus": [
+     960,
+     600
+    ]
+   }
+  ]
+ },
+ {
+  "id": "BetelMove17",
+  "duration_sec": 18.2,
+  "layers": [
+   {
+    "svg": "betel/anim/b17_shade",
+    "cels": {
+     "order": [
+      "betel/anim/b17_shade_0",
+      "betel/anim/b17_shade_0",
+      "betel/anim/b17_shade_0",
+      "betel/anim/b17_shade_0",
+      "betel/anim/b17_shade_0",
+      "betel/anim/b17_shade_1",
+      "betel/anim/b17_shade_2",
+      "betel/anim/b17_shade_3",
+      "betel/anim/b17_shade_4",
+      "betel/anim/b17_shade_5",
+      "betel/anim/b17_shade_6",
+      "betel/anim/b17_shade_7",
+      "betel/anim/b17_shade_8",
+      "betel/anim/b17_shade_9",
+      "betel/anim/b17_shade_10",
+      "betel/anim/b17_shade_11",
+      "betel/anim/b17_shade_12",
+      "betel/anim/b17_shade_13",
+      "betel/anim/b17_shade_14",
+      "betel/anim/b17_shade_15",
+      "betel/anim/b17_shade_16",
+      "betel/anim/b17_shade_17",
+      "betel/anim/b17_shade_18",
+      "betel/anim/b17_shade_19",
+      "betel/anim/b17_shade_20",
+      "betel/anim/b17_shade_21",
+      "betel/anim/b17_shade_22",
+      "betel/anim/b17_shade_23",
+      "betel/anim/b17_shade_24",
+      "betel/anim/b17_shade_25",
+      "betel/anim/b17_shade_26",
+      "betel/anim/b17_shade_27",
+      "betel/anim/b17_shade_28",
+      "betel/anim/b17_shade_29",
+      "betel/anim/b17_shade_30",
+      "betel/anim/b17_shade_31",
+      "betel/anim/b17_shade_32",
+      "betel/anim/b17_shade_33",
+      "betel/anim/b17_shade_34",
+      "betel/anim/b17_shade_35",
+      "betel/anim/b17_shade_36",
+      "betel/anim/b17_shade_37",
+      "betel/anim/b17_shade_38",
+      "betel/anim/b17_shade_39",
+      "betel/anim/b17_shade_40",
+      "betel/anim/b17_shade_41",
+      "betel/anim/b17_shade_42",
+      "betel/anim/b17_shade_43",
+      "betel/anim/b17_shade_43",
+      "betel/anim/b17_shade_43",
+      "betel/anim/b17_shade_43",
+      "betel/anim/b17_shade_43",
+      "betel/anim/b17_shade_43",
+      "betel/anim/b17_shade_43",
+      "betel/anim/b17_shade_43",
+      "betel/anim/b17_shade_43",
+      "betel/anim/b17_shade_43",
+      "betel/anim/b17_shade_43",
+      "betel/anim/b17_shade_43",
+      "betel/anim/b17_shade_43",
+      "betel/anim/b17_shade_43",
+      "betel/anim/b17_shade_43",
+      "betel/anim/b17_shade_43",
+      "betel/anim/b17_shade_43",
+      "betel/anim/b17_shade_43",
+      "betel/anim/b17_shade_43",
+      "betel/anim/b17_shade_43",
+      "betel/anim/b17_shade_43",
+      "betel/anim/b17_shade_43",
+      "betel/anim/b17_shade_43",
+      "betel/anim/b17_shade_43",
+      "betel/anim/b17_shade_43",
+      "betel/anim/b17_shade_43",
+      "betel/anim/b17_shade_43",
+      "betel/anim/b17_shade_43",
+      "betel/anim/b17_shade_43",
+      "betel/anim/b17_shade_43",
+      "betel/anim/b17_shade_43",
+      "betel/anim/b17_shade_43",
+      "betel/anim/b17_shade_43",
+      "betel/anim/b17_shade_43",
+      "betel/anim/b17_shade_43",
+      "betel/anim/b17_shade_43",
+      "betel/anim/b17_shade_43",
+      "betel/anim/b17_shade_43",
+      "betel/anim/b17_shade_43",
+      "betel/anim/b17_shade_43",
+      "betel/anim/b17_shade_43",
+      "betel/anim/b17_shade_43",
+      "betel/anim/b17_shade_43",
+      "betel/anim/b17_shade_43",
+      "betel/anim/b17_shade_43",
+      "betel/anim/b17_shade_44",
+      "betel/anim/b17_shade_44",
+      "betel/anim/b17_shade_45",
+      "betel/anim/b17_shade_44",
+      "betel/anim/b17_shade_44",
+      "betel/anim/b17_shade_45",
+      "betel/anim/b17_shade_45",
+      "betel/anim/b17_shade_45",
+      "betel/anim/b17_shade_45",
+      "betel/anim/b17_shade_45"
+     ],
+     "start": 0
+    },
+    "out": 10.0,
+    "hardOut": true
+   },
+   {
+    "svg": "betel/anim/b17_crowd0",
+    "in": 10.0,
+    "out": 13.9333,
+    "hardIn": true,
+    "hardOut": true
+   },
+   {
+    "svg": "betel/anim/b17_crowd1",
+    "in": 10.21,
+    "out": 13.9333,
+    "hardOut": true
+   },
+   {
+    "svg": "betel/anim/b17_crowd2",
+    "in": 10.42,
+    "out": 13.9333,
+    "hardOut": true
+   },
+   {
+    "svg": "betel/anim/b17_crowd3",
+    "in": 10.62,
+    "out": 13.9333,
+    "hardOut": true
+   },
+   {
+    "svg": "betel/anim/b17_crowd4",
+    "in": 10.83,
+    "out": 13.9333,
+    "hardOut": true
+   },
+   {
+    "svg": "betel/anim/b17_crowd5",
+    "in": 11.04,
+    "out": 13.9333,
+    "hardOut": true
+   },
+   {
+    "svg": "betel/anim/b17_crowd6",
+    "in": 11.25,
+    "out": 13.9333,
+    "hardOut": true
+   },
+   {
+    "svg": "betel/anim/b17_crowd7",
+    "in": 11.46,
+    "out": 13.9333,
+    "hardOut": true
+   },
+   {
+    "svg": "betel/anim/b17_crowd8",
+    "in": 11.67,
+    "out": 13.9333,
+    "hardOut": true
+   },
+   {
+    "svg": "betel/anim/b17_crowd9",
+    "in": 11.88,
+    "out": 13.9333,
+    "hardOut": true
+   },
+   {
+    "svg": "betel/anim/b17_crowd10",
+    "in": 12.08,
+    "out": 13.9333,
+    "hardOut": true
+   },
+   {
+    "svg": "betel/anim/b17_crowd11",
+    "in": 12.29,
+    "out": 13.9333,
+    "hardOut": true
+   },
+   {
+    "svg": "betel/anim/b17_after",
+    "in": 13.9333,
+    "hardIn": true
+   },
+   {
+    "svg": "betel/anim/b17_palm",
+    "pad": 100,
+    "in": 13.9333,
+    "path": [
+     [
+      13.93,
+      0,
+      1150
+     ],
+     [
+      14.53,
+      0,
+      1150
+     ],
+     [
+      15.43,
+      0,
+      0
+     ]
+    ],
+    "hardIn": true
+   }
+  ],
+  "labels": [
+   {
+    "id": "c",
+    "text": "Can cause cancer",
+    "x": 740,
+    "y": 130,
+    "w": 440,
+    "h": 76,
+    "in": 4.79,
+    "out": 10.0,
+    "hardOut": true
+   },
+   {
+    "id": "n",
+    "text": "About 600\nmillion users",
+    "x": 760,
+    "y": 475,
+    "w": 400,
+    "h": 130,
+    "in": 11.34,
+    "out": 13.9333,
+    "hardOut": true
+   }
+  ],
+  "camera": [
+   {
+    "at": 0.0,
+    "in": 4.69,
+    "out": 10.0,
+    "from": 1.0,
+    "scale": 1.12,
+    "focus": [
+     960,
+     620
+    ]
+   },
+   {
+    "at": 10.0,
+    "in": 10.0,
+    "out": 13.93,
+    "from": 1.0,
+    "scale": 1.06,
+    "focus": [
+     960,
+     540
+    ]
+   },
+   {
+    "at": 13.9333,
+    "in": 15.43,
+    "out": 18.18,
+    "from": 1.0,
+    "scale": 1.04,
+    "focus": [
+     1100,
+     600
+    ]
+   }
+  ]
+ },
+ {
+  "id": "BetelMove18",
+  "duration_sec": 13.166666666666666,
+  "layers": [
+   {
+    "svg": "betel/anim/b18_room",
+    "out": 4.3333,
+    "hardOut": true
+   },
+   {
+    "svg": "betel/anim/b18_elder0",
+    "cels": {
+     "order": [
+      "betel/anim/b18_elder0_0",
+      "betel/anim/b18_elder0_0",
+      "betel/anim/b18_elder0_0",
+      "betel/anim/b18_elder0_0",
+      "betel/anim/b18_elder0_0",
+      "betel/anim/b18_elder0_0",
+      "betel/anim/b18_elder0_0",
+      "betel/anim/b18_elder0_0",
+      "betel/anim/b18_elder0_0",
+      "betel/anim/b18_elder0_1",
+      "betel/anim/b18_elder0_2",
+      "betel/anim/b18_elder0_2",
+      "betel/anim/b18_elder0_1",
+      "betel/anim/b18_elder0_1",
+      "betel/anim/b18_elder0_1",
+      "betel/anim/b18_elder0_1",
+      "betel/anim/b18_elder0_1",
+      "betel/anim/b18_elder0_1",
+      "betel/anim/b18_elder0_1",
+      "betel/anim/b18_elder0_1",
+      "betel/anim/b18_elder0_1",
+      "betel/anim/b18_elder0_0",
+      "betel/anim/b18_elder0_0",
+      "betel/anim/b18_elder0_0",
+      "betel/anim/b18_elder0_0",
+      "betel/anim/b18_elder0_0",
+      "betel/anim/b18_elder0_0",
+      "betel/anim/b18_elder0_0",
+      "betel/anim/b18_elder0_0",
+      "betel/anim/b18_elder0_0",
+      "betel/anim/b18_elder0_0",
+      "betel/anim/b18_elder0_1",
+      "betel/anim/b18_elder0_1",
+      "betel/anim/b18_elder0_2",
+      "betel/anim/b18_elder0_2",
+      "betel/anim/b18_elder0_1",
+      "betel/anim/b18_elder0_1",
+      "betel/anim/b18_elder0_1",
+      "betel/anim/b18_elder0_1",
+      "betel/anim/b18_elder0_1",
+      "betel/anim/b18_elder0_1",
+      "betel/anim/b18_elder0_1",
+      "betel/anim/b18_elder0_1",
+      "betel/anim/b18_elder0_0",
+      "betel/anim/b18_elder0_0"
+     ],
+     "start": 0
+    },
+    "out": 4.3333,
+    "hardOut": true
+   },
+   {
+    "svg": "betel/anim/b18_elder1",
+    "cels": {
+     "order": [
+      "betel/anim/b18_elder1_0",
+      "betel/anim/b18_elder1_0",
+      "betel/anim/b18_elder1_0",
+      "betel/anim/b18_elder1_0",
+      "betel/anim/b18_elder1_0",
+      "betel/anim/b18_elder1_0",
+      "betel/anim/b18_elder1_0",
+      "betel/anim/b18_elder1_0",
+      "betel/anim/b18_elder1_0",
+      "betel/anim/b18_elder1_1",
+      "betel/anim/b18_elder1_1",
+      "betel/anim/b18_elder1_1",
+      "betel/anim/b18_elder1_1",
+      "betel/anim/b18_elder1_1",
+      "betel/anim/b18_elder1_1",
+      "betel/anim/b18_elder1_1",
+      "betel/anim/b18_elder1_1",
+      "betel/anim/b18_elder1_1",
+      "betel/anim/b18_elder1_1",
+      "betel/anim/b18_elder1_1",
+      "betel/anim/b18_elder1_0",
+      "betel/anim/b18_elder1_2",
+      "betel/anim/b18_elder1_2",
+      "betel/anim/b18_elder1_0",
+      "betel/anim/b18_elder1_0",
+      "betel/anim/b18_elder1_0",
+      "betel/anim/b18_elder1_0",
+      "betel/anim/b18_elder1_0",
+      "betel/anim/b18_elder1_0",
+      "betel/anim/b18_elder1_0",
+      "betel/anim/b18_elder1_0",
+      "betel/anim/b18_elder1_1",
+      "betel/anim/b18_elder1_1",
+      "betel/anim/b18_elder1_1",
+      "betel/anim/b18_elder1_1",
+      "betel/anim/b18_elder1_1",
+      "betel/anim/b18_elder1_1",
+      "betel/anim/b18_elder1_1",
+      "betel/anim/b18_elder1_1",
+      "betel/anim/b18_elder1_1",
+      "betel/anim/b18_elder1_1",
+      "betel/anim/b18_elder1_1",
+      "betel/anim/b18_elder1_0",
+      "betel/anim/b18_elder1_0",
+      "betel/anim/b18_elder1_2"
+     ],
+     "start": 0
+    },
+    "out": 4.3333,
+    "hardOut": true
+   },
+   {
+    "svg": "betel/anim/b18_small",
+    "out": 4.3333,
+    "path": [
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0.1,
+      0,
+      0
+     ]
+    ],
+    "hardOut": true
+   },
+   {
+    "svg": "betel/anim/b18_share",
+    "pad": 300,
+    "in": 2.26,
+    "out": 4.3333,
+    "path": [
+     [
+      2.26,
+      0,
+      60
+     ],
+     [
+      2.61,
+      -130,
+      -40
+     ],
+     [
+      3.06,
+      -420,
+      90
+     ]
+    ],
+    "hardOut": true
+   },
+   {
+    "svg": "betel/anim/b18_table",
+    "in": 4.3333,
+    "hardIn": true
+   },
+   {
+    "svg": "betel/anim/b18_lb",
+    "pad": 1000,
+    "in": 4.3333,
+    "path": [
+     [
+      4.33,
+      0,
+      -560
+     ],
+     [
+      7.62,
+      0,
+      -40
+     ],
+     [
+      7.82,
+      0,
+      0
+     ],
+     [
+      8.32,
+      0,
+      0
+     ],
+     [
+      9.12,
+      -900,
+      -30
+     ]
+    ],
+    "hardIn": true
+   },
+   {
+    "svg": "betel/anim/b18_rb",
+    "pad": 1000,
+    "in": 4.3333,
+    "path": [
+     [
+      4.33,
+      0,
+      -560
+     ],
+     [
+      7.62,
+      0,
+      -40
+     ],
+     [
+      7.82,
+      0,
+      0
+     ],
+     [
+      8.32,
+      0,
+      0
+     ],
+     [
+      9.12,
+      1300,
+      -30
+     ]
+    ],
+    "hardIn": true
+   },
+   {
+    "svg": "betel/anim/b18_dish",
+    "pad": 700,
+    "in": 4.3333,
+    "path": [
+     [
+      4.33,
+      0,
+      -560
+     ],
+     [
+      7.62,
+      0,
+      -40
+     ],
+     [
+      7.82,
+      0,
+      0
+     ]
+    ],
+    "hardIn": true
+   },
+   {
+    "svg": "betel/anim/b18_lf",
+    "pad": 1000,
+    "in": 4.3333,
+    "path": [
+     [
+      4.33,
+      0,
+      -560
+     ],
+     [
+      7.62,
+      0,
+      -40
+     ],
+     [
+      7.82,
+      0,
+      0
+     ],
+     [
+      8.32,
+      0,
+      0
+     ],
+     [
+      9.12,
+      -900,
+      -30
+     ]
+    ],
+    "hardIn": true
+   },
+   {
+    "svg": "betel/anim/b18_rf",
+    "pad": 1000,
+    "in": 4.3333,
+    "path": [
+     [
+      4.33,
+      0,
+      -560
+     ],
+     [
+      7.62,
+      0,
+      -40
+     ],
+     [
+      7.82,
+      0,
+      0
+     ],
+     [
+      8.32,
+      0,
+      0
+     ],
+     [
+      9.12,
+      1300,
+      -30
+     ]
+    ],
+    "hardIn": true
+   },
+   {
+    "svg": "betel/anim/b18_kin",
+    "pad": 1100,
+    "in": 4.3333,
+    "path": [
+     [
+      4.33,
+      1000,
+      0
+     ],
+     [
+      9.9,
+      1000,
+      0
+     ],
+     [
+      10.7,
+      -330,
+      120
+     ],
+     [
+      10.9,
+      -330,
+      120
+     ],
+     [
+      11.8,
+      0,
+      0
+     ]
+    ],
+    "hardIn": true
+   },
+   {
+    "svg": "betel/anim/b18_gift",
+    "pad": 1100,
+    "in": 10.8,
+    "hardIn": true,
+    "path": [
+     [
+      4.33,
+      1000,
+      0
+     ],
+     [
+      9.9,
+      1000,
+      0
+     ],
+     [
+      10.7,
+      -330,
+      120
+     ],
+     [
+      10.9,
+      -330,
+      120
+     ],
+     [
+      11.8,
+      0,
+      0
+     ]
+    ]
+   }
+  ],
+  "labels": [],
+  "camera": [
+   {
+    "at": 4.3333,
+    "in": 8.32,
+    "out": 13.19,
+    "from": 1.0,
+    "scale": 1.08,
+    "focus": [
+     760,
+     640
+    ]
+   }
+  ]
+ },
+ {
+  "id": "BetelMove19",
+  "duration_sec": 16.133333333333333,
+  "layers": [
+   {
+    "svg": "betel/anim/b19_wall"
+   },
+   {
+    "svg": "betel/anim/b19_giver",
+    "pad": 200,
+    "out": 6.4667,
+    "hardOut": true
+   },
+   {
+    "svg": "betel/anim/b19_taker",
+    "pad": 1100,
+    "out": 6.4667,
+    "path": [
+     [
+      0,
+      900,
+      0
+     ],
+     [
+      1.89,
+      900,
+      0
+     ],
+     [
+      2.93,
+      0,
+      0
+     ]
+    ],
+    "hardOut": true
+   },
+   {
+    "svg": "betel/anim/b19_gift",
+    "pad": 300,
+    "out": 6.4667,
+    "path": [
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      1.25,
+      0,
+      0
+     ],
+     [
+      1.45,
+      0,
+      -40
+     ],
+     [
+      1.7,
+      0,
+      0
+     ],
+     [
+      3.08,
+      0,
+      0
+     ],
+     [
+      3.53,
+      430,
+      -110
+     ],
+     [
+      4.03,
+      880,
+      0
+     ]
+    ],
+    "hardOut": true
+   },
+   {
+    "svg": "betel/anim/b19_bond",
+    "cels": {
+     "order": [
+      "betel/anim/b19_bond_0",
+      "betel/anim/b19_bond_1",
+      "betel/anim/b19_bond_2",
+      "betel/anim/b19_bond_3",
+      "betel/anim/b19_bond_4",
+      "betel/anim/b19_bond_5",
+      "betel/anim/b19_bond_6",
+      "betel/anim/b19_bond_7",
+      "betel/anim/b19_bond_7",
+      "betel/anim/b19_bond_7",
+      "betel/anim/b19_bond_7",
+      "betel/anim/b19_bond_7",
+      "betel/anim/b19_bond_7",
+      "betel/anim/b19_bond_7",
+      "betel/anim/b19_bond_7",
+      "betel/anim/b19_bond_7",
+      "betel/anim/b19_bond_7",
+      "betel/anim/b19_bond_7",
+      "betel/anim/b19_bond_7",
+      "betel/anim/b19_bond_7",
+      "betel/anim/b19_bond_7",
+      "betel/anim/b19_bond_7",
+      "betel/anim/b19_bond_7"
+     ],
+     "start": 4.29
+    },
+    "in": 4.29,
+    "out": 6.4667,
+    "hardOut": true
+   },
+   {
+    "svg": "betel/anim/b19_hands",
+    "pad": 300,
+    "in": 6.4667,
+    "path": [
+     [
+      6.47,
+      -40,
+      0
+     ],
+     [
+      7.27,
+      0,
+      0
+     ]
+    ],
+    "hardIn": true
+   },
+   {
+    "svg": "betel/anim/b19_parcel2",
+    "pad": 300,
+    "in": 6.4667,
+    "out": 8.4,
+    "hardOut": true,
+    "path": [
+     [
+      6.47,
+      -40,
+      0
+     ],
+     [
+      7.27,
+      0,
+      0
+     ]
+    ],
+    "hardIn": true
+   },
+   {
+    "svg": "betel/anim/b19_cup",
+    "cels": {
+     "order": [
+      "betel/anim/b19_cup_0",
+      "betel/anim/b19_cup_1",
+      "betel/anim/b19_cup_2",
+      "betel/anim/b19_cup_2",
+      "betel/anim/b19_cup_2",
+      "betel/anim/b19_cup_2",
+      "betel/anim/b19_cup_2",
+      "betel/anim/b19_cup_2",
+      "betel/anim/b19_cup_2",
+      "betel/anim/b19_cup_2",
+      "betel/anim/b19_cup_2",
+      "betel/anim/b19_cup_2",
+      "betel/anim/b19_cup_2",
+      "betel/anim/b19_cup_2",
+      "betel/anim/b19_cup_2",
+      "betel/anim/b19_cup_2",
+      "betel/anim/b19_cup_2",
+      "betel/anim/b19_cup_2",
+      "betel/anim/b19_cup_2",
+      "betel/anim/b19_cup_2",
+      "betel/anim/b19_cup_2",
+      "betel/anim/b19_cup_2",
+      "betel/anim/b19_cup_2",
+      "betel/anim/b19_cup_2",
+      "betel/anim/b19_cup_2",
+      "betel/anim/b19_cup_2",
+      "betel/anim/b19_cup_3",
+      "betel/anim/b19_cup_4",
+      "betel/anim/b19_cup_3",
+      "betel/anim/b19_cup_3",
+      "betel/anim/b19_cup_2",
+      "betel/anim/b19_cup_2",
+      "betel/anim/b19_cup_2",
+      "betel/anim/b19_cup_2",
+      "betel/anim/b19_cup_2",
+      "betel/anim/b19_cup_2",
+      "betel/anim/b19_cup_2",
+      "betel/anim/b19_cup_2",
+      "betel/anim/b19_cup_2",
+      "betel/anim/b19_cup_2",
+      "betel/anim/b19_cup_2",
+      "betel/anim/b19_cup_2",
+      "betel/anim/b19_cup_2",
+      "betel/anim/b19_cup_2",
+      "betel/anim/b19_cup_2",
+      "betel/anim/b19_cup_2",
+      "betel/anim/b19_cup_2",
+      "betel/anim/b19_cup_2",
+      "betel/anim/b19_cup_2",
+      "betel/anim/b19_cup_2",
+      "betel/anim/b19_cup_2",
+      "betel/anim/b19_cup_2",
+      "betel/anim/b19_cup_2",
+      "betel/anim/b19_cup_2",
+      "betel/anim/b19_cup_2",
+      "betel/anim/b19_cup_2",
+      "betel/anim/b19_cup_2",
+      "betel/anim/b19_cup_2",
+      "betel/anim/b19_cup_2",
+      "betel/anim/b19_cup_2",
+      "betel/anim/b19_cup_2",
+      "betel/anim/b19_cup_2",
+      "betel/anim/b19_cup_2",
+      "betel/anim/b19_cup_2",
+      "betel/anim/b19_cup_2",
+      "betel/anim/b19_cup_2",
+      "betel/anim/b19_cup_2",
+      "betel/anim/b19_cup_2",
+      "betel/anim/b19_cup_2",
+      "betel/anim/b19_cup_2",
+      "betel/anim/b19_cup_2",
+      "betel/anim/b19_cup_2",
+      "betel/anim/b19_cup_2",
+      "betel/anim/b19_cup_2",
+      "betel/anim/b19_cup_2",
+      "betel/anim/b19_cup_2",
+      "betel/anim/b19_cup_2",
+      "betel/anim/b19_cup_2",
+      "betel/anim/b19_cup_2"
+     ],
+     "start": 8.4
+    },
+    "hardIn": true,
+    "in": 8.4
+   },
+   {
+    "svg": "betel/anim/b19_palm",
+    "pad": 100,
+    "in": 6.4667,
+    "path": [
+     [
+      6.47,
+      0,
+      1000
+     ],
+     [
+      12.51,
+      0,
+      1000
+     ],
+     [
+      13.11,
+      0,
+      430
+     ],
+     [
+      13.51,
+      0,
+      470
+     ],
+     [
+      14.01,
+      0,
+      260
+     ],
+     [
+      14.41,
+      0,
+      300
+     ],
+     [
+      14.62,
+      0,
+      300
+     ],
+     [
+      15.32,
+      0,
+      640
+     ]
+    ],
+    "hardIn": true
+   }
+  ],
+  "labels": [],
+  "camera": [
+   {
+    "at": 6.4667,
+    "in": 6.47,
+    "out": 16.12,
+    "from": 1.0,
+    "scale": 1.04,
+    "focus": [
+     800,
+     560
+    ]
+   }
+  ]
+ }
+]
