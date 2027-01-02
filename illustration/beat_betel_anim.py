@@ -17,17 +17,17 @@ from shapely.ops import unary_union
 
 import beat_betel as A
 import beat_betel_more as B
-from beat_teeth import pinch
 from beat_teeth_anim import FPS, Beat, drop, moved, pick, pop, question, scaled
 from beat_teeth_anim import turn as ticks
-from betel import (LEAF, LEAF_L, areca_half, areca_whole, leaf, lime_dab, open_hand, parcel, pile, pointing_hand, roll, tray, turn)
+from betel import (LEAF, LEAF_L, areca_wedge, areca_whole, bundle, leaf, lime_dab, open_hand, open_mix, parcel, pile, pinch,
+                   pointing_hand, tray, turn, upto)
 from smiles import head
 from svgkit import (DETAIL, H, INDIGO, INDIGO_L, INK, INK_L, OCHRE, OCHRE_L, OUTLINE, PAPER, RED, ROOT, SHELL, W, Part, blob,
                     curve, ellipse, limb, line, place, poly, rect)
 
 HOME = "betel/anim"
 free = B.free
-FRUIT = OCHRE_L  # the wedding fruit: LEAF_L if the green is approved for it
+FRUIT = LEAF_L
 
 
 class Betel(Beat):
@@ -92,7 +92,7 @@ def writing(b, name, t0, t1, out, upright, sleeve=SHELL):
     back, front = pinch(0, 0)
     for p in front:
         if p.id == "sleeve_r":
-            p.shape, p.fill = poly([(140, 420), (390, 300), (2700, 2900), (2100, 3300)]), sleeve
+            p.shape, p.fill = poly([(262, 436), (478, 326), (2700, 2900), (2100, 3300)]), sleeve
     path = [[round(a + (t1 - a) * i / n, 2), marks[i][0] + 10, marks[i][1] + 10] for i in range(0, n, 3 if upright else 5)]
     b.still(name + "_brush", place(back, 62, -185, .62) + tool + place(front, 62, -185, .62), pad=1500, **{"in": t0}, out=out, path=[[t0, path[0][1] + 60, path[0][2] + 60]] + path + [[round(t1 + .1, 2), marks[-1][0] + 40, marks[-1][1] + 20]])
 
@@ -107,15 +107,17 @@ def b01(b):
     o, c = b.w(2, "Inside") - .1, b.z(2) + .1
 
     def gift(s):
-        """The leaf's point lifts off the packet and shows what is folded inside."""
+        """The parcel unfolds into one flat leaf with lime and wedges of nut on it."""
         up, hop = s
         body, tip = parcel()
-        ps = [body]
-        if up:
-            ps += place(lime_dab(), -92, 66, .40, prefix="i_", stroke=DETAIL) + place(areca_half("i_nut"), 20, 50, .44, stroke=DETAIL)
-        flap = tip.moved(lambda g: affinity.rotate(affinity.scale(g, 1, 1 - .20 * up / 4, origin=(0, -110)), -9 * up, origin=(150, -100)))
-        flap = flap.moved(lambda g: affinity.translate(g, 0, -16 * up))
-        return moved(in_palms(ps + [flap], x, y, k), 0, -hop)
+        if up == 0:
+            ps = [body, tip]
+        elif up == 1:
+            ps = [body] + [p.moved(lambda g: affinity.rotate(affinity.scale(g, 1, .8, origin=(0, -110)), -16, origin=(150, -100))) for p in [tip]]
+        else:
+            wide = (.55, .85, 1)[up - 2]
+            ps = turn([p.moved(lambda g: affinity.scale(g, wide, 1, origin=(0, 0))) for p in open_mix()], -52)
+        return moved(in_palms(ps, x, y, k), 0, -hop)
     b.cels("parcel", lambda t: (step(t, o, o + .4, 4) if t < c else 4 - step(t, c, c + .4, 4), 0), gift, 0, pad=300, path=path)
     up = 4.25
     b.still("palm", A.refusing(1440, 700, .84, 8), path=keys((0, 0, 1000), (up, 0, 1000), (up + .65, 0, 0)), pad=100)
@@ -229,7 +231,7 @@ def b06(b):
     c0, cut = b.cut(b.a(2) - .35), b.cut(b.a(3) - .35)
     wall(b, out=c0)
     k0 = b.w(1, "drug")
-    b.cels("nut", lambda t: (0, 1, 2, 1, 0)[min(4, max(0, ticks(t - k0, 8)))], lambda s: place(areca_half(), 960, 540, 2.1 + .07 * s), 0, c0)
+    b.cels("nut", lambda t: (0, 1, 2, 1, 0)[min(4, max(0, ticks(t - k0, 8)))], lambda s: place(turn(areca_wedge(), 10), 960, 540, 2.3 + .07 * s), 0, c0)
     writing(b, "letter", c0, cut - .1, cut, False, INK_L)
     ps = B.warm_chest()
     b.still("bed", pick(ps, "bed", "under"), **{"in": cut})
@@ -284,12 +286,12 @@ def b07(b):
     g0 = .5
     g1 = b.w(1, "cause")
     def shadow(s):
-        k = mix(.55, 2.3, smooth(s / 24))
+        k = mix(.55, 2.0, smooth(s / 24))
         x, y = mix(620, 1010, smooth(s / 24)), mix(690, 420, smooth(s / 24))
-        return [Part("shadow", unary_union([ellipse(590, 850, 120, 14), B.nut_shape(x, y, k)]).convex_hull, fill=INK_L, stroke=0)]
+        return [Part("shadow", unary_union([ellipse(590, 810, 90, 12), B.tall_shape(x, y, k)]).convex_hull, fill=INK_L, stroke=0)]
     back = b.a(2)
     b.cels("shadow", lambda t: max(0, step(t, g0, g1 + .5, 24) - (step(t, back, back + .9, 5) if t > back else 0)), shadow)
-    b.cels("nut", lambda t: (0, -5, 0, 5)[ticks(t - .3, 5) % 4] if t < g1 else 0, lambda d: turn(place(areca_half(), 560, 690, 1.15), d, (560, 860)))
+    b.cels("nut", lambda t: (0, -5, 0, 5)[ticks(t - .3, 5) % 4] if t < g1 else 0, lambda d: turn(place(areca_wedge(), 560, 670, .9), d, (560, 805)))
     b.label("a", b.w(1, "hard"))
     b.label("c", b.w(1, "cause"))
     b.ev("shadow starts growing", g0)
@@ -312,7 +314,7 @@ def b08(b):
     under, over = B.grip(cx - 224 * k - 26, cy - 30, INDIGO, True)
     under, over = place(under, 0, 0, 1), place(over, 0, 0, 1)
     heap = place(tray("t", empty=True), cx, cy, k)
-    spots = [(cx - 150, cy - 86, -7), (cx + 6, cy - 92, 4), (cx + 156, cy - 84, 10), (cx - 74, cy - 176, 6), (cx + 84, cy - 178, -8)]
+    spots = [(cx - 150, cy - 96, -7), (cx + 6, cy - 100, 4), (cx + 156, cy - 94, 8), (cx - 74, cy - 200, 5), (cx + 84, cy - 200, -6)]
     times = [b.w(2, "much"), b.w(2, "sharing"), b.w(2, "everyday")]
     got = [4, 2, 3]
     b.still("under", under, pad=1200, **{"in": c1}, out=c2, path=tp)
@@ -321,10 +323,10 @@ def b08(b):
 
     def gifts(gone):
         out = []
-        for i in (0, 1, 2, 3, 4):
+        for i in (3, 4, 0, 1, 2):  # the back row first
             if i not in gone:
                 x, y, d = spots[i]
-                out += place(turn(parcel(f"p{i}"), d), x, y, .44)
+                out += place(turn(bundle(f"p{i}"), d), x, y - (12 if i < 3 else 0), 1.1, stroke=DETAIL)
         return out
     grab = [t + .45 for t in times]
     b.cels("gifts", lambda t: tuple(g for g, t_ in zip(got, grab) if t >= t_ - .01), gifts, c1, c2, pad=1200, path=tp)
@@ -336,7 +338,7 @@ def b08(b):
         p = keys((c1, 1750, -60), (t - .1, 1750, -60), (t + .45, 0, 0), (t + .6, 0, 0), (t + 1.25, 1750, -80))
         b.still(f"guest{i}", place(turn(open_hand(f"g{i}", thumb=.5, sleeve=slv, arm=3400), -90), hx, hy, .5), pad=1850, **{"in": c1}, out=c2, path=p)
         # the parcel rides on the palm once it is taken
-        b.still(f"taken{i}", place(turn(parcel("tk"), d), x, y, .44), pad=1850, **{"in": round(t + .45, 2)}, hardIn=True, out=c2, path=p)
+        b.still(f"taken{i}", place(turn(bundle("tk"), d), x, y - (12 if g < 3 else 0), 1.1, stroke=DETAIL), pad=1850, **{"in": round(t + .45, 2)}, hardIn=True, out=c2, path=p)
         b.ev("hand takes a parcel", t + .45)
     b.still("palm", A.refusing(1500, 720, .86, 5), **{"in": c1}, out=c2, pad=100, path=keys((c1, 0, 1000), (no - .5, 0, 1000), (no + .1, 0, 0)))
     # the traveller writes it down
@@ -362,7 +364,7 @@ def b08(b):
         q = 1 - s / 7
         dx, dy = 170 * q, -250 * q
         mv = lambda g: affinity.translate(g, dx, dy)
-        a = A.sleeve("host_arm_r", [(hx - 196, -60), (hx - 268 + 30 * q, 330 - 60 * q), (hx - 272 + 50 * q, 430 - 130 * q), (1350 + dx, 730 + dy)], 146, 104, INDIGO)
+        a = A.sleeve("host_arm_r", [(hx - 196, -60), (hx - 268 + 30 * q, 330 - 60 * q), (hx - 262 + 40 * q, 430 - 130 * q), (A.HOST_WRIST[0] + dx, A.HOST_WRIST[1] + dy)], 146, 128, INDIGO)
         return [p.moved(mv) for p in pick(ps, "hand_under") + pick(ps, "tray") + pick(ps, "hand_over")] + [a]
     b.cels("reach", lambda t: step(t, set_ - .7, set_, 7), reach, c3)
     b.label("when", c3)
@@ -435,7 +437,7 @@ def b10(b):
     at = lambda g: affinity.translate(affinity.scale(g, .62, -.62, origin=(0, 0)), 1500, 250)
     for p in ps:
         if p.id == "sleeve_r":
-            p.shape = at(poly([(140, 420), (390, 300), (1290, 2000), (700, 2000)]))
+            p.shape = at(poly([(262, 436), (478, 326), (1290, 2000), (700, 2000)]))
     over, go, got = b.w(1, "really"), b.w(2, "polite"), b.a(3) + .1
     away = b.w(3, "leaf")
     path = keys((0, -250, -700), (.35, -250, -700), (over, -650, 130), (over + .35, -590, 130), (over + .7, -690, 130), (over + 1.05, -640, 130), (go, -640, 110), (got - .15, -900, 190), (got, -900, 190), (away + .3, 0, 0))
@@ -520,13 +522,12 @@ def b12(b):
     for name, t, z in (("left", c2 + .2, rank), ("mine", b.w(3, "your"), show), ("right", b.w(3, "everyone"), b.z(3))):
         src = mine if name == "mine" else pick(ps, name + "_")
         plate = [p for p in src if "plate" in p.id]
-        bodies = [p for p in src if "plate" not in p.id]
-        n = len(bodies) // 2
+        n = len({p.id.split("_")[1] for p in src if p not in plate})
         b.still(f"{name}_plate", plate, **{"in": c2})
-        b.cels(f"{name}_rolls", lambda q, t=t, z=z, n=n: step(q, t, z, n), lambda k, bodies=bodies: bodies[:2 * k] or [free("none", (line((0, 0), (1, 0)), DETAIL, INK))], t - .25)
+        b.cels(f"{name}_rolls", lambda q, t=t, z=z, n=n: step(q, t, z, n), lambda k, src=src: upto(src, k) or [free("none", (line((0, 0), (1, 0)), DETAIL, INK))], t - .25)
         b.ev("rolls stack up", *[t + (z - t) * i / n for i in range(n)])
     s = b.a(4)
-    tips = [(p.shape.centroid.x, p.shape.centroid.y) for p in mine if p.id.endswith("_end")]
+    tips = [(p.shape.centroid.x, p.shape.centroid.y) for p in sorted(mine, key=lambda p: p.id) if p.id.endswith("_end")]
     tap0, every = b.w(3, "stood") - .2, .30
     order = [0, 1, 2, 3, 4]
     hx, hy = 1054, 566
@@ -620,8 +621,8 @@ def b14(b):
             p.shape = unary_union([p.shape, poly([(1900, 470), (1900, 740), (2900, 600), (2900, 250)])]).convex_hull
         if p.id == "l_sleeve":
             p.shape = unary_union([p.shape, poly([(20, 470), (20, 740), (-900, 600), (-900, 250)])]).convex_hull
-    b.still("r_under", pick(ps, "r_fingers"), pad=1000, path=take)
-    b.still("l_under", pick(ps, "l_fingers"), pad=1000, path=left)
+    b.still("r_under", pick(ps, "r_finger"), pad=1000, path=take)
+    b.still("l_under", pick(ps, "l_finger"), pad=1000, path=left)
     b.still("tray", pick(ps, "tray"), pad=1000, path=give)
     b.still("r_over", pick(ps, "r_hand", "r_sleeve"), pad=1000, path=take)
     b.still("l_over", pick(ps, "l_hand", "l_sleeve"), pad=1000, path=left)

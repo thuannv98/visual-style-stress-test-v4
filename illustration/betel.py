@@ -1,6 +1,6 @@
 """The betel set: leaf, folded parcel, rolled quid, areca fruit, lime pot, tray, and the hands that hold them.
 
-Green belongs to the betel leaf and to nothing else in the palette's use.
+Green belongs to the betel leaf; its pale tint is also the skin of the areca fruit, which is picked green.
 """
 import math
 
@@ -34,74 +34,88 @@ def parcel(pid="parcel"):
     """One leaf folded round its filling: two sides in, the base up, the pointed tip down over the front.
     About 350 wide, 290 high. Lopsided on purpose: with the midrib in the middle it reads as a beetle's wing cases."""
     body = blob([(-166, -70), (-60, -104), (70, -112), (160, -84), (178, 10), (158, 112), (60, 132), (-60, 138), (-150, 122), (-176, 30)])
-    under = [(line((-176, 62), (-92, 78), (-22, 138), smooth=True), OUTLINE, INK), (line((-162, 98), (-112, 106), (-78, 132), smooth=True), DETAIL, INK)]
-    # the leaf's point, swung to one side, with the wavy edge of a real leaf
-    flap = blob([(-172, -84), (-96, -116), (10, -128), (110, -118), (176, -78), (190, -10), (180, 52), (172, 104), (192, 158, 1), (138, 142), (88, 104), (30, 88), (-34, 50), (-92, 40), (-146, -6), (-182, -40)])
-    rib = [(-112, -114), (-20, -60), (78, 22), (150, 108), (188, 154)]
-    veins = [(line(*rib, smooth=True), OUTLINE, INK)]
-    for pts in (((-30, -124), (50, -62), (126, 20), (162, 100)), ((66, -124), (128, -60), (164, 20), (170, 90)), ((-162, -60), (-70, -10), (30, 52), (118, 110))):
-        veins.append((line(*pts, smooth=True), DETAIL, INK))
-    return [Part(pid, body, fill=LEAF_L, details=under), Part(pid + "_tip", flap, fill=LEAF, details=veins)]
+    under = [(line((-176, 62), (-92, 78), (-22, 138), smooth=True), OUTLINE, INK)]
+    # the leaf's point, swung to one side
+    flap = blob([(-172, -84), (-96, -116), (10, -128), (110, -118), (176, -78), (190, -10), (184, 52), (182, 110), (208, 176, 1), (138, 148), (88, 108), (30, 88), (-34, 50), (-92, 40), (-146, -6), (-182, -40)])
+    veins = [(line((-112, -114), (-20, -60), (78, 22), (150, 108), (204, 172), smooth=True), OUTLINE, INK),
+             (line((20, -126), (98, -60), (152, 20), (176, 104), smooth=True), DETAIL, INK), (line((-164, -56), (-70, -10), (30, 48), (112, 112), smooth=True), DETAIL, INK)]
+    out = [Part(pid, body, fill=LEAF_L, details=under), Part(pid + "_tip", flap, fill=LEAF, details=veins)]
+    return out
 
 
-def roll(x, y, pid, r=52, run=(86, -58), dashed=False, colour=INK):
-    """A Vietnamese everyday quid: a small firm cylinder of leaf, seen from the end. run: how far its body goes back."""
-    back = ellipse(x + run[0], y + run[1], r * .94, r * .94)
-    face = ellipse(x, y, r, r)
-    if dashed:  # lines only, so nothing behind it is hidden
-        ring = unary_union([back, face]).convex_hull.exterior
-        cuts = [substring(ring, d, d + 20) for d in range(0, int(ring.length) - 20, 36)]
-        return [Part(pid, rect(0, 0, .1, .1), stroke=0, details=[(g, OUTLINE, colour, "free") for g in cuts])]
-    body = unary_union([back, face]).convex_hull
-    n = math.hypot(*run)
-    ux, uy = run[0] / n, run[1] / n
-    along = lambda o: line((x - uy * o + ux * r * .6, y + ux * o + uy * r * .6), (x + run[0] - uy * o + ux * r, y + run[1] + ux * o + uy * r))
-    curl = [(x + r * q * math.cos(t), y + r * q * math.sin(t)) for t, q in ((3.6 + .25 * i, .9 - .022 * i) for i in range(19))]  # the leaf's inner edge
-    spiral = curl
-    # a quarter of nut, turned differently in each roll: a round middle reads as sushi or an eye, a level wedge as a play button
-    core = blob([(-r * .38, r * .24, 1), (-r * .30, -r * .16), (r * .02, -r * .36), (r * .40, -r * .30, 1), (r * .10, r * .02)])
-    core = affinity.translate(affinity.rotate(core, (x * 7 + y * 13) % 360, origin=(0, 0)), x, y)
-    return [Part(pid + "_body", body, fill=LEAF, details=[(along(-r * .35), DETAIL, INK), (along(r * .3), DETAIL, INK)]),
-            Part(pid + "_end", face, fill=LEAF_L, stroke=DETAIL, details=[(core, 0, OCHRE), (core.boundary, DETAIL, INK), (line(*spiral), DETAIL, INK)])]
+def open_mix(pid="mix", wedges=4):
+    """The parcel laid open: one whole leaf, lime smeared toward its tip, wedges of areca in a row across the middle."""
+    smear = blob([(-150, 62, 1), (-96, 84), (-60, 70, 1), (-34, 96), (-8, 88, 1), (-4, 130), (18, 150, 1), (10, 190), (16, 236, 1), (-16, 206), (-46, 184, 1), (-62, 158), (-96, 146, 1), (-112, 112)])
+    out = leaf(pid) + [Part(pid + "_lime", smear, fill=SHELL, stroke=DETAIL, details=[(line((-104, 108), (-66, 128), (-34, 166), smooth=True), DETAIL, INK)])]
+    for i in range(wedges):
+        u = i - (wedges - 1) / 2
+        out += place(turn(areca_wedge(f"{pid}_w{i}"), 6 * u + 12), u * 92 + 6, -52 - 26 * u, .58, stroke=DETAIL)
+    return out
+
+
+def bundle(pid="quid", fine=True):
+    """A Vietnamese everyday quid: a leaf rolled round a wedge of areca, its tip wrapped over the front and its stalk pushed
+    through to pin it. Upright, the open end on top; about 112 wide, 220 high, origin in the middle of the leaf."""
+    mouth = Part(pid + "_mouth", ellipse(0, -44, 50, 17), fill=LEAF_L, stroke=DETAIL)
+    nut = place(turn(areca_wedge(pid + "_w", fine=False), 6), 2, -58, .43)
+    body = blob([(-51, -46, 1), (-58, 8), (-48, 62), (-18, 86), (24, 84), (50, 60), (58, 6), (51, -48, 1), (26, -34), (0, -29), (-26, -33)])
+    flap = blob([(-51, -46, 1), (-58, 8), (-48, 62), (-16, 86), (18, 92), (54, 122, 1), (44, 80), (42, 34), (34, 0), (12, -31, 1), (-20, -33)])
+    veins = [(line((-34, -38), (-10, 10), (18, 64), (50, 116), smooth=True), DETAIL, INK)]
+    if fine:
+        veins += [(line((-52, 2), (-34, 40), (-4, 74), smooth=True), DETAIL, INK), (line((-6, -30), (14, 4), (32, 56), smooth=True), DETAIL, INK)]
+    peg = Part(pid + "_peg", limb([(22, 22), (70, 2)], 13, 11), fill=LEAF_L, stroke=DETAIL)
+    return [mouth] + nut + [Part(pid + "_end", body, fill=LEAF_L), Part(pid + "_flap", flap, fill=LEAF, details=veins), peg]
+
+
+def dashes(parts, pid, colour):
+    """Only a broken outline of something, so nothing behind it is hidden."""
+    ring = unary_union([p.shape for p in parts if p.shape.area > 1 and "peg" not in p.id]).convex_hull.exterior
+    cuts = [substring(ring, d, d + 20) for d in range(0, int(ring.length) - 20, 36)]
+    return Part(pid, rect(0, 0, .1, .1), stroke=0, details=[(g, OUTLINE, colour, "free") for g in cuts])
 
 
 def pile(x, y, pid, base=3, missing=0, gap=None, r=52):
-    """Rolls heaped base, base-1 ... 1 on a plate. missing leaves the top places empty; gap: colour of a dashed outline there."""
-    seats = [(c * 2 * r + row * r - (base - 1) * r, -row * r * 1.72) for row in range(base) for c in range(base - row)]
+    """Quids heaped base, base-1 ... 1 on a plate, the front row lowest. missing leaves the top places empty; gap: colour of a
+    dashed outline there. Ids count from the bottom row up, so a heap can be built one quid at a time (see upto)."""
+    seats = [(c * 2.16 * r + row * 1.08 * r - (base - 1) * 1.08 * r, -row * r * 1.58 - 26) for row in range(base) for c in range(base - row)]
     h = base * r
-    out = [Part(pid + "_plate", blob([(x - h - 70, y + r - 4, 1), (x + h + 110, y + r - 4, 1), (x + h + 50, y + r + 42), (x + h - 30, y + r + 54, 1), (x - h + 60, y + r + 54, 1), (x - h - 20, y + r + 42)]), fill=SHELL)]
-    for i, (dx, dy) in enumerate(seats[:len(seats) - missing]):
-        out += roll(x + dx, y + dy, f"{pid}_{i}", r)
-    for dx, dy in seats[len(seats) - missing:] if gap else []:
-        out += roll(x + dx, y + dy, pid + "_gap", r, dashed=True, colour=gap)
+    out = [Part(pid + "_plate", blob([(x - h - 70, y + r - 4, 1), (x + h + 70, y + r - 4, 1), (x + h + 20, y + r + 42), (x + h - 50, y + r + 54, 1), (x - h + 50, y + r + 54, 1), (x - h - 20, y + r + 42)]), fill=SHELL)]
+    one = lambda i: place(turn(bundle(), (-7, 5, -3, 8, -5, 4)[i % 6]), x + seats[i][0], y + seats[i][1], r / 52, prefix=f"{pid}_{i}_", stroke=DETAIL)
+    for i in reversed(range(len(seats) - missing)):
+        out += one(i)
+    if gap:
+        out += [dashes(one(i), pid + "_gap", gap) for i in range(len(seats) - missing, len(seats))]
     return out
+
+
+def upto(parts, k):
+    """The plate's first k quids of a pile, in drawing order."""
+    return [p for p in parts if "plate" not in p.id and "gap" not in p.id and int(p.id.split("_")[1]) < k]
 
 
 # ---------- areca, lime ----------
 
 def areca_whole(pid="areca"):
-    """Ripe fruit, 230 wide, 320 high: smooth husk, with the dry calyx at the stalk end."""
-    g = blob([(0, -130), (-74, -104), (-112, -10), (-92, 96), (0, 156), (92, 96), (112, -10), (74, -104)])
-    cap = blob([(-16, -172, 1), (16, -172, 1), (30, -146), (88, -116), (84, -70), (36, -96), (0, -70), (-36, -96), (-84, -70), (-88, -116), (-30, -146)])
-    lines = [(line((s * 66, -60), (s * 84, 10), (s * 66, 84), smooth=True), DETAIL, INK) for s in (-1, 1)]
-    return [Part(pid, g, fill=OCHRE, details=lines), Part(pid + "_cap", cap, fill=OCHRE_L)]
+    """Fresh fruit, 236 wide, 300 high: smooth, round and green, with the dry calyx at the stalk end."""
+    g = blob([(0, -126), (-80, -98), (-118, -4), (-94, 96), (0, 142), (94, 96), (118, -4), (80, -98)])
+    cap = blob([(-16, -166, 1), (16, -166, 1), (30, -142), (84, -114), (74, -74), (34, -96), (0, -76), (-34, -96), (-74, -74), (-84, -114), (-30, -142)])
+    shine = [(line((-78, 20), (-70, 62), (-42, 96), smooth=True), DETAIL, INK)]
+    return [Part(pid, g, fill=LEAF_L, details=shine), Part(pid + "_cap", cap, fill=OCHRE_L)]
 
 
-def areca_half(pid="nut"):
-    """The fruit cut across: fibrous husk round a pale seed marbled with dark lines. 300 across."""
-    husk = ellipse(0, 0, 150, 156)
-    fibre = [(line((118 * math.cos(a), 122 * math.sin(a)), (138 * math.cos(a + .05), 144 * math.sin(a + .05))), DETAIL, INK) for a in [2 * math.pi * k / 26 for k in range(26)]]
-    seed = ellipse(0, 0, 108, 112)
-    marble = []  # dark tissue runs in from the rim in uneven streaks and leaves the middle pale
-    for k in range(14):
-        a = 2 * math.pi * (k + .3 * math.sin(k * 2.4)) / 14
-        inner, sway = (18, 66, 40, 74, 28)[k % 5], (.26, -.2, .16, .22, -.24)[k % 5]
-        ring = lambda q, w: (q * math.cos(a + w), q * 1.03 * math.sin(a + w))
-        mid = (112 + inner) / 2
-        marble.append((limb([ring(114, 0), ring(mid + 14, sway * .8), ring(mid - 8, -sway * .3), ring(inner, sway)], 19, 6), 0, INK_L))
-        if k % 2:
-            marble.append((limb([ring(mid + 14, sway * .8), ring(mid, sway * .8 + .24)], 9, 4), 0, INK_L))
-    return [Part(pid + "_husk", husk, fill=OCHRE, details=fibre), Part(pid, seed, fill=SHELL, details=marble)]
+def areca_wedge(pid="nut", fine=True):
+    """One of the five or six pieces a fruit is cut into, lengthwise: pale husk running to a point, the nut itself at the
+    broad end, a strip of green skin down one side. 180 wide, 310 high. fine=False leaves out most of the grain, for small ones."""
+    outer = blob([(-22, -150, 1), (-56, -84), (-84, 0), (-94, 92, 1), (-62, 146, 1), (50, 156, 1), (92, 104, 1), (90, 10), (62, -84), (24, -156, 1), (2, -140, 1)])
+    skin = outer.difference(affinity.translate(outer, -19, 3)).buffer(-1).buffer(1)
+    nut = poly([(-100, 26), (-52, -6), (-10, -4), (30, -30), (74, 18), (70, 100), (48, 170), (-90, 170)]).buffer(-8).buffer(8).intersection(outer)
+    marks = [(skin, 0, LEAF_L), (nut, 0, OCHRE)]
+    marks += [(line(*q, smooth=True), DETAIL, INK) for q in (((-14, -128), (-30, -80), (-40, -30)), ((10, -124), (4, -76), (-2, -30)), ((30, -110), (36, -70), (36, -40)))[0 if fine else 1:]]
+    if fine:
+        # grain all one way, in uneven steps: pairs of curved marks turn into a sleeping face
+        marks += [(line(*q), DETAIL, INK) for q in (((-76, 74), (-34, 22)), ((-66, 128), (-22, 74)), ((-8, 56), (22, 18)), ((-14, 138), (50, 58)))]
+    marks.append((nut.boundary.intersection(outer.buffer(-3)), DETAIL, INK))
+    return [Part(pid, outer, fill=SHELL, details=marks)]
 
 
 def lime_pot(pid="pot"):
@@ -124,10 +138,10 @@ def tray(pid="tray", empty=False, fruit=None):
     out = []
     for i, (x, y, deg) in enumerate(((-164, -96, 142), (-44, -96, -158), (-104, -110, 172))):
         out += small(leaf(), x, y, .40, deg, f"l{i}_")
-    for i, (x, y, k, deg) in enumerate(((96, -132, .36, 14), (44, -62, .36, 0), (160, -66, .36, 0))):
-        out += small(areca_half() if i else areca_whole(), x, y, k, deg, f"a{i}_")
+    for i, (x, y, k, deg) in enumerate(((104, -112, .42, 14), (34, -70, .40, -16), (172, -66, .40, 20))):
+        out += small(areca_wedge() if i else areca_whole(), x, y, k, deg, f"a{i}_")
     if fruit:  # a whole bunch beside the leaves, as on a wedding tray
-        out = [p for p in out if f"{pid}_a" not in p.id] + place(recolour_fruit(areca_branch(), fruit), 96, 12, .76, prefix=pid + "_", stroke=DETAIL)
+        out = [p for p in out if f"{pid}_a" not in p.id] + place(areca_branch(), 96, 12, .76, prefix=pid + "_", stroke=DETAIL)
     if empty:
         out = [Part(pid + "_hollow", ellipse(0, -32, 222, 30), fill=OCHRE_L)]
     dish = blob([(-224, -30, 1), (224, -30, 1), (196, 22), (130, 42, 1), (-130, 42, 1), (-196, 22)])
@@ -143,13 +157,6 @@ def areca_branch(pid="br"):
     for i, (x, y) in enumerate(sorted(fruit, key=lambda q: q[1])):
         out += place(areca_whole(), x, y, .25, prefix=f"{pid}_f{i}_", stroke=DETAIL)
     return out
-
-
-def recolour_fruit(parts, colour):
-    for p in parts:
-        if p.fill == OCHRE:
-            p.fill = colour
-    return parts
 
 
 # ---------- hands ----------
@@ -194,3 +201,41 @@ def pointing_hand(pid="point", sleeve=INDIGO, arm=700):
     marks[-1] = (line((-22, 176), (4, 184), (30, 176), smooth=True), DETAIL, INK)
     nail = (ellipse(1, 30, 17, 22).intersection(rect(-30, 0, 60, 46)).boundary, DETAIL, INK)
     return [Part(pid, g, fill=PAPER, details=marks + [nail]), Part(pid + "_sleeve", poly([(-74, 620), (196, 620), (270, arm + 400), (-130, arm + 400)]), fill=sleeve, details=[(line((-74, 656), (200, 656)), DETAIL, PAPER)])]
+
+
+def fused(pid, base, fingers, extra=()):
+    """One hand from a palm and its fingers: (path, width at the root, width at the tip). Each finger keeps its own outline
+    where it crosses the hand, and opens into the palm at its root. Later fingers lie over earlier ones."""
+    limbs = [limb(pts, a, b) for pts, a, b in fingers]
+    seams = []
+    for i, ((pts, a, _), f) in enumerate(zip(fingers, limbs)):
+        under = unary_union([base] + limbs[:i])
+        edge = f.boundary.intersection(under.buffer(-2)).difference(ellipse(*pts[0], a * .62, a * .62))
+        for g in limbs[i + 1:]:
+            edge = edge.difference(g)
+        seams.append((edge, OUTLINE, INK))
+    return Part(pid, unary_union([base] + limbs).buffer(5).buffer(-5), fill=PAPER, details=seams + list(extra))
+
+
+def pinch(gx=0, gy=0, sleeve=OCHRE):
+    """A right hand from below right, holding something thin at (gx, gy) between thumb and first finger, the other three curled
+    under. Returns (behind, front); the thing held goes between them."""
+    mv = lambda ps: [p.moved(lambda g: affinity.translate(g, gx, gy)) for p in ps]
+    back = [Part("hand_r", limb([(210, 70), (96, 60), (-16, 74)], 76, 58), fill=PAPER)]
+    palm = blob([(150, -40), (226, -50), (292, 10), (326, 120), (372, 250), (452, 400, 1), (290, 484, 1), (222, 350), (150, 290), (120, 190), (110, 60)])
+    hand = fused("thumb_r", palm, [([(246, 262), (150, 262), (112, 214)], 78, 60), ([(244, 196), (116, 202), (72, 146)], 82, 62),
+                                   ([(226, 0), (112, -72), (4, 2)], 84, 58), ([(222, 214), (118, 130), (2, 58)], 94, 62)],
+                 [(line((88, -58), (104, -42), (126, -38), smooth=True), DETAIL, INK), (line((94, 92), (82, 104), (78, 122), smooth=True), DETAIL, INK)])
+    return mv(back), mv([hand, Part("sleeve_r", poly([(262, 436), (478, 326), (720, 760), (350, 760)]), fill=sleeve)])
+
+
+def grip(x, y, fill, flip=False, above=False):
+    """A hand that holds a tray at its right rim, fingers under it, thumb over it: (behind the tray, in front of it).
+    above: the arm comes down from above instead of from the side, and the caller draws the sleeve."""
+    f = lambda ps: place(ps, x, y, 1, flip=flip, prefix="l_" if flip else "r_")
+    under = [Part(f"finger{i}", limb([(96, 24 + 16 * i), (-10, 72 + 20 * i), (-132 + 34 * i, 84 + 27 * i)], 58, 44), fill=PAPER) for i in range(3)]
+    palm = blob([(214, -84, 1), (120, -58), (56, -28), (34, 30), (52, 92), (108, 112), (170, 84), (240, 26, 1)])
+    if above:
+        palm = blob([(72, -196, 1), (44, -110), (28, -20), (44, 64), (96, 104), (150, 74), (178, -20), (196, -160, 1)])
+    hand = fused("hand", palm, [([(104, -20), (26, -34), (-66, -14)], 74, 50)], [(line((-62, -28), (-48, -14), (-56, 0), smooth=True), DETAIL, INK), (line((62, 50), (84, 62), (104, 58), smooth=True), DETAIL, INK)])
+    return f(under), f([hand] if above else [hand, Part("sleeve", poly([(176, -112), (236, 52), (900, -40), (900, -330)]), fill=fill)])

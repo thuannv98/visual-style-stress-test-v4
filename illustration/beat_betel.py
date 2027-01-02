@@ -7,7 +7,7 @@ import math
 from shapely import affinity
 from shapely.ops import unary_union
 
-from betel import (LEAF, areca_half, areca_whole, leaf, lime_dab, lime_pot, open_hand, parcel, pile,
+from betel import (LEAF, LEAF_L, areca_wedge, areca_whole, grip, leaf, lime_dab, lime_pot, open_hand, parcel, pile,
                    pointing_hand, tray, turn)
 from smiles import head
 from svgkit import (DETAIL, H, INDIGO, INDIGO_L, INK, INK_L, OCHRE, OCHRE_L, OUTLINE, PAPER, RED, SHELL, W, Part, blob,
@@ -81,7 +81,7 @@ def areca_palm():
     out.append(Part("trunk", poly([(-9, -96), (9, -96), (12, 250), (-12, 250)]), fill=OCHRE_L, stroke=DETAIL, details=[(line((-14, y), (14, y)), DETAIL, INK) for y in range(-20, 250, 34)]))
     out.append(Part("crownshaft", blob([(-10, -160, 1), (10, -160, 1), (17, -120), (11, -66, 1), (-11, -66, 1), (-17, -120)]), fill=INK_L, stroke=DETAIL))
     for i, (x, y) in enumerate(((-50, -26), (-28, -18), (-40, 4), (-20, -44), (-60, -4), (50, -26), (28, -18), (40, 4), (20, -44), (60, -4))):
-        out.append(Part(f"fruit{i}", ellipse(x, y, 11, 14), fill=OCHRE, stroke=DETAIL))
+        out.append(Part(f"fruit{i}", ellipse(x, y, 11, 14), fill=LEAF_L, stroke=DETAIL))
     return out
 
 
@@ -90,7 +90,7 @@ def three_parts():
     out = place(parcel(), 235, 560, 1.06)
     out.append(Part("arrow", rect(0, 0, .1, .1), stroke=0, details=[(line((448, 560), (520, 560)), OUTLINE, INK, "free"), (line((494, 534), (522, 560), (494, 586)), OUTLINE, INK, "free")]))
     out += place(vine(), xs[0], 246, .9, prefix="plant_") + place(leaf(), xs[0], 690, .66)
-    out += place(areca_palm(), xs[1], 312, .86, prefix="palm_") + place(areca_whole(), xs[1] - 124, 700, .84) + place(areca_half(), xs[1] + 82, 695, 1.0)
+    out += place(areca_palm(), xs[1], 312, .86, prefix="palm_") + place(areca_whole(), xs[1] - 138, 712, .78) + place(turn(areca_wedge("nut1"), 12), xs[1] + 150, 712, .74) + place(turn(areca_wedge("nut0"), -6), xs[1] + 32, 706, .80)
     out += place(lime_pot(), xs[2], 340, .96) + place(lime_dab(), xs[2], 720, 1.1)
     return out
 
@@ -134,13 +134,14 @@ def java():
         return h + [sleeve(pid + "_arm", [(x + side * 196, -60), (x + side * 280, 330), (x + side * 294, 400), (x + side * 296, 590)], 146, 92, fill)]
     out += resting("guest_l", gx, -1, INDIGO_L) + resting("guest_r", gx, 1, INDIGO_L) + resting("host_l", hx, 1, INDIGO)
     # the host's right hand, on our left, sets the tray down: fingers under the rim, thumb over it
-    dx, dy = -22, 104
-    at = lambda pts: [(a + dx, b + dy) for a, b in pts]
-    fingers = Part("hand_under", limb(at([(1330, 800), (1250, 850), (1150, 866)]), 92, 52))
-    grip = unary_union([limb(at([(1374, 690), (1352, 772), (1318, 806)]), 88, 104), limb(at([(1350, 764), (1290, 776), (1206, 790)]), 72, 46)]).buffer(10).buffer(-10)
-    out.append(fingers)
-    out += place(tray(), 1018, 930, 1.1)
-    return out + [Part("hand_over", grip), sleeve("host_arm_r", [(hx - 196, -60), (hx - 268, 330), (hx - 272, 430), (1350, 730)], 146, 104, INDIGO)]
+    under, over = grip(1290, 900, None, above=True)
+    for i, p in enumerate(under):
+        p.id = f"hand_under{i}"
+    over[0].id = "hand_over"
+    return out + under + place(tray(), 1018, 930, 1.1) + over + [sleeve("host_arm_r", [(hx - 196, -60), (hx - 268, 330), (hx - 262, 430), HOST_WRIST], 146, 128, INDIGO)]
+
+
+HOST_WRIST = (1422, 716)
 
 
 # ---------- 12: one piece short ----------

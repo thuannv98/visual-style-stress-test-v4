@@ -8,8 +8,7 @@ from shapely import affinity
 from shapely.ops import unary_union
 
 from beat_betel import WALL, offering, refusing, scene, sitter, sleeve
-from beat_teeth import pinch
-from betel import LEAF_L, areca_branch, areca_half, areca_whole, leaf, lime_dab, open_hand, parcel, pile, pointing_hand, recolour_fruit, roll, tray, turn
+from betel import LEAF_L, areca_branch, areca_wedge, areca_whole, bundle, grip, leaf, lime_dab, open_hand, parcel, pile, pinch, pointing_hand, tray, turn
 from smiles import head
 from svgkit import (DETAIL, H, INDIGO, INDIGO_L, INK, INK_L, OCHRE, OCHRE_L, OUTLINE, PAPER, RED, SHELL, W, Part, blob,
                     ellipse, limb, line, place, poly, rect, tint)
@@ -22,8 +21,8 @@ def free(pid, *details):
 
 
 def quid(pid="quid"):
-    """One everyday Vietnamese roll lying on its side, centred."""
-    return roll(-92, 22, pid, r=54, run=(184, -44))
+    """One everyday Vietnamese quid lying on its side, its open end to our left. Centred, 300 long."""
+    return place(turn(bundle(pid), -104), 0, 0, 1.2)
 
 
 def recolour(parts, fill=None, **by_id):
@@ -130,9 +129,14 @@ def nut_shape(x, y, k):
     return affinity.scale(ellipse(x, y, 150, 156), k, k, origin=(x, y))
 
 
+def tall_shape(x, y, k):
+    """A plain rounded shadow for a wedge of nut: its real outline, stretched, looks like a rock."""
+    return affinity.scale(nut_shape(x, y, k), .6, 1, origin=(x, y))
+
+
 def long_shadow():
     table = Part("table", rect(-20, 800, W + 40, H), fill=OCHRE_L)
-    return [table, Part("shadow", unary_union([ellipse(590, 850, 120, 14), nut_shape(1010, 420, 2.3)]).convex_hull, fill=INK_L, stroke=0)] + place(areca_half(), 560, 690, 1.15)
+    return [table, Part("shadow", unary_union([ellipse(590, 810, 90, 12), tall_shape(1010, 420, 2.0)]).convex_hull, fill=INK_L, stroke=0)] + place(areca_wedge(), 560, 670, .9)
 
 
 # ---------- 9: accept or refuse ----------
@@ -169,7 +173,7 @@ def just_the_leaf():
     out = [WALL, Part("table", rect(-20, base - 30, W + 40, H), fill=OCHRE)]
     for i, (x, deg) in enumerate(((530, 168), (600, 180), (670, 192))):
         out += small(leaf(), x, 600, .46, f"l{i}", deg)
-    out += small(areca_half(), 800, 560, .40, "n0") + small(areca_half(), 888, 566, .40, "n1", 70)
+    out += small(areca_wedge(), 790, 560, .44, "n0", -12) + small(areca_wedge(), 900, 562, .44, "n2", 14) + small(areca_wedge(), 845, 552, .44, "n1", 2)
     out += cup(845, 700, 210, 110, "cup_nut")
     out += small(lime_dab(), 1030, 580, .62, "lime") + cup(1030, 700, 150, 100, "cup_lime")
     out += [Part("gambier", blob([(1130, 606), (1150, 556), (1186, 540), (1228, 560), (1244, 606)]), fill=INK_L, stroke=DETAIL)] + cup(1188, 700, 150, 100, "cup_gambier")
@@ -227,15 +231,7 @@ def forgotten():
 
 # ---------- 14: a wedding promise ----------
 
-def grip(x, y, fill, flip=False):
-    """A hand that holds a tray at its right rim, thumb over it: (behind the tray, in front of it)."""
-    f = lambda ps: place(ps, x, y, 1, flip=flip, prefix="l_" if flip else "r_")
-    under = [Part("fingers", limb([(64, 10), (-16, 60), (-116, 76)], 92, 52))]
-    hand = unary_union([limb([(190, -40), (96, -10), (52, 16)], 92, 106), limb([(84, -26), (24, -14), (-60, 0)], 72, 46)]).buffer(10).buffer(-10)
-    return f(under), f([Part("hand", hand), Part("sleeve", poly([(150, -104), (210, 34), (900, -60), (900, -330)]), fill=fill)])
-
-
-def promise(fruit=OCHRE_L):
+def promise(fruit=LEAF_L):
     cx, cy, k = 960, 800, 1.55
     half = 224 * k
     ub, uf = grip(cx + half + 26, cy - 36, OCHRE)
@@ -301,16 +297,13 @@ def good_answer():
 
 # ---------- 18: the wedding tray ----------
 
-def wedding_tray(fruit=OCHRE_L):
-    """The fruit is a pale yellow: it is green in life, but green belongs to the leaf."""
+def wedding_tray(fruit=LEAF_L):
     cx, cy = 690, 800
     out = [Part("table", rect(-20, 860, W + 40, H), fill=OCHRE_L)]
     for i in range(9):
         u = (i - 4) / 4
         out += small(leaf(), cx + u * 330, cy - 120 + 40 * abs(u), .46, f"bk{i}", 180 + u * 62)
-    br = place(areca_branch(), cx, cy - 50, 1.25)
-    recolour_fruit(br, fruit)
-    out += br
+    out += place(areca_branch(), cx, cy - 50, 1.25)
     for i in range(8):
         out += small(leaf(), cx - 315 + i * 90, cy - 20, .33, f"fr{i}", 8 * (1 if i < 4 else -1))
     dish = blob([(cx - 450, cy, 1), (cx + 450, cy, 1), (cx + 400, cy + 60), (cx + 300, cy + 84, 1), (cx - 300, cy + 84, 1), (cx - 400, cy + 60)])
@@ -338,5 +331,3 @@ def coffee():
 if __name__ == "__main__":
     for n, f in ((3, feast), (4, alone), (6, warm_chest), (7, long_shadow), (9, thread), (10, just_the_leaf), (11, forgotten), (13, traders), (14, promise), (15, swap), (16, schoolroom), (17, good_answer), (18, wedding_tray), (19, coffee)):
         scene(f"beat{n:02}", f())
-    scene("beat18_green_fruit", wedding_tray(LEAF_L))
-    scene("beat14_green_fruit", promise(LEAF_L))
