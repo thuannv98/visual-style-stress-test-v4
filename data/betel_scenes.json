@@ -112,16 +112,16 @@
    {
     "id": "a",
     "text": "Accept: a bond",
-    "x": 270,
-    "y": 120,
+    "x": 770,
+    "y": 40,
     "w": 420,
     "h": 76
    },
    {
     "id": "r",
     "text": "Refuse: a cold message",
-    "x": 1145,
-    "y": 120,
+    "x": 680,
+    "y": 580,
     "w": 590,
     "h": 76
    }
@@ -156,10 +156,10 @@
   "labels": [
    {
     "id": "w",
-    "text": "Includes part of today’s Vietnam",
+    "text": "Partly in today’s Vietnam",
     "x": 60,
     "y": 60,
-    "w": 800,
+    "w": 620,
     "h": 76
    },
    {
@@ -228,10 +228,10 @@
    },
    {
     "id": "m",
-    "text": "Men first, women later",
-    "x": 40,
+    "text": "Men stopped first",
+    "x": 120,
     "y": 850,
-    "w": 590,
+    "w": 450,
     "h": 76
    },
    {
@@ -272,7 +272,7 @@
    },
    {
     "id": "n",
-    "text": "About 600\nmillion people",
+    "text": "About 600\nmillion users",
     "x": 400,
     "y": 862,
     "w": 400,
@@ -294,5 +294,19 @@
   "id": "Betel18b",
   "svg": "betel/beat18_green_fruit",
   "labels": []
+ },
+ {
+  "id": "Betel14b",
+  "svg": "betel/beat14_green_fruit",
+  "labels": [
+   {
+    "id": "y",
+    "text": "Yes: a promise",
+    "x": 60,
+    "y": 60,
+    "w": 410,
+    "h": 76
+   }
+  ]
  }
 ]

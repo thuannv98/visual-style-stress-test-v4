@@ -9,7 +9,7 @@ from shapely.ops import unary_union
 
 from beat_betel import WALL, offering, refusing, scene, sitter, sleeve
 from beat_teeth import pinch
-from betel import LEAF, areca_half, areca_whole, leaf, lime_dab, open_hand, parcel, pointing_hand, roll, tray, turn
+from betel import LEAF_L, areca_branch, areca_half, areca_whole, leaf, lime_dab, open_hand, parcel, pointing_hand, recolour_fruit, roll, tray, turn
 from smiles import head
 from svgkit import (DETAIL, H, INDIGO, INDIGO_L, INK, INK_L, OCHRE, OCHRE_L, OUTLINE, PAPER, RED, SHELL, W, Part, blob,
                     ellipse, limb, line, place, poly, rect, tint)
@@ -62,10 +62,10 @@ def warm_chest():
     for side in (-1, 1):
         h = place(turn(place(open_hand(f"h{side}", thumb=.5, sleeve=None, back=True), flip=side > 0), 180 - side * 24), x + side * 322, 712, .25)
         arms += h + [sleeve(f"arm{side}", [(x + side * 196, -60), (x + side * 280, 330), (x + side * 294, 400), (x + side * 296, 590)], 146, 92, INDIGO_L)]
-    # one soft patch and rising waves: rings round a centre read as a target
+    # a plain patch with short rays: rings read as a target, waves as an intestine
     cy = 300
-    glow = Part("glow", blob([(x - 168, cy + 20), (x - 150, cy - 70), (x - 84, cy - 120), (x, cy - 92), (x + 84, cy - 120), (x + 150, cy - 70), (x + 168, cy + 20), (x + 110, cy + 96), (x, cy + 130), (x - 110, cy + 96)]), fill=WARM, stroke=0,
-                details=[(line((x + d, cy + 74), (x + d + 22, cy + 34), (x + d - 16, cy - 8), (x + d + 8, cy - 58), smooth=True), OUTLINE, RED) for d in (-88, 0, 88)])
+    rays = [line((x + 104 * math.cos(t), cy + 104 * math.sin(t)), (x + 140 * math.cos(t), cy + 140 * math.sin(t))) for t in [math.pi * k / 6 for k in range(12)]]
+    glow = Part("glow", ellipse(x, cy, 78, 78), fill=OCHRE, stroke=0, details=[(g, OUTLINE, OCHRE, "free") for g in rays])
     return bed + man + arms + [glow] + place(spittoon(), 1500, 824, 1.15)
 
 
@@ -82,9 +82,9 @@ def long_shadow():
 
 # ---------- 9: accept or refuse ----------
 
-def within(parts, x0, x1):
-    """Keep only what falls between x0 and x1, for a split frame."""
-    pane = rect(x0, -20, x1 - x0, H + 40)
+def within(parts, y0, y1):
+    """Keep only what falls between y0 and y1, for a split frame."""
+    pane = rect(-20, y0, W + 40, y1 - y0)
     for p in parts:
         p.shape = p.shape.intersection(pane)
         p.details = [(d[0].intersection(pane), *d[1:]) for d in p.details]
@@ -92,13 +92,14 @@ def within(parts, x0, x1):
 
 
 def thread():
-    half = W / 2
-    out = [Part("wall_l", rect(-20, -20, half + 20, H + 40), fill=OCHRE_L, stroke=0), Part("wall_r", rect(half, -20, half + 20, H + 40), fill=INDIGO_L, stroke=0)]
-    out += within(offering(180, 520, .44, gift=[]) + place(offering(0, 0, .44, gift=quid(), sleeve=INK_L), 780, 520, flip=True, prefix="t_"), -20, half)
-    out += within(place(offering(half + 180, 520, .44, gift=quid()), prefix="r_") + place(refusing(half + 730, 560, .5, 6), prefix="r_"), half, W + 20)
-    out.append(free("bond", (line((66, 600), (220, 760), (480, 810), (740, 760), (894, 600), smooth=True), OUTLINE, RED)))
-    out.append(free("dropped", (line((half + 66, 600), (half + 100, 760), (half + 180, 880), (half + 300, 860), (half + 360, 915), (half + 300, 950), (half + 250, 910), (half + 420, 875), (half + 540, 920), smooth=True), OUTLINE, RED)))
-    return out + [free("divide", (line((half, -20), (half, H + 20)), OUTLINE, INK))]
+    """Two bands, so that every arm comes in from its own side of the frame."""
+    half, k = H / 2, .46
+    out = [Part("wall_t", rect(-20, -20, W + 40, half + 20), fill=OCHRE_L, stroke=0), Part("wall_b", rect(-20, half, W + 40, half + 20), fill=INDIGO_L, stroke=0)]
+    out += within(offering(400, 270, k, gift=[]) + place(offering(0, 0, k, gift=quid(), sleeve=INK_L), 1520, 270, flip=True, prefix="t_"), -20, half)
+    out += within(place(offering(400, half + 270, k, gift=quid()), prefix="r_") + place(refusing(1500, half + 320, .46, 6), prefix="r_"), half, H + 20)
+    out.append(free("bond", (line((270, 350), (560, 450), (960, 485), (1360, 450), (1650, 350), smooth=True), OUTLINE, RED)))
+    out.append(free("dropped", (line((270, half + 350), (440, half + 455), (700, half + 470), (820, half + 400), (760, half + 350), (700, half + 400), (800, half + 480), (1080, half + 440), (1200, half + 480), smooth=True), OUTLINE, RED)))
+    return out + [free("divide", (line((-20, half), (W + 20, half)), OUTLINE, INK))]
 
 
 # ---------- 10: just the leaf ----------
@@ -142,6 +143,8 @@ def figure(pid, jacket, cloth, back=False, tilt=0):
     neck = blob([(-17, -290, 1), (17, -290, 1), (18, -262), (24, -258, 1), (0, -246), (-24, -258, 1), (-18, -262)])
     ps = [Part("lap", lap, fill=cloth, details=[(line((-40, -70), (-90, -40), (-140, -34), smooth=True), DETAIL, pale), (line((50, -68), (96, -42), (142, -36), smooth=True), DETAIL, pale)]), Part("body", body, fill=jacket), Part("neck", neck, stroke=DETAIL)]
     a, b = arm(-1, (-52, -230), (-98, -160), (-88, -96), jacket, w=(44, 38, 40)), arm(1, (52, -230), (98, -160), (88, -96), jacket, w=(44, 38, 40))
+    for q, side in ((a, -1), (b, 1)):  # real fingers, as in the close-ups
+        q[0] = place(turn(place(open_hand("hand", thumb=.5, sleeve=None, back=True), flip=side > 0), 180 + side * 14), side * 84, -62, .088, prefix=f"s{side}_", stroke=DETAIL)[0]
     ps = (a + b + ps if back else ps + a + b)
     for q, sx in ((a, -1), (b, 1)):
         seam = shoulder_seam([p for p in ps if p.id == "body"][0], q[-1], (sx * 44, -232), 40)
@@ -177,18 +180,18 @@ def grip(x, y, fill, flip=False):
     return f(under), f([Part("hand", hand), Part("sleeve", poly([(150, -104), (210, 34), (900, -60), (900, -330)]), fill=fill)])
 
 
-def promise():
+def promise(fruit=OCHRE_L):
     cx, cy, k = 960, 800, 1.55
     half = 224 * k
     ub, uf = grip(cx + half + 26, cy - 36, OCHRE)
     lb, lf = grip(cx - half - 26, cy - 36, INDIGO, True)
     # the cloth lifted off by its middle, its hem still over one side
-    px, py = 1010, 176
+    px, py = 800, 150
     cloth = blob([(px, py + 10, 1), (px - 66, py + 120), (px - 150, py + 260), (px - 300, py + 372, 1), (px - 210, py + 400), (px - 130, py + 352), (px - 50, py + 396), (px + 40, py + 348), (px + 130, py + 392), (px + 250, py + 340, 1), (px + 130, py + 230), (px + 62, py + 110)])
     folds = [(line((px - 4, py + 30), (px - 60, py + 190), (px - 130, py + 340), smooth=True), DETAIL, INK), (line((px + 4, py + 30), (px + 20, py + 180), (px - 30, py + 370), smooth=True), DETAIL, INK), (line((px + 12, py + 40), (px + 70, py + 190), (px + 120, py + 360), smooth=True), DETAIL, INK)]
     back, front = pinch(0, 0)
     lift = lambda ps: recolour(place(turn(ps, 180), px + 6, py + 20, .5, flip=True, prefix="p_"), sleeve=OCHRE)
-    return [WALL] + ub + lb + place(tray(), cx, cy, k) + uf + lf + lift(back) + [Part("cloth", cloth, fill=RED, details=folds)] + lift(front)
+    return [WALL] + ub + lb + place(tray(fruit=fruit), cx, cy, k) + uf + lf + lift(back) + [Part("cloth", cloth, fill=RED, details=folds)] + lift(front)
 
 
 # ---------- 15: the swap ----------
@@ -243,19 +246,6 @@ def good_answer():
 
 # ---------- 18: the wedding tray ----------
 
-def areca_branch(pid="br"):
-    """A cut bunch: one stem that forks, fruit close along each fork."""
-    out, fruit = [Part(pid + "_stem", limb([(0, -330), (0, -250)], 30, 26), fill=OCHRE_L)], []
-    for i, dx in enumerate((-210, -126, -42, 42, 126, 210)):
-        pts = [(0, -262), (dx * .7, -200), (dx, -60 - abs(dx) * .1)]
-        out.append(Part(f"{pid}_fork{i}", limb(pts, 13, 9), fill=OCHRE_L, stroke=DETAIL))
-        for j in range(4):
-            fruit.append((dx * (.62 + .13 * j) + (-1) ** j * 24, -186 + 50 * j + 17 * (-1) ** i))
-    for i, (x, y) in enumerate(sorted(fruit, key=lambda q: q[1])):
-        out += place(areca_whole(), x, y, .25, prefix=f"{pid}_f{i}_", stroke=DETAIL)
-    return out
-
-
 def wedding_tray(fruit=OCHRE_L):
     """The fruit is a pale yellow: it is green in life, but green belongs to the leaf."""
     cx, cy = 690, 800
@@ -264,9 +254,7 @@ def wedding_tray(fruit=OCHRE_L):
         u = (i - 4) / 4
         out += small(leaf(), cx + u * 330, cy - 120 + 40 * abs(u), .46, f"bk{i}", 180 + u * 62)
     br = place(areca_branch(), cx, cy - 50, 1.25)
-    for p in br:
-        if p.fill == OCHRE:
-            p.fill = fruit
+    recolour_fruit(br, fruit)
     out += br
     for i in range(8):
         out += small(leaf(), cx - 315 + i * 90, cy - 20, .33, f"fr{i}", 8 * (1 if i < 4 else -1))
@@ -295,4 +283,5 @@ def coffee():
 if __name__ == "__main__":
     for n, f in ((4, alone), (6, warm_chest), (7, long_shadow), (9, thread), (10, just_the_leaf), (11, forgotten), (14, promise), (15, swap), (16, schoolroom), (17, good_answer), (18, wedding_tray), (19, coffee)):
         scene(f"beat{n:02}", f())
-    scene("beat18_green_fruit", wedding_tray(LEAF))
+    scene("beat18_green_fruit", wedding_tray(LEAF_L))
+    scene("beat14_green_fruit", promise(LEAF_L))

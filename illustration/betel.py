@@ -118,7 +118,7 @@ def lime_dab(pid="dab"):
     return [Part(pid, g, fill=SHELL, details=[(line((-44, -30), (-6, -14), (36, -22), smooth=True), DETAIL, INK), (line((-70, 24), (-10, 38), (60, 26), smooth=True), DETAIL, INK)])]
 
 
-def tray(pid="tray", empty=False):
+def tray(pid="tray", empty=False, fruit=None):
     """A low footed tray, 440 wide, seen from the front: fresh leaves on one side, areca on the other. Contents stand behind the rim."""
     small = lambda parts, x, y, k, deg, pre: place(turn(parts, deg), x, y, k, prefix=f"{pid}_{pre}", stroke=DETAIL)
     out = []
@@ -126,10 +126,30 @@ def tray(pid="tray", empty=False):
         out += small(leaf(), x, y, .40, deg, f"l{i}_")
     for i, (x, y, k, deg) in enumerate(((96, -132, .36, 14), (44, -62, .36, 0), (160, -66, .36, 0))):
         out += small(areca_half() if i else areca_whole(), x, y, k, deg, f"a{i}_")
+    if fruit:  # a whole bunch beside the leaves, as on a wedding tray
+        out = [p for p in out if f"{pid}_a" not in p.id] + place(recolour_fruit(areca_branch(), fruit), 96, 12, .76, prefix=pid + "_", stroke=DETAIL)
     if empty:
         out = [Part(pid + "_hollow", ellipse(0, -32, 222, 30), fill=OCHRE_L)]
     dish = blob([(-224, -30, 1), (224, -30, 1), (196, 22), (130, 42, 1), (-130, 42, 1), (-196, 22)])
     return out + [Part(pid + "_foot", poly([(-80, 38), (80, 38), (104, 82), (-104, 82)]), fill=OCHRE), Part(pid, dish, fill=OCHRE, details=[(line((-222, -8), (222, -8)), DETAIL, INK)])] + ([] if empty else small(leaf(), -122, -14, .30, 8, "front_"))
+
+
+def areca_branch(pid="br"):
+    """A cut bunch: one stem that forks, fruit close along each fork."""
+    out, fruit = [Part(pid + "_stem", limb([(0, -330), (0, -250)], 30, 26), fill=OCHRE_L)], []
+    for i, dx in enumerate((-210, -126, -42, 42, 126, 210)):
+        out.append(Part(f"{pid}_fork{i}", limb([(0, -262), (dx * .7, -200), (dx, -60 - abs(dx) * .1)], 13, 9), fill=OCHRE_L, stroke=DETAIL))
+        fruit += [(dx * (.62 + .13 * j) + (-1) ** j * 24, -186 + 50 * j + 17 * (-1) ** i) for j in range(4)]
+    for i, (x, y) in enumerate(sorted(fruit, key=lambda q: q[1])):
+        out += place(areca_whole(), x, y, .25, prefix=f"{pid}_f{i}_", stroke=DETAIL)
+    return out
+
+
+def recolour_fruit(parts, colour):
+    for p in parts:
+        if p.fill == OCHRE:
+            p.fill = colour
+    return parts
 
 
 # ---------- hands ----------

@@ -21,7 +21,7 @@ const videos = [["Frame1", "frame1_austronesia"], ["Beat02", "beat02"], ["Beat11
 // the tooth-blackening scenes, moving
 for (let i = 1; i <= 24; i++) videos.push([`Anim${String(i).padStart(2, "0")}`, `anim${String(i).padStart(2, "0")}`]);
 for (let i = 1; i <= 19; i++) { const n = String(i).padStart(2, "0"); if (i !== 3 && i !== 13) stills.push([`Betel${n}`, 0, `betel${n}`]); }
-stills.push(["Betel18b", 0, "betel18b"]);
+stills.push(["Betel14b", 0, "betel14b"], ["Betel18b", 0, "betel18b"]);
 const only = process.argv.slice(2);
 const wanted = ([id]) => !only.length || only.includes(id);
 for (const [id, frame, name] of stills.filter(wanted)) {
