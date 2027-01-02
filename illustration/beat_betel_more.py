@@ -1,4 +1,4 @@
-"""The rest of the betel stills. Beats 3 and 13 wait for a wording.
+"""The rest of the betel stills.
 
     python3 illustration/beat_betel_more.py
 """
@@ -9,7 +9,7 @@ from shapely.ops import unary_union
 
 from beat_betel import WALL, offering, refusing, scene, sitter, sleeve
 from beat_teeth import pinch
-from betel import LEAF_L, areca_branch, areca_half, areca_whole, leaf, lime_dab, open_hand, parcel, pointing_hand, recolour_fruit, roll, tray, turn
+from betel import LEAF_L, areca_branch, areca_half, areca_whole, leaf, lime_dab, open_hand, parcel, pile, pointing_hand, recolour_fruit, roll, tray, turn
 from smiles import head
 from svgkit import (DETAIL, H, INDIGO, INDIGO_L, INK, INK_L, OCHRE, OCHRE_L, OUTLINE, PAPER, RED, SHELL, W, Part, blob,
                     ellipse, limb, line, place, poly, rect, tint)
@@ -36,6 +36,61 @@ def recolour(parts, fill=None, **by_id):
 
 def small(parts, x, y, k, pid, deg=0):
     return place(turn(parts, deg), x, y, k, prefix=pid + "_", stroke=DETAIL)
+
+
+# ---------- 3: the feast ----------
+
+def villager(pid, jacket):
+    """Seated cross-legged, hands on his knees, body running up out of the frame. Origin at the seat."""
+    out = sitter(pid, 0, 0, jacket, SHELL, 2.7, trousers=True)
+    out[0].shape = poly([(-211, -1500), (211, -1500), (205, -162), (-205, -162)])
+    for s in (-1, 1):
+        out += place(turn(place(open_hand(f"{pid}_h{s}", thumb=.5, sleeve=None, back=True), flip=s > 0), 180 - s * 24), s * 322, -178, .25)
+        out.append(sleeve(f"{pid}_arm{s}", [(s * 196, -1500), (s * 280, -560), (s * 294, -490), (s * 296, -300)], 146, 92, jacket))
+    return out
+
+
+def feast():
+    """Three men of one rank on one mat, so equal shares: the missing piece shows at once."""
+    floor, seat, xs = 530, 650, (330, 960, 1590)
+    out = [Part("beam", rect(-20, 36, W + 40, 56), fill=OCHRE_L)]
+    for i, x in enumerate((15, 645, 1275, 1905)):
+        out += [Part(f"post{i}", rect(x - 48, -20, 96, floor + 10), fill=OCHRE_L), Part(f"stone{i}", rect(x - 74, floor - 34, 148, 50).buffer(6), fill=INK_L)]
+    out.append(Part("floor", rect(-20, floor, W + 40, H), fill=OCHRE_L))
+    out.append(Part("mat", poly([(50, 600), (1870, 600), (1990, 1020), (-70, 1020)]), fill=INDIGO_L, details=[(line((50 + 91 * i, 600), (-70 + 103 * i, 1020)), DETAIL, INK) for i in range(1, 20)]))
+    for i, (x, c) in enumerate(zip(xs, (INDIGO, OCHRE, INK_L))):
+        out += place(villager(f"m{i}", c), x, seat, .62)
+        out += place(pile(0, 0, f"s{i}", missing=int(i == 1), gap=RED), x - 20, 910, .66)
+    return out
+
+
+# ---------- 13: hands off the scales ----------
+
+def scales():
+    """A plain two-pan balance, level. Origin at the middle of the beam."""
+    out = [Part("sc_base", blob([(-130, 560, 1), (-96, 520), (-24, 500, 1), (24, 500, 1), (96, 520), (130, 560, 1)]), fill=INDIGO), Part("sc_post", rect(-15, -20, 30, 530), fill=INDIGO)]
+    for s in (-1, 1):
+        x = s * 270
+        out.append(free(f"cords{s}", *[(line((x, 6), (x + d, 300)), DETAIL, INK) for d in (-136, 0, 136)]))
+        if s < 0:  # goods in a tied bag against a brass weight
+            out += [Part("bag", blob([(x - 30, 196, 1), (x - 84, 244), (x - 76, 306, 1), (x + 76, 306, 1), (x + 84, 244), (x + 30, 196, 1)]), fill=SHELL), Part("bag_top", blob([(x - 20, 190, 1), (x - 42, 150, 1), (x, 162), (x + 42, 150, 1), (x + 20, 190, 1)]), fill=SHELL), Part("tie", rect(x - 32, 184, 64, 16).buffer(4), fill=INK, stroke=DETAIL)]
+        else:
+            out += [Part("knob", ellipse(x, 200, 22, 20), fill=OCHRE), Part("weight", poly([(x - 44, 220), (x + 44, 220), (x + 60, 306), (x - 60, 306)]), fill=OCHRE)]
+        out.append(Part(f"pan{s}", blob([(x - 146, 300, 1), (x + 146, 300, 1), (x + 96, 346), (x, 358), (x - 96, 346)]), fill=INDIGO))
+    return out + [Part("sc_beam", poly([(-290, -10), (0, -24), (290, -10), (290, 10), (0, 24), (-290, 10)]), fill=INDIGO), Part("sc_pivot", ellipse(0, 0, 30, 30), fill=OCHRE)]
+
+
+def traders():
+    """Each takes one hand off the scales and holds a roll in the other, the right hand."""
+    out = [WALL, Part("table", rect(-20, 720, W + 40, H), fill=OCHRE)] + place(scales(), 960, 216, .93)
+    for s, c in ((1, INDIGO), (-1, INK_L)):  # s: the way they reach
+        pid = "a" if s > 0 else "b"
+        x = lambda d: 960 - s * (960 - d)
+        for name, back, y, tilt in (("off", True, 440, -14), ("take", False, 880, 4)):
+            h = place(open_hand(f"{pid}_{name}", thumb=.5, sleeve=c, arm=1300, back=back), flip=s > 0)
+            out += place(turn(h, 90 + tilt), x(225), y, .5, flip=s < 0)
+        out += place(quid(), x(300), 876, .62, prefix=pid + "_", flip=s < 0)
+    return out + place(pile(0, 0, "rest", missing=2), 945, 920, .8)
 
 
 # ---------- 4: the parcel alone ----------
@@ -281,7 +336,7 @@ def coffee():
 
 
 if __name__ == "__main__":
-    for n, f in ((4, alone), (6, warm_chest), (7, long_shadow), (9, thread), (10, just_the_leaf), (11, forgotten), (14, promise), (15, swap), (16, schoolroom), (17, good_answer), (18, wedding_tray), (19, coffee)):
+    for n, f in ((3, feast), (4, alone), (6, warm_chest), (7, long_shadow), (9, thread), (10, just_the_leaf), (11, forgotten), (13, traders), (14, promise), (15, swap), (16, schoolroom), (17, good_answer), (18, wedding_tray), (19, coffee)):
         scene(f"beat{n:02}", f())
     scene("beat18_green_fruit", wedding_tray(LEAF_L))
     scene("beat14_green_fruit", promise(LEAF_L))
