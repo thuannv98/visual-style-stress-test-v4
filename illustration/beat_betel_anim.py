@@ -682,7 +682,7 @@ def b15(b):
     b.still("east_leaf", lf, pad=1100, **{"in": round(still + .1, 2)}, hardIn=True, path=keys((still, -300, -20), (still + .2, -300, -20), (still + .9, 0, 0)))
     b.push(1.05, (960, 620), 0, sl)
     b.push(1.0, (960, 620), sl, sl + .6, 1.05, sl)
-    b.label("i", b.w(2, "Indonesia"))
+    b.label("i", sl + .1)  # once the packet has gone past its corner
     b.label("m", b.w(2, "men") + .3, wom, x=735, y=880)
     b.label("e", b.w(5, "eastern"), x=690, y=860)
     b.ev("question mark appears", why)
