@@ -72,10 +72,10 @@ def scales():
     for s in (-1, 1):
         x = s * 270
         out.append(free(f"cords{s}", *[(line((x, 6), (x + d, 300)), DETAIL, INK) for d in (-136, 0, 136)]))
-        if s < 0:  # goods in a tied bag against a brass weight
+        if s < 0:  # goods in a tied bag against a plain block: a ring on top looks European
             out += [Part("bag", blob([(x - 30, 196, 1), (x - 84, 244), (x - 76, 306, 1), (x + 76, 306, 1), (x + 84, 244), (x + 30, 196, 1)]), fill=SHELL), Part("bag_top", blob([(x - 20, 190, 1), (x - 42, 150, 1), (x, 162), (x + 42, 150, 1), (x + 20, 190, 1)]), fill=SHELL), Part("tie", rect(x - 32, 184, 64, 16).buffer(4), fill=INK, stroke=DETAIL)]
         else:
-            out += [Part("knob", ellipse(x, 200, 22, 20), fill=OCHRE), Part("weight", poly([(x - 44, 220), (x + 44, 220), (x + 60, 306), (x - 60, 306)]), fill=OCHRE)]
+            out += [Part("weight", rect(x - 62, 214, 124, 92), fill=INK_L)]
         out.append(Part(f"pan{s}", blob([(x - 146, 300, 1), (x + 146, 300, 1), (x + 96, 346), (x, 358), (x - 96, 346)]), fill=INDIGO))
     return out + [Part("sc_beam", poly([(-290, -10), (0, -24), (290, -10), (290, 10), (0, 24), (-290, 10)]), fill=INDIGO), Part("sc_pivot", ellipse(0, 0, 30, 30), fill=OCHRE)]
 
