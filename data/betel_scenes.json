@@ -1,0 +1,186 @@
+[
+ {
+  "id": "Betel01",
+  "svg": "betel/beat01",
+  "labels": []
+ },
+ {
+  "id": "Betel02",
+  "svg": "betel/beat02",
+  "labels": [
+   {
+    "id": "where",
+    "text": "Indonesia",
+    "x": 60,
+    "y": 60,
+    "w": 300,
+    "h": 76
+   }
+  ]
+ },
+ {
+  "id": "Betel05",
+  "svg": "betel/beat05",
+  "labels": [
+   {
+    "id": "leaf",
+    "text": "Betel leaf",
+    "x": 560,
+    "y": 900,
+    "w": 260,
+    "h": 76
+   },
+   {
+    "id": "nut",
+    "text": "Areca nut",
+    "x": 1036,
+    "y": 900,
+    "w": 270,
+    "h": 76,
+    "focal": true
+   },
+   {
+    "id": "lime",
+    "text": "Lime,\nnot the fruit",
+    "x": 1480,
+    "y": 880,
+    "w": 340,
+    "h": 130
+   }
+  ]
+ },
+ {
+  "id": "Betel08",
+  "svg": "betel/beat08",
+  "labels": [
+   {
+    "id": "when",
+    "text": "Java, early 1400s",
+    "x": 758,
+    "y": 60,
+    "w": 450,
+    "h": 76
+   }
+  ]
+ },
+ {
+  "id": "Betel12",
+  "svg": "betel/beat12",
+  "labels": [
+   {
+    "id": "rank",
+    "text": "By rank",
+    "x": 60,
+    "y": 60,
+    "w": 240,
+    "h": 76
+   },
+   {
+    "id": "short",
+    "text": "One short",
+    "x": 560,
+    "y": 150,
+    "w": 260,
+    "h": 76,
+    "focal": true,
+    "to": [
+     826,
+     262
+    ],
+    "dot": false
+   }
+  ]
+ },
+ {
+  "id": "Betel01G",
+  "svg": "betel-green/beat01",
+  "labels": []
+ },
+ {
+  "id": "Betel02G",
+  "svg": "betel-green/beat02",
+  "labels": [
+   {
+    "id": "where",
+    "text": "Indonesia",
+    "x": 60,
+    "y": 60,
+    "w": 300,
+    "h": 76
+   }
+  ]
+ },
+ {
+  "id": "Betel05G",
+  "svg": "betel-green/beat05",
+  "labels": [
+   {
+    "id": "leaf",
+    "text": "Betel leaf",
+    "x": 560,
+    "y": 900,
+    "w": 260,
+    "h": 76
+   },
+   {
+    "id": "nut",
+    "text": "Areca nut",
+    "x": 1036,
+    "y": 900,
+    "w": 270,
+    "h": 76,
+    "focal": true
+   },
+   {
+    "id": "lime",
+    "text": "Lime,\nnot the fruit",
+    "x": 1480,
+    "y": 880,
+    "w": 340,
+    "h": 130
+   }
+  ]
+ },
+ {
+  "id": "Betel08G",
+  "svg": "betel-green/beat08",
+  "labels": [
+   {
+    "id": "when",
+    "text": "Java, early 1400s",
+    "x": 758,
+    "y": 60,
+    "w": 450,
+    "h": 76
+   }
+  ]
+ },
+ {
+  "id": "Betel12G",
+  "svg": "betel-green/beat12",
+  "labels": [
+   {
+    "id": "rank",
+    "text": "By rank",
+    "x": 60,
+    "y": 60,
+    "w": 240,
+    "h": 76
+   },
+   {
+    "id": "short",
+    "text": "One short",
+    "x": 560,
+    "y": 150,
+    "w": 260,
+    "h": 76,
+    "focal": true,
+    "to": [
+     826,
+     262
+    ],
+    "dot": false
+   }
+  ]
+ }
+]

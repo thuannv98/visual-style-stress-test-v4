@@ -20,6 +20,8 @@ const videos = [["Frame1", "frame1_austronesia"], ["Beat02", "beat02"], ["Beat11
   ["Beat01", "beat01"], ["Beat03", "beat03"], ["Beat05", "beat05"], ["Beat12", "beat12"], ["Beat13", "beat13"], ["Beat14", "beat14"], ["Beat15", "beat15"]];
 // the tooth-blackening scenes, moving
 for (let i = 1; i <= 24; i++) videos.push([`Anim${String(i).padStart(2, "0")}`, `anim${String(i).padStart(2, "0")}`]);
+// betel: the G stills use the proposed extra green
+for (const n of ["01", "02", "05", "08", "12"]) for (const g of ["", "G"]) stills.push([`Betel${n}${g}`, 0, `betel${n}${g}`]);
 const only = process.argv.slice(2);
 const wanted = ([id]) => !only.length || only.includes(id);
 for (const [id, frame, name] of stills.filter(wanted)) {
